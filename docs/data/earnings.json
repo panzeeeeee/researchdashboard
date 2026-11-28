@@ -1866,7 +1866,21 @@
    "spy_pct": 4.7,
    "rel_pct": 7.4,
    "react_from": "2026-11-20",
-   "react_to": "2026-11-23"
+   "react_to": "2026-11-23",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 5.314702,
+    "revenue_prior": 4.105965,
+    "eps_gaap": -1.62,
+    "eps_gaap_prior": -486.71,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "없음",
+    "summary": "신제품 판매 호조로 매출이 증가하고 순손실이 크게 감소함.",
+    "revenue_yoy": 29.4
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226053548/ex99-1.htm"
   },
   {
    "accession": "0001104659-26-130612",
@@ -1951,7 +1965,21 @@
    "spy_pct": -3.6,
    "rel_pct": 26.2,
    "react_from": "2026-11-19",
-   "react_to": "2026-11-20"
+   "react_to": "2026-11-20",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 1.86,
+    "revenue_prior": 2.57,
+    "eps_gaap": null,
+    "eps_gaap_prior": null,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "없음",
+    "summary": "재고 부족으로 매출이 감소했으나 SaaS와 리셀 부문은 성장함.",
+    "revenue_yoy": -27.6
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053380/ex99-1.htm"
   },
   {
    "accession": "0001628280-26-075170",
@@ -2234,7 +2262,21 @@
    "spy_pct": -3.6,
    "rel_pct": -28.5,
    "react_from": "2026-11-19",
-   "react_to": "2026-11-20"
+   "react_to": "2026-11-20",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 1.06,
+    "revenue_prior": null,
+    "eps_gaap": null,
+    "eps_gaap_prior": null,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "없음",
+    "summary": "광고 퍼플 인수로 프로포마 매출은 증가했으나, 계속기업 불확실성과 부채 증가가 문제다.",
+    "revenue_yoy": null
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1682265/000147793226007191/onar_ex991.htm"
   },
   {
    "accession": "0001214659-26-014587",
@@ -2584,7 +2626,7 @@
    "rel_pct": 1.8,
    "react_from": "2026-11-19",
    "react_to": "2026-11-20",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0000745732-26-000047",
@@ -2636,7 +2678,8 @@
    "react_status": "확정",
    "sic": "6792",
    "industry": "Oil Royalty Traders",
-   "sector": "금융"
+   "sector": "금융",
+   "num_tries": 1
   },
   {
    "accession": "0001193125-26-468044",
@@ -3911,7 +3954,7 @@
    "rel_pct": -9.6,
    "react_from": "2026-11-17",
    "react_to": "2026-11-18",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0001437749-26-037473",
@@ -89770,5 +89813,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-11-28T13:11:22.115463+09:00"
+ "updated_at": "2026-11-29T02:21:52.587601+09:00"
 }
