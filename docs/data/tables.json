@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-11-28T04:21:46.339378+09:00",
+ "updated_at": "2026-11-30T13:00:20.521548+09:00",
  "breakout": [
   {
    "code": "DIS",
    "name": "Walt Disney Company (The)",
    "universe": "SPX",
    "sector": "Communication Services",
-   "score": 0.828,
+   "score": 0.821,
    "gates": 2,
    "missing": "G1신고가나이, T거래량, TRS",
    "missing_n": 3,
@@ -67,15 +67,15 @@
    "final": false
   },
   {
-   "code": "MSI",
-   "name": "Motorola Solutions",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.634,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
+   "code": "ANF",
+   "name": "ABERCROMBIE AND FITCH CLASS A",
+   "universe": "R2K",
+   "sector": "Consumer Cyclical",
+   "score": 0.631,
+   "gates": 2,
+   "missing": "G1신고가나이, T거래량",
+   "missing_n": 2,
+   "drawdown": 65.9,
    "buyable": false,
    "final": false
   },
@@ -93,28 +93,15 @@
    "final": false
   },
   {
-   "code": "ANF",
-   "name": "ABERCROMBIE AND FITCH CLASS A",
-   "universe": "R2K",
-   "sector": "Consumer Cyclical",
-   "score": 0.63,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량",
-   "missing_n": 2,
-   "drawdown": 65.9,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "AWK",
-   "name": "American Water Works",
+   "code": "MSI",
+   "name": "Motorola Solutions",
    "universe": "SPX",
-   "sector": "Utilities",
-   "score": 0.604,
+   "sector": "Technology",
+   "score": 0.629,
    "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 37.1,
+   "missing": "G1신고가나이, G2하락이력, T거래량",
+   "missing_n": 3,
+   "drawdown": 0.0,
    "buyable": false,
    "final": false
   },
@@ -123,11 +110,24 @@
    "name": "Regeneron Pharmaceuticals, Inc. Common Stock",
    "universe": "NDX",
    "sector": "Healthcare",
-   "score": 0.599,
+   "score": 0.614,
    "gates": 2,
    "missing": "G1신고가나이, T거래량",
    "missing_n": 2,
    "drawdown": 59.7,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "AWK",
+   "name": "American Water Works",
+   "universe": "SPX",
+   "sector": "Utilities",
+   "score": 0.599,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
+   "missing_n": 4,
+   "drawdown": 37.1,
    "buyable": false,
    "final": false
   },
@@ -149,23 +149,10 @@
    "name": "CLIMB GLOBAL SOLUTIONS INC",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.59,
+   "score": 0.591,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량",
    "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "MAS",
-   "name": "Masco",
-   "universe": "SPX",
-   "sector": "Industrials",
-   "score": 0.589,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
    "drawdown": 0.0,
    "buyable": false,
    "final": false
@@ -175,7 +162,7 @@
    "name": "Regeneron Pharmaceuticals",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.584,
+   "score": 0.588,
    "gates": 2,
    "missing": "G1신고가나이, T거래량",
    "missing_n": 2,
@@ -184,11 +171,24 @@
    "final": false
   },
   {
+   "code": "MAS",
+   "name": "Masco",
+   "universe": "SPX",
+   "sector": "Industrials",
+   "score": 0.586,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
+   "missing_n": 4,
+   "drawdown": 0.0,
+   "buyable": false,
+   "final": false
+  },
+  {
    "code": "CRAI",
    "name": "CRA INTERNATIONAL INC",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.562,
+   "score": 0.577,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -223,24 +223,11 @@
    "final": false
   },
   {
-   "code": "COST",
-   "name": "Costco",
-   "universe": "SPX",
-   "sector": "Consumer Defensive",
-   "score": 0.54,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
    "code": "EG",
    "name": "Everest Group",
    "universe": "SPX",
    "sector": "Financial Services",
-   "score": 0.538,
+   "score": 0.545,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량",
    "missing_n": 3,
@@ -253,11 +240,24 @@
    "name": "Willis Towers Watson",
    "universe": "SPX",
    "sector": "Financial Services",
-   "score": 0.538,
+   "score": 0.545,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량",
    "missing_n": 3,
    "drawdown": 0.0,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "GTN",
+   "name": "GRAY MEDIA INC",
+   "universe": "R2K",
+   "sector": "Communication Services",
+   "score": 0.538,
+   "gates": 2,
+   "missing": "G3바닥횡보, T거래량, TRS",
+   "missing_n": 3,
+   "drawdown": 86.3,
    "buyable": false,
    "final": false
   }
@@ -276,7 +276,7 @@
    "below200": 189,
    "earn_yld": 161197.0,
    "triggered": true,
-   "why": "신약 파이프라인 임상 결과 및 바이오 섹터 부진"
+   "why": "임상 및 파이프라인 관련 불확실성 존재"
   },
   {
    "code": "APTV",
@@ -291,7 +291,7 @@
    "below200": 190,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "전동화 전환 지연 및 자동차 부품 수요 둔화"
+   "why": "전방 자동차 산업 부진 및 비용 증가 우려"
   },
   {
    "code": "NRDS",
@@ -306,7 +306,7 @@
    "below200": 191,
    "earn_yld": 2.2,
    "triggered": true,
-   "why": "고금리에 따른 대출 및 금융상품 가입자 감소"
+   "why": "고금리에 따른 대출 및 금융 상품 수요 둔화"
   },
   {
    "code": "FSLR",
@@ -321,7 +321,7 @@
    "below200": 153,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "태양광 패널 가격 하락 및 정책 불확실성"
+   "why": "정책 변화 및 태양광 패널 가격 경쟁 심화"
   },
   {
    "code": "ZTS",
@@ -336,7 +336,7 @@
    "below200": 252,
    "earn_yld": 8.5,
    "triggered": true,
-   "why": "반려동물 의약품 성장 둔화 및 경쟁 심화"
+   "why": "반려동물 의료비 지출 감소 및 경쟁 심화"
   },
   {
    "code": "APP",
@@ -351,7 +351,7 @@
    "below200": 194,
    "earn_yld": 2.2,
    "triggered": true,
-   "why": "모바일 광고 시장 성장 둔화 및 경쟁 격화"
+   "why": "모바일 광고 시장 성장 둔화 우려 반영"
   },
   {
    "code": "COLL",
@@ -366,7 +366,7 @@
    "below200": 186,
    "earn_yld": 16.2,
    "triggered": true,
-   "why": "주력 진통제 특허 만료 및 제네릭 경쟁"
+   "why": "주력 제품 특허 만료 및 제네릭 경쟁 우려"
   },
   {
    "code": "INTU",
@@ -411,7 +411,7 @@
    "below200": 250,
    "earn_yld": 4.4,
    "triggered": true,
-   "why": "가입자 성장 정체 및 콘텐츠 투자 비용 부담"
+   "why": "가입자 성장 정체 및 경쟁 심화 우려"
   },
   {
    "code": "LRN",
@@ -426,7 +426,7 @@
    "below200": 219,
    "earn_yld": 13.4,
    "triggered": true,
-   "why": "온라인 교육 수요 둔화 및 비용 증가"
+   "why": "온라인 교육 수요 변동성 및 비용 증가"
   },
   {
    "code": "CLB",
@@ -441,7 +441,7 @@
    "below200": 147,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "전통 에너지 시추 활동 감소 및 실적 부진"
+   "why": "전통 에너지 시추 활동 감소 및 업황 부진"
   },
   {
    "code": "MNTN",
@@ -486,7 +486,7 @@
    "below200": 182,
    "earn_yld": 13.9,
    "triggered": true,
-   "why": "완성차 생산 차질 및 원가 상승 압박"
+   "why": "글로벌 완성차 생산 차질 및 원가 상승"
   },
   {
    "code": "ROOT",
@@ -501,7 +501,7 @@
    "below200": 250,
    "earn_yld": 55.3,
    "triggered": true,
-   "why": "손해율 악화 및 자동차 보험 시장 경쟁 심화"
+   "why": "손해율 악화 및 모바일 보험 시장 경쟁 심화"
   },
   {
    "code": "ICFI",
@@ -516,7 +516,7 @@
    "below200": 137,
    "earn_yld": 6.9,
    "triggered": true,
-   "why": "정부 예산 축소에 따른 컨설팅 수요 감소"
+   "why": "정부 예산 집행 지연 및 계약 감소 우려"
   },
   {
    "code": "ODD",
@@ -531,7 +531,7 @@
    "below200": 223,
    "earn_yld": 13.7,
    "triggered": true,
-   "why": "신규 뷰티 브랜드 마케팅 비용 증가"
+   "why": "신규 브랜드 마케팅 비용 증가 및 성장 둔화"
   },
   {
    "code": "JBI",
@@ -546,7 +546,7 @@
    "below200": 252,
    "earn_yld": 18.0,
    "triggered": true,
-   "why": "상업용 부동산 및 보관 시설 수요 둔화"
+   "why": "상업용 및 자가용 보관소 수요 성장 둔화"
   },
   {
    "code": "SHOE",
@@ -561,7 +561,7 @@
    "below200": 225,
    "earn_yld": 14.8,
    "triggered": true,
-   "why": "오프라인 유통업 부진 및 소비 침체"
+   "why": "소비 침체로 인한 의류 및 신발 소비 위축"
   }
  ],
  "funnel": {
@@ -586,9 +586,9 @@
    "어닝임박 배제 후 매수가능": 0
   },
   "R2K": {
-   "Russell2000 전체": 1954,
-   "가격 데이터 확보": 1943,
-   "히스토리 900일 이상": 1752,
+   "Russell2000 전체": 1953,
+   "가격 데이터 확보": 1942,
+   "히스토리 900일 이상": 1751,
    "오늘 52주 신고가": 66,
    "거래정지/저유동성 제외": -8,
    "유효 신고가": 58,
@@ -633,7 +633,7 @@
   ],
   [
    "price_too_low",
-   195
+   194
   ],
   [
    "not_neglected_long_enough",
@@ -798,14 +798,6 @@
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "highs": 68,
-   "gate3": 1,
-   "buyable": 0,
-   "dv_candidates": 20,
-   "dv_triggered": 19
-  },
-  {
    "date": "2026-11-03",
    "highs": 118,
    "gate3": 3,
@@ -951,6 +943,14 @@
   },
   {
    "date": "2026-11-28",
+   "highs": 98,
+   "gate3": 0,
+   "buyable": 0,
+   "dv_candidates": 20,
+   "dv_triggered": 20
+  },
+  {
+   "date": "2026-11-30",
    "highs": 98,
    "gate3": 0,
    "buyable": 0,
