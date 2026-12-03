@@ -1,545 +1,209 @@
 {
- "updated_at": "2026-12-03T03:05:02.844825+09:00",
- "breakout": [
-  {
-   "code": "APPN",
-   "name": "APPIAN CORP CLASS A",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.793,
-   "gates": 1,
-   "missing": "G1신고가나이, G3바닥횡보, T거래량",
-   "missing_n": 3,
-   "drawdown": 74.2,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "AMPL",
-   "name": "AMPLITUDE CLASS A",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.752,
-   "gates": 2,
-   "missing": "G3바닥횡보, T거래량",
-   "missing_n": 2,
-   "drawdown": 90.3,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "REPL",
-   "name": "REPLIMUNE GROUP",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.734,
-   "gates": 1,
-   "missing": "G1신고가나이, G3바닥횡보, T거래량",
-   "missing_n": 3,
-   "drawdown": 94.3,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "REGN",
-   "name": "Regeneron Pharmaceuticals, Inc. Common Stock",
-   "universe": "NDX",
-   "sector": "Healthcare",
-   "score": 0.691,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량",
-   "missing_n": 2,
-   "drawdown": 59.7,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "SWIM",
-   "name": "LATHAM GROUP INC",
-   "universe": "R2K",
-   "sector": "Industrials",
-   "score": 0.689,
-   "gates": 2,
-   "missing": "G3바닥횡보, T거래량, TRS",
-   "missing_n": 3,
-   "drawdown": 91.7,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.668,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량",
-   "missing_n": 2,
-   "drawdown": 59.7,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "PUBM",
-   "name": "PUBMATIC CLASS A",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.664,
-   "gates": 2,
-   "missing": "G3바닥횡보, T거래량",
-   "missing_n": 2,
-   "drawdown": 83.8,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "IRWD",
-   "name": "IRONWOOD PHARMA CLASS A",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.663,
-   "gates": 2,
-   "missing": "G3바닥횡보, T거래량, TRS",
-   "missing_n": 3,
-   "drawdown": 96.3,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "BOX",
-   "name": "BOX INC CLASS A",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.627,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "CRAI",
-   "name": "CRA INTERNATIONAL INC",
-   "universe": "R2K",
-   "sector": "Industrials",
-   "score": 0.59,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "MSI",
-   "name": "Motorola Solutions",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.589,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "XNCR",
-   "name": "XENCOR",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.574,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "SBUX",
-   "name": "Starbucks Corporation Common Stock",
-   "universe": "NDX",
-   "sector": "Consumer Cyclical",
-   "score": 0.572,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "WAT",
-   "name": "Waters Corporation",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.555,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "TECH",
-   "name": "Bio-Techne",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.551,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량, T신선도",
-   "missing_n": 3,
-   "drawdown": 65.9,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "A",
-   "name": "Agilent Technologies",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.539,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "DIS",
-   "name": "Walt Disney Company (The)",
-   "universe": "SPX",
-   "sector": "Communication Services",
-   "score": 0.536,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량, TRS",
-   "missing_n": 3,
-   "drawdown": 49.8,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "MA",
-   "name": "Mastercard",
-   "universe": "SPX",
-   "sector": "Financial Services",
-   "score": 0.522,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "GKOS",
-   "name": "GLAUKOS",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.511,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "MLAB",
-   "name": "MESA LABORATORIES",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.509,
-   "gates": 1,
-   "missing": "G1신고가나이, G3바닥횡보, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 82.4,
-   "buyable": false,
-   "final": false
-  }
- ],
+ "updated_at": "2026-12-03T21:07:34.803255+09:00",
+ "breakout": [],
  "deepvalue": [
-  {
-   "code": "KROS",
-   "name": "Keros Therapeutics, Inc.",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.876,
-   "value": 0.973,
-   "turn": 0.758,
-   "fscore": 6,
-   "drawdown": 80.3,
-   "below200": 189,
-   "earn_yld": 161197.0,
-   "triggered": true,
-   "why": "신약 개발 파이프라인 불확실성 반영"
-  },
   {
    "code": "YELP",
    "name": "Yelp Inc.",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.835,
-   "value": 0.852,
-   "turn": 0.815,
+   "score": 0.848,
+   "value": 0.872,
+   "turn": 0.819,
    "fscore": 7,
-   "drawdown": 60.0,
+   "drawdown": 59.4,
    "below200": 247,
    "earn_yld": 15.8,
    "triggered": true,
-   "why": "지역 광고 시장 성장 둔화 우려"
-  },
-  {
-   "code": "APTV",
-   "name": "Aptiv PLC",
-   "universe": "SPX",
-   "sector": "Consumer Cyclical",
-   "score": 0.833,
-   "value": 0.939,
-   "turn": 0.703,
-   "fscore": 8,
-   "drawdown": 57.9,
-   "below200": 193,
-   "earn_yld": 11.0,
-   "triggered": true,
-   "why": "전동화 전환 지연 및 고객사 부진"
-  },
-  {
-   "code": "NRDS",
-   "name": "NerdWallet, Inc.",
-   "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.764,
-   "value": 0.621,
-   "turn": 0.94,
-   "fscore": 8,
-   "drawdown": 53.1,
-   "below200": 194,
-   "earn_yld": 2.0,
-   "triggered": true,
-   "why": "고금리에 따른 대출 및 금융 상품 수요 위축"
+   "why": "광고 시장 경쟁 심화와 트래픽 성장 둔화 우려"
   },
   {
    "code": "FSLR",
    "name": "First Solar, Inc.",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.742,
-   "value": 0.689,
-   "turn": 0.807,
+   "score": 0.782,
+   "value": 0.688,
+   "turn": 0.897,
    "fscore": 8,
-   "drawdown": 51.9,
+   "drawdown": 52.3,
    "below200": 156,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "정책 변화 및 태양광 모듈 가격 하락"
+   "why": "정책 불확실성과 태양광 모듈 가격 하락 여파"
   },
   {
-   "code": "COLL",
-   "name": "Collegium Pharmaceutical, Inc.",
+   "code": "NRDS",
+   "name": "NerdWallet, Inc.",
    "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.672,
-   "value": 0.802,
-   "turn": 0.514,
-   "fscore": 6,
-   "drawdown": 49.6,
-   "below200": 189,
-   "earn_yld": 16.3,
-   "triggered": true,
-   "why": "주력 진통제 특허 만료 및 경쟁 심화"
-  },
-  {
-   "code": "INTU",
-   "name": "Intuit Inc.",
-   "universe": "NDX",
-   "sector": "Technology",
-   "score": 0.67,
-   "value": 0.738,
-   "turn": 0.587,
-   "fscore": 7,
-   "drawdown": 65.6,
-   "below200": 250,
-   "earn_yld": 7.2,
-   "triggered": true,
-   "why": "AI 투자 비용 증가와 성장 둔화 우려"
-  },
-  {
-   "code": "ZTS",
-   "name": "Zoetis Inc.",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.668,
-   "value": 0.561,
-   "turn": 0.8,
+   "sector": "Communication Services",
+   "score": 0.772,
+   "value": 0.628,
+   "turn": 0.948,
    "fscore": 8,
-   "drawdown": 58.8,
-   "below200": 252,
-   "earn_yld": 8.5,
+   "drawdown": 53.0,
+   "below200": 194,
+   "earn_yld": 2.0,
    "triggered": true,
-   "why": "반려동물 의약품 수요 성장세 둔화"
-  },
-  {
-   "code": "STRA",
-   "name": "Strategic Education, Inc.",
-   "universe": "R2K",
-   "sector": "Consumer Defensive",
-   "score": 0.656,
-   "value": 0.646,
-   "turn": 0.667,
-   "fscore": 8,
-   "drawdown": 54.7,
-   "below200": 116,
-   "earn_yld": 13.5,
-   "triggered": true,
-   "why": "고등교육 규제 강화 및 비용 상승"
-  },
-  {
-   "code": "FISV",
-   "name": "Fiserv, Inc.",
-   "universe": "SPX",
-   "sector": "Unknown",
-   "score": 0.651,
-   "value": 0.792,
-   "turn": 0.48,
-   "fscore": 6,
-   "drawdown": 75.9,
-   "below200": 231,
-   "earn_yld": 9.3,
-   "triggered": true,
-   "why": "확인 필요"
+   "why": "고금리에 따른 대출 및 금융 상품 수요 위축"
   },
   {
    "code": "NFLX",
    "name": "Netflix, Inc.",
    "universe": "NDX",
    "sector": "Communication Services",
-   "score": 0.648,
-   "value": 0.662,
-   "turn": 0.631,
+   "score": 0.72,
+   "value": 0.735,
+   "turn": 0.702,
    "fscore": 7,
-   "drawdown": 54.9,
+   "drawdown": 55.0,
    "below200": 250,
    "earn_yld": 4.2,
    "triggered": true,
-   "why": "가입자 성장 정체 및 경쟁 심화 우려"
+   "why": "확인 필요"
+  },
+  {
+   "code": "COLL",
+   "name": "Collegium Pharmaceutical, Inc.",
+   "universe": "R2K",
+   "sector": "Healthcare",
+   "score": 0.685,
+   "value": 0.82,
+   "turn": 0.52,
+   "fscore": 6,
+   "drawdown": 50.2,
+   "below200": 189,
+   "earn_yld": 16.3,
+   "triggered": true,
+   "why": "특허 만료 우려 및 제약 섹터 전반의 투자심리 약화"
+  },
+  {
+   "code": "STRA",
+   "name": "Strategic Education, Inc.",
+   "universe": "R2K",
+   "sector": "Consumer Defensive",
+   "score": 0.665,
+   "value": 0.659,
+   "turn": 0.672,
+   "fscore": 8,
+   "drawdown": 54.4,
+   "below200": 116,
+   "earn_yld": 13.5,
+   "triggered": true,
+   "why": "고등교육 등록률 정체 및 비용 증가 압박"
   },
   {
    "code": "LRN",
    "name": "Stride, Inc.",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.627,
-   "value": 0.631,
-   "turn": 0.622,
+   "score": 0.633,
+   "value": 0.638,
+   "turn": 0.627,
    "fscore": 6,
    "drawdown": 53.2,
    "below200": 219,
    "earn_yld": 13.2,
    "triggered": true,
-   "why": "온라인 교육 시장 성장세 둔화"
-  },
-  {
-   "code": "ARM",
-   "name": "Arm Holdings plc",
-   "universe": "NDX",
-   "sector": "Technology",
-   "score": 0.619,
-   "value": 0.312,
-   "turn": 0.993,
-   "fscore": 8,
-   "drawdown": 60.0,
-   "below200": 100,
-   "earn_yld": 0.6,
-   "triggered": true,
-   "why": "높은 밸류에이션 부담과 성장주 조정"
+   "why": "온라인 교육 시장 경쟁 심화 및 성장 둔화"
   },
   {
    "code": "TRIP",
    "name": "TripAdvisor, Inc.",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.619,
-   "value": 0.699,
-   "turn": 0.522,
+   "score": 0.627,
+   "value": 0.71,
+   "turn": 0.525,
    "fscore": 7,
-   "drawdown": 72.6,
+   "drawdown": 72.2,
    "below200": 221,
    "earn_yld": 12.0,
    "triggered": true,
-   "why": "여행 수요 회복 지연 및 경쟁 심화"
+   "why": "여행 수요 둔화와 온라인 플랫폼 간 경쟁 격화"
   },
   {
    "code": "CLB",
    "name": "Core Laboratories Inc.",
    "universe": "R2K",
    "sector": "Energy",
-   "score": 0.617,
-   "value": 0.505,
-   "turn": 0.755,
+   "score": 0.623,
+   "value": 0.513,
+   "turn": 0.758,
    "fscore": 7,
-   "drawdown": 65.4,
+   "drawdown": 65.9,
    "below200": 150,
    "earn_yld": 10.7,
    "triggered": true,
-   "why": "시추 활동 부진에 따른 실적 둔화"
+   "why": "전통 에너지 시추 활동 감소와 실적 부진"
   },
   {
    "code": "ODD",
    "name": "ODDITY Tech Ltd.",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.604,
-   "value": 0.689,
-   "turn": 0.501,
+   "score": 0.612,
+   "value": 0.7,
+   "turn": 0.504,
    "fscore": 6,
-   "drawdown": 82.1,
+   "drawdown": 82.0,
    "below200": 223,
    "earn_yld": 14.3,
    "triggered": true,
-   "why": "신규 브랜드 성장 지속성 확인 필요"
+   "why": "신생 뷰티 브랜드의 성장 둔화 우려"
   },
   {
    "code": "ROOT",
    "name": "Root, Inc.",
    "universe": "R2K",
    "sector": "Financial Services",
-   "score": 0.601,
-   "value": 0.614,
-   "turn": 0.585,
+   "score": 0.609,
+   "value": 0.624,
+   "turn": 0.59,
    "fscore": 6,
-   "drawdown": 76.6,
+   "drawdown": 76.7,
    "below200": 250,
    "earn_yld": 61.0,
    "triggered": true,
-   "why": "자동차 보험 손해율 변동성 확대"
+   "why": "자동차 보험 손해율 악화와 규제 리스크"
   },
   {
    "code": "ADNT",
    "name": "Adient plc",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.591,
-   "value": 0.786,
-   "turn": 0.354,
+   "score": 0.601,
+   "value": 0.802,
+   "turn": 0.355,
    "fscore": 6,
-   "drawdown": 58.8,
+   "drawdown": 60.4,
    "below200": 185,
    "earn_yld": 13.9,
    "triggered": true,
-   "why": "완성차 생산 부진 및 원가 상승 압박"
+   "why": "자동차 생산 부진 및 원가 상승 압력"
+  },
+  {
+   "code": "LVS",
+   "name": "Las Vegas Sands Corp.",
+   "universe": "SPX",
+   "sector": "Consumer Cyclical",
+   "score": 0.59,
+   "value": 0.625,
+   "turn": 0.547,
+   "fscore": 8,
+   "drawdown": 46.3,
+   "below200": 183,
+   "earn_yld": 8.6,
+   "triggered": true,
+   "why": "마카오 카지노 시장의 회복 속도 지연"
   },
   {
    "code": "MNTN",
    "name": "MNTN, Inc.",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.582,
-   "value": 0.558,
+   "score": 0.589,
+   "value": 0.57,
    "turn": 0.613,
    "fscore": 7,
    "drawdown": 83.2,
@@ -553,15 +217,90 @@
    "name": "Hub Group, Inc.",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.58,
-   "value": 0.729,
-   "turn": 0.399,
+   "score": 0.588,
+   "value": 0.742,
+   "turn": 0.401,
    "fscore": 6,
-   "drawdown": 57.0,
+   "drawdown": 57.6,
    "below200": 105,
    "earn_yld": 12.1,
    "triggered": true,
-   "why": "화물 운송 수요 감소 및 마진 압박"
+   "why": "화물 물동량 감소와 운임 하락 여파"
+  },
+  {
+   "code": "JBI",
+   "name": "Janus International Group, Inc.",
+   "universe": "R2K",
+   "sector": "Industrials",
+   "score": 0.578,
+   "value": 0.815,
+   "turn": 0.288,
+   "fscore": 6,
+   "drawdown": 74.4,
+   "below200": 252,
+   "earn_yld": 17.2,
+   "triggered": true,
+   "why": "상업용·주거용 건설 경기 둔화 영향"
+  },
+  {
+   "code": "BBW",
+   "name": "Build-A-Bear Workshop, Inc.",
+   "universe": "R2K",
+   "sector": "Consumer Cyclical",
+   "score": 0.575,
+   "value": 0.72,
+   "turn": 0.399,
+   "fscore": 6,
+   "drawdown": 63.2,
+   "below200": 207,
+   "earn_yld": 15.9,
+   "triggered": true,
+   "why": "소비재 경기 둔화와 재량 소비 위축"
+  },
+  {
+   "code": "ICFI",
+   "name": "ICF International, Inc.",
+   "universe": "R2K",
+   "sector": "Industrials",
+   "score": 0.573,
+   "value": 0.468,
+   "turn": 0.702,
+   "fscore": 7,
+   "drawdown": 52.4,
+   "below200": 134,
+   "earn_yld": 6.8,
+   "triggered": true,
+   "why": "정부 계약 예산 집행 지연 및 마진 압박"
+  },
+  {
+   "code": "SHOE",
+   "name": "Shoe Station Group, Inc.",
+   "universe": "R2K",
+   "sector": "Consumer Cyclical",
+   "score": 0.572,
+   "value": 0.837,
+   "turn": 0.247,
+   "fscore": 6,
+   "drawdown": 75.2,
+   "below200": 225,
+   "earn_yld": 17.1,
+   "triggered": true,
+   "why": "확인 필요"
+  },
+  {
+   "code": "UPWK",
+   "name": "Upwork Inc.",
+   "universe": "R2K",
+   "sector": "Communication Services",
+   "score": 0.571,
+   "value": 0.639,
+   "turn": 0.488,
+   "fscore": 6,
+   "drawdown": 63.3,
+   "below200": 205,
+   "earn_yld": 3.9,
+   "triggered": true,
+   "why": "프리랜서 플랫폼 간 경쟁 심화와 기업 지출 축소"
   }
  ],
  "funnel": {
@@ -572,38 +311,16 @@
    "오늘 52주 신고가": 5,
    "거래정지/저유동성 제외": 0,
    "유효 신고가": 5,
-   "시총 $300M/거래대금 $5M 통과": 5,
-   "G1 신고가나이 단독 통과": 0,
-   "G2 하락이력 단독 통과": 1,
-   "G3 바닥횡보 단독 통과": 5,
-   "T 거래량 단독 통과": 0,
-   "T 정배열 단독 통과": 5,
-   "T 상대강도 단독 통과": 2,
-   "T 돌파신선도 단독 통과": 3,
-   "게이트 3개 이상": 0,
-   "트리거 전부 통과": 0,
-   "최종후보 (가격+트리거만)": 0,
-   "어닝임박 배제 후 매수가능": 0
+   "시총 $300M 통과": 0
   },
   "R2K": {
-   "Russell2000 전체": 1951,
-   "가격 데이터 확보": 1941,
-   "히스토리 900일 이상": 1751,
-   "오늘 52주 신고가": 57,
-   "거래정지/저유동성 제외": -10,
-   "유효 신고가": 47,
-   "시총 $300M/거래대금 $5M 통과": 47,
-   "G1 신고가나이 단독 통과": 5,
-   "G2 하락이력 단독 통과": 23,
-   "G3 바닥횡보 단독 통과": 31,
-   "T 거래량 단독 통과": 1,
-   "T 정배열 단독 통과": 47,
-   "T 상대강도 단독 통과": 15,
-   "T 돌파신선도 단독 통과": 15,
-   "게이트 3개 이상": 0,
-   "트리거 전부 통과": 0,
-   "최종후보 (가격+트리거만)": 0,
-   "어닝임박 배제 후 매수가능": 0
+   "Russell2000 전체": 1949,
+   "가격 데이터 확보": 1939,
+   "히스토리 900일 이상": 1749,
+   "오늘 52주 신고가": 54,
+   "거래정지/저유동성 제외": -8,
+   "유효 신고가": 46,
+   "시총 $300M 통과": 0
   },
   "SPX": {
    "S&P500 전체": 503,
@@ -612,55 +329,44 @@
    "오늘 52주 신고가": 27,
    "거래정지/저유동성 제외": 0,
    "유효 신고가": 27,
-   "시총 $300M/거래대금 $5M 통과": 27,
-   "G1 신고가나이 단독 통과": 0,
-   "G2 하락이력 단독 통과": 4,
-   "G3 바닥횡보 단독 통과": 27,
-   "T 거래량 단독 통과": 0,
-   "T 정배열 단독 통과": 27,
-   "T 상대강도 단독 통과": 9,
-   "T 돌파신선도 단독 통과": 13,
-   "게이트 3개 이상": 0,
-   "트리거 전부 통과": 0,
-   "최종후보 (가격+트리거만)": 0,
-   "어닝임박 배제 후 매수가능": 0
+   "시총 $300M 통과": 0
   }
  },
  "rejects": [
   [
    "not_drawn_down_enough",
-   1550
+   1554
   ],
   [
    "illiquid",
-   191
+   186
   ],
   [
    "price_too_low",
-   181
+   183
   ],
   [
    "not_neglected_long_enough",
-   167
+   166
   ],
   [
    "no_price_history",
-   74
+   75
   ],
   [
    "dilution",
-   74
+   75
   ],
   [
    "already_recovered",
-   25
-  ],
-  [
-   "mcap_too_small",
    24
   ],
   [
    "structural_decline",
+   21
+  ],
+  [
+   "mcap_too_small",
    20
   ],
   [
@@ -669,11 +375,11 @@
   ],
   [
    "interest_coverage|dilution",
-   16
+   15
   ],
   [
    "interest_coverage",
-   14
+   15
   ],
   [
    "leverage|liquidity",
@@ -704,31 +410,35 @@
    5
   ],
   [
-   "interest_coverage|structural_decline",
-   4
-  ],
-  [
-   "interest_coverage|negative_equity|dilution",
-   4
-  ],
-  [
    "interest_coverage|liquidity",
    4
   ],
   [
-   "interest_coverage|leverage|dilution",
-   3
-  ],
-  [
-   "leverage|dilution",
-   3
+   "interest_coverage|structural_decline",
+   4
   ],
   [
    "liquidity|dilution",
    3
   ],
   [
+   "interest_coverage|negative_equity|dilution",
+   3
+  ],
+  [
+   "interest_coverage|leverage|dilution",
+   3
+  ],
+  [
+   "interest_coverage|liquidity|dilution",
+   2
+  ],
+  [
    "negative_equity",
+   2
+  ],
+  [
+   "leverage|dilution",
    2
   ],
   [
@@ -736,12 +446,16 @@
    2
   ],
   [
-   "interest_coverage|liquidity|dilution",
+   "liquidity|negative_equity",
    2
   ],
   [
-   "liquidity|negative_equity",
-   2
+   "interest_coverage|leverage|negative_equity|structural_decline",
+   1
+  ],
+  [
+   "interest_coverage|leverage|liquidity|negative_equity|dilution",
+   1
   ],
   [
    "interest_coverage|dilution|structural_decline",
@@ -752,23 +466,7 @@
    1
   ],
   [
-   "interest_coverage|leverage|negative_equity",
-   1
-  ],
-  [
-   "interest_coverage|leverage|negative_equity|structural_decline",
-   1
-  ],
-  [
    "interest_coverage|leverage|liquidity|negative_equity",
-   1
-  ],
-  [
-   "interest_coverage|leverage|liquidity|negative_equity|dilution",
-   1
-  ],
-  [
-   "interest_coverage|negative_equity|structural_decline",
    1
   ],
   [
@@ -780,7 +478,23 @@
    1
   ],
   [
+   "interest_coverage|leverage|negative_equity",
+   1
+  ],
+  [
+   "interest_coverage|negative_equity|structural_decline",
+   1
+  ],
+  [
+   "interest_coverage|negative_equity",
+   1
+  ],
+  [
    "liquidity|structural_decline",
+   1
+  ],
+  [
+   "liquidity|negative_equity|dilution",
    1
   ]
  ],
@@ -939,7 +653,7 @@
   },
   {
    "date": "2026-12-03",
-   "highs": 79,
+   "highs": 78,
    "gate3": 0,
    "buyable": 0,
    "dv_candidates": 20,
