@@ -1,758 +1,607 @@
 {
- "updated_at": "2026-12-04T20:47:40.362956+09:00",
+ "updated_at": "2026-12-05T03:33:30.432777+09:00",
  "event_notes": {
-  "why": "오픈에이아이의 내부 매출 목표 달성 실패 보도와 빌 게이츠의 AI 경고 등 기술 관련 우려가 커지면서 엔비디아와 AMD 등 관련 주식이 급락해 기술주 중심의 투자 심리가 위축된 것으로 보인다. 다만 섹터별 등락률에서는 기술 등 일부 업종이 상승세를 기록하기도 했으나, 비트코인 급락과 금리 인상 베팅에 따른 달러 강세 등이 겹치면서 금융과 통신서비스 등 여러 섹터가 하락 압박을 받은 것으로 나타났다.",
-  "watch": "시장 전반의 방향성은 고용 시장의 둔화 조짐을 가늠할 수 있는 다가오는 미국 고용 보고서 결과와 주요 빅테크 기업들의 실제 실적 추이에 따라 영향을 받을 것으로 보인다."
+  "why": "엔비디아의 분기 보고서 제출 지연 보고와 오픈AI의 매출 목표 미달 소식으로 인공지능 수익성에 대한 불안감이 재부각되면서 기술 섹터가 3.45% 급락한 것으로 보입니다. 부진한 미국 고용 지표와 AI 시장 경계감으로 증시 전반에 약세 심리가 확산되어 경기소비재와 산업재 등 위험 자산 성격의 섹터들도 하락세를 나타냈습니다. 반면 시장 불안감 속에서 헬스케어, 필수소비재, 부동산 등 방어주 성격이 강한 섹터로는 매수세가 유입되며 상승한 것으로 풀이됩니다.",
+  "watch": "엔비디아의 서류 지연 문제 해소 여부와 주요 기업들의 실제 AI 수익성 지표가 기술 섹터의 반등을 결정짓는 요소가 될 것으로 보입니다. 아울러 약화된 고용 지표의 향방과 이로 인한 연준의 금리 인하 여파가 물가에 미치는 영향을 주시할 필요가 있습니다."
  },
  "clusters": [
   {
-   "title": "OpenAI 실적 부진 및 AI 수익성 우려에 따른 증시 하락",
-   "sources": [
-    "Bloomberg.com",
-    "Reuters",
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "count": 8,
-   "items": [
-    {
-     "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-04T20:03:05+09:00",
-     "dup_count": 2,
-     "summary": "AI 우려와 실적 우려로 증시가 하락하고 채권은 상승했다."
-    },
-    {
-     "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T15:10:00+09:00",
-     "dup_count": 1,
-     "summary": ""
-    },
-    {
-     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T10:58:00+09:00",
-     "dup_count": 1,
-     "summary": ""
-    },
-    {
-     "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T19:37:40+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-04T19:27:40+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T18:32:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXNxaXVXaGhFbjNudHVIdnVMVDY0X3pfZzV1czNMOVFod2JxWVh0eEozbmlSV0xXYTFsRWhxS3J4Y0JsdkMwbzJqWmx4b1kyM1puSENGR3BYdUh3UzA1VUlEMkQ5bFhuSHhaaGJ6M2ZuNGlvX0dNLVlfM09qdGdTVzZlVERJbloyTlF2QjBQbDZJMzU0LWsxbXZ3RTVza1Bm?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T18:20:14+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-04T16:08:45+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "젠슨 황 엔비디아 CEO의 청문회 증언 및 관련 논란",
-   "sources": [
-    "Reuters",
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "count": 5,
-   "items": [
-    {
-     "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-04T09:07:42+09:00",
-     "dup_count": 1,
-     "summary": ""
-    },
-    {
-     "title": "Jensen Huang Told Lawmakers He Did Not Love Alleged Chinese Spy Alice Huang: ‘I’ve Told My Wife Everything’",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjJiWm0wX2pKNVdQLVYyaXdSWXQ0UlkzV1hHdC1fSEVFejVISk1kR2ZZbzhhQVZmTjcwbFFwc3REZG5wQ2Q0aXFfcVl6Sm80MlcydmdxSUhlRnhHek5BeUwzX3RTb0RFWm9NR1dsczlRUGdEZ0laeGIzS09xMVk1cFE1NmN0RGVIb29KblFDbWdjTWUtMUt5VUw0cW0?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T10:58:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1ZnbWV5b0R0MXBZUTRIMUoyMldCczJCU3llUXhhUnBSUndiem4yVkJscjJMTzFTYWRlSVM1TmdSam9uNWpjZ2tDbzVXSDN0bTRVbEdBZW92cFVYR2tqdm9YdUl5a0prZUlLRDhuUDBhcjN2cFRvME9uelMtRm5OT1JHWE45YXZrNWIxWE0zVGo3WUx5T3ZZ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T10:36:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmN4UFJHQl9yNXBjOXV0MVBpU1U3MkJZSS1jMUtSei1qSVcwUGN4dDhxR3N6NEQ5ejRmRHUydmN2bHpYRk1QN2h5djRlX18zNG02cDlUak5pZ2x1aFN5emFpbDF3ZkxMaWlWQmNtVEZyYkU3S3lRRHktQTdQX2VscmJJclI1VXJnS21jdjdScXNlUQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T08:08:27+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T06:54:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "비트코인 폭락과 암호화폐 시장 우려",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 3,
-   "items": [
-    {
-     "title": "'Code red': Coinbase CEO sounds the alarm as Bitcoin's collapse deepens",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXh3WmtZRGlDOWNkTzN0Nkg0eWpodW0wcmpGQTRLeFExcm5hSmhfV1RjbENVb0k2VU1odE5UN3c4SjlkakN1MUNhOE5FT1NsNWUxYzJndHNKN1RLd1BtQWtMQ2NJSmxONnNCYkcxZXA2N0JVUXJaMm9CeEdZWG9JZFljcFZxb3ZCamEyUVlQc3g0U2dVQ1M3R3A2OHFWaUM2LUM3aU9VTjFiQ0ZZcXpQR1RPbGI1bUMyNldZbzJZVFowX001elhweXZRUQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T19:09:21+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRS0zTkhHQlhnYW5KYWZ4OFhOZkxMZl9ITzNGdnpRVzZRWDB2TUFEV2w5Y2ZVeW5ObTM4ZlI1bDdCSnNiR2E2OXdRdlh0c0k1TzB3UW8tc2wyQ3MxWlNXbUFQbzNqcVZuU2o2Z0k4cjNQOUFOd3JHTm1SVDgyMUpfR01LS21wel9DdEhtNVZQMXRjbVlpRFdDeElUY09FSEktem8w?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T10:39:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVRGUXVLclRQaDNjbThGRzB3Y0t5VzA5cWdPVmt1TC03eVZBbXljT2Z4QU9oUF8tdlljVlY3eTlZMEwxRUZPbDlMTEV5TG5ybl93UklhdzFWeWhGNEtYaG5wT3U5dnJXSlFKVzdXYzNzZmJodkJDMExVT09hUXB0ZEh2Wk0ybG1YdEZwdXNrOTJhSzA?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T07:16:41+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "미국 고용 보고서 및 노동 시장 전망",
-   "sources": [
-    "WSJ",
-    "Yahoo Finance"
-   ],
-   "count": 2,
-   "items": [
-    {
-     "title": "Friday's jobs report is expected to show a labor market that's back to slow growth",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkZlaGViQlZuNVlDalpLdUlvRWhxNW05YVp0QUhBMDQ0V2QxUUpibHNxbXM1OC1yQnJrWTJ5QmVHa3pZdE5SbFlhd3ZUUzdTNUhHSEVJZ1VLalk1OVNGMzNRcngwLVEzeVcxYzllUl96dXF4ZThzRnFNcjFoYjdfeTZtd2RJeHFTTVRkQU5adFFhUS1HU0gyZGd1QWpmaXhGYUxFN2dDUzY4aU1zQXQ0a1o2MUJGR0dwdVMxU2hEeTdLbTIxNVM2OGRuVkFUZmpQNndF?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T18:48:07+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hzTFUtb2JCeGtKM05nWVd6WmxReTRfM2o3MTMycE9GX3JfYWdLekhJa0FnMjJnOEc2dElnc1QxYmlkVVNMbGFiOE5Eb3BodER6MjRwSS1wb2tkUFdISVNKMC1Gb0dDLUVfbXowTDFkTVdFXzBFdGRCUTJHSjZLd1A0V29Ia05qYXA4Q2VoOGg2ZG8xeE4taVpVMmc?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T18:18:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "AI 보안 경고 및 양자 암호화 관심 증가",
+   "title": "엔비디아 및 AI 관련주 주가 하락과 시장 영향",
    "sources": [
     "Barron's",
+    "Bloomberg.com",
+    "CNBC",
+    "Reuters",
     "Yahoo Finance"
    ],
-   "count": 2,
+   "count": 15,
    "items": [
     {
-     "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDRraUhtRWRrVW5PMjFIYzNEOHBpTWFvYXhWdkZzZHR1bktHdUtaajhYQjA4dDBXc1BSOTJJZTF1d1J3a2FQZXZHM1UtRENRMU9xcFhTYkU0RDctdXBsT1ZEVUJyUlYxeEtPMkVOTGxJbS1JQXI4VFB5eUpzcXotRHhwWlpzU1lZaXFtak90dUxyUUk?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T07:58:52+09:00",
-     "dup_count": 0,
-     "summary": ""
+     "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-05T02:12:43+09:00",
+     "dup_count": 2,
+     "summary": "엔비디아와 OpenAI가 촉발한 AI 우려로 월스트리트 증시는 하락했다."
     },
     {
-     "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fOUlBd1pNbDNXclhVT1dUYnE0T1dTRDQ0aWNyaTVfRl9wd3Zydno2OHR6Zm5pSDJ2blZZSkNSbVdUN2c5T3pQZmdlaHg2czNxNHAtaENSVEdHVHd5c01EbElkU3Q?oc=5",
-     "source": "Barron's",
-     "published": "2026-12-04T07:13:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "미국 달러화 강세와 금리 전망",
-   "sources": [
-    "WSJ"
-   ],
-   "count": 1,
-   "items": [
+     "title": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-05T01:40:35+09:00",
+     "dup_count": 2,
+     "summary": "OpenAI 관련 보고서가 수익성 우려를 자식시키며 증시가 하락했다."
+    },
     {
-     "title": "Dollar Gains on Rate-Rise Bets, Weaker Risk Sentiment",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T18:17:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "인도의 기준금리 인상",
-   "sources": [
-    "WSJ"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T17:43:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "빌 게이츠의 AI 경고 및 일자리 영향 발언",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ1h3VmxzN1JKcU9BczRVMDBwa2h1eVZlaE1fa1lfSmd1Y2RlWWx3MHdsdHZVaklvWnBDRmFBSENMWlgxMnRYWmg1UDBWZW90YUxnYUI0VWVsTGl1eDRHWHdCX3o2UHRBT05BSXI5anRfb0VzNFlxN1F2QnpfWGpIWFNxdVpJY215LVZVNjVJOEMwRTV5bEJucmV3NVVvLWZ4ZWQzcmpPenJVX0RVdGJpYldVVTRoS1Q1LVpET1Fnb3NTS1BsM3B5aFJaUU54bHo2QkRKSl8xbVIzcS1xc2VJcW85VnNJTldY?oc=5",
+     "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzR1M2NPa2gxNFdNMmRuWUNYamI5cG1JR1l0SHNmX3pnVEhuQVRaMHdRVUNzVjFqS3g3U19mUnJPb1NZMENaelFNWTFnZGVxeWxUOXpKMkJ1czhBZmlSckZZbW9RX0p4aU9OMFQxcVhnZWxFek5XQk42VTlJZFpHWXBUUHZxWlVKanRaSXIzXzVQOWVJdENxYg?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-04T17:02:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "빌 게이츠, 워런 버핏 관련 발언 및 마이클 버리의 소회",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Bill Gates ‘Heartbroken’ By Warren Buffett’s Passing, Michael Burry Says He Might Never Have Become An Investor Without Him",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkpLVW9hWmt2YlRTNlRFTm5faVhHeGZZeHFxVXc5NXFqQkc0bklpYzVjY25ZVW1sbzdFSVBoejg4Um5lN2c5dC1YYzQ3UWl3Y3NsdXRTbi1ETXp3TmI5Vks4aXliRlBnejNNbUgtTmluLTR4dG5jTUdYQi1kS3hRV0J0eko3dGVFUDkxUGttS0VvLUJzcWFDeUZXTGFmWW1QYkhoZQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T13:30:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "트럼프의 AI 태스크포스 외부 감사 기한 설정",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFluS29Pdm1uc0x0Y0lwcEc4WDd5dVRHaDRIQXZpeUo2aW54R29NLUExREJncGpMVjI0clNCdHlaanNLam5kZXhvbGxTYmpGV3kyd2p0YmFYcUQtSHVmVldwVTNjeXFyUUJGYWMzRWp4M0QyYkNwUmEtY3FwQXZHeVg0TnZuRHUyeTdJVklXSmhHdw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T11:31:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "앤스로픽 나스닥 100 지수 편입",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T10:22:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "AI로 인한 일자리 손실",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "AI blamed for more job losses last month — but still far less than doomers’ dire predictions",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmYtX19DVzNLdGF0SWtCczRoWjY1OWgwN0VRZGswVDNBNHg0cElweVNySmVOV240c2VvaXV4bXNWR2lyV045bGV4TTBpN19SOVBNX0JuYmVnQ0VNVnEyRjhrN1loT2djUWotSmRwTG9xNk5rTDFRaHl3X09qT0pKdmlpZnVCOG5nTWRB?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T09:09:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "스페이스X 가치 전망",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3BYUHhBNjhaS0wtSC1DSHduQUZwVXJoeEtzaVdCaThHazczRG91Wi1NM0RSZXJPMklrQWd0ajQtRU9GUTRCcUhpc29la3k1OVlKMDJWY3ZVS0pwUndnQmgzc2tGRzB3cmdhX1BwNzNaRFF0Nkp6M0xGcTJOYkRINEMxcVZxcVRwSElXTjJ0MFA3QW1R?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T09:07:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "저평가된 주식 종목 추천",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "5 Undervalued Stocks With Massive Upside Potential Right Now",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnA1MmNYY3NZZVNQV3o1VkQxVjdCSVBydTBsUlhvSUhCREk1ZUlRRHdNdkZ1VlU0VGRTcUpyMUFtTExoSllmVkU1TnFaalRlLUhweFFFaW92TGE2ckthOEtLdDZ2enJvSFJmaDBkS2dkTUFqZzlld253Xzk4LXhNWlpmbDlhY0UwNFJzaVRZM0xPTGdLTWxONWdZZjBkVmR3X1E?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T08:00:31+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "울타 뷰티와 NFL 파트너십 체결",
-   "sources": [
-    "WSJ"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Ulta Beauty Inks Partnership Deal with NFL",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQURpTDlVMC1hemt6amRoT2VnZnhYYk93MGlERGJkTDFmX2doMmY3bldTelFmd05rbGM4dHZPTEF2TkttcTJQMWRSM1huSmY2SXRiWF9OVlRmdzVYZDh2MjdBREt6SUpwVVBwXzJWckY2bGNHMGlsaEpYYTJEZkJzVnM2VjRnMjRmSXdIYktiLWJCT0ZTekJpQ0pCQjQxM2Yx?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T07:43:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "트럼프와 연준 의장의 경제 논의",
-   "sources": [
-    "Reuters"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Trump says he spoke with Fed Chair Warsh about strong US economy",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-04T07:22:36+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "스미스 앤 웨슨 실적 전망 상향",
-   "sources": [
-    "WSJ"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1lLVh5VGpnY0Y1NVc5eTE2M3dMZGJHeW1oNmdaVk9tOFFULUF6V1JET21MM0FfYWMtWlIzOVA3amlObnMwZHltQ3FyaDBvMmZlbHZ2eklUZ1R1OF9lT1hyd0NfT1gxTnJoS0F0X3lzSEZJZ2pqdU01UEM5MXVIdnowcUd3N3phcWt5STJTQ21idDU3RUxWZWR1aml0QllZZWFSUV9Md1k1Q0FxTzExMw?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-04T07:18:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "네오클라우드(코어위브 등) 분석",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlFjdHhLaVVWRWZQem5YTlBGcHZQSUxZQ1FBaE16R2o4eDVnOGl6WjllVm5IdjExUy1FZERRMFZSUzZWSFRwNHo0eGpYd0g4VW0wdXVfOFZLN1Zfem81Y2hrRWJfLUZjeFFRT2thY3piendfN2l1Q0JrM09vRXFueFRiZXNodmQyZm5xMFFVTlg4V05lSGRjUU1nM0xfQQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T07:05:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "title": "연중무휴 주식 시장 도입 준비",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMldsb3Mxck4zWDIxZnNlZWdERHZHdnlqbV9ZaEZEVTdhVzdKejFtTDFHWW9LVUlOVmFwYTBFTlZGYm1iUVNxZ1lGTnBQMVB2QVJ4LTdCMDN0eHRzOE9nTklOVzFQaW1UUXNXRUVFUUVJaGhJa2Z3czZqSDRlQUxfR2NQVW9zQ0dpZ2dQSW50Znl6VHVhZ3M2UmJFM2dfa2Zh?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T07:00:21+09:00",
+     "published": "2026-12-05T01:24:38+09:00",
      "dup_count": 1,
-     "summary": ""
+     "summary": "OpenAI 매출이 목표에 미치지 못했다는 소식에 엔비디아는 8% 하락했다."
+    },
+    {
+     "title": "Stocks slip on Nvidia filing delay",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-05T00:46:07+09:00",
+     "dup_count": 1,
+     "summary": "엔비디아의 공시 지연 여파로 증시가 소폭 하락했다."
+    },
+    {
+     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04T23:31:28+09:00",
+     "dup_count": 1,
+     "summary": "OpenAI 매출 우려로 AI 관련주와 반도체 주가가 급락했다."
+    },
+    {
+     "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYkZPMFVqUjQ1cnFDdTZPU01LWE5lZ09iX21oZ1JMT1daeWd1Vk9aNnZDY0taS0FfRTlSWEFqcHJmTXFLemduSlFubWFBVmtpelpOZ21lZWJkSDREYi1BaVkzdHBycEkxLTVJMGc1cVdiUHI3WjhxX2hVSEttWU5ZWTBoSjk0QXhYTTh0bmtiODRHNEZYVjBPWHVpNkVSMkxPLU1MaWZESks0VmhTOUFULU1Odkw2QQ?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-05T02:52:03+09:00",
+     "dup_count": 0,
+     "summary": "숏커버링으로 반등세의 지속성에 대한 의문이 제기되고 있다."
+    },
+    {
+     "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T02:28:56+09:00",
+     "dup_count": 0,
+     "summary": "마이크론이 치고 나가는 동안 엔비디아는 부진한 흐름을 보인다."
+    },
+    {
+     "title": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXNRQ1VFSTI2R20zc1NESndxSXFhNjF3b1BFSFVPTUxoU2pvcEpYYlJUa2FzM05QSS11UVQybWw5Wnl0UEpmbEYyemluT3NHOFlCR1JsV2VpN3psdEVMNHRYYmhGM2VOTEJfM1V5ZWxQcXZBZ3JGdXRPYUViMTRhZFVORFB4clcxS2txUmFPNllSYm5CdkE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T02:05:00+09:00",
+     "dup_count": 0,
+     "summary": "엔비디아의 분기 보고서 제출 지연 소식에 나스닥이 하락세를 보였다."
+    },
+    {
+     "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+     "source": "Barron's",
+     "published": "2026-12-05T01:46:00+09:00",
+     "dup_count": 0,
+     "summary": "엔비디아, 마이크로소프트 등 주요 종목들이 오늘의 증시를 설명한다."
+    },
+    {
+     "title": "Why Did Micron Stock Drop on Friday?",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcndFTzlrWFJxYndadkROdjhPWWdNSUdhQ3hXZlNDdDE1bGI2MmtTRXlOcTdwVmd1V1lQWXZrTkpoamZYRmh6bC11bXlaSHhPUFFqQTYta0pJYzJwVmh4aHpBSTlYNGNfREM0R1UzRWplYnlBYl9URjJKd3Q3VXJzMVowSUdMZ1BLUUxUeXhHLXNqZ2l1?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:41:42+09:00",
+     "dup_count": 0,
+     "summary": "마이크론 주가가 금요일에 하락한 배경을 분석했다."
+    },
+    {
+     "title": "Why Goldman's tone on Nvidia just shifted after Jensen's hearing",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeFJhT0t3NmdVcExSWVM2ajNxdGVqTl8yZXA2ZGk2MlpPOEUxcXRkYXVXcEFkWlhoaTdTUVdIN24xS3h4a1JhVml6bHJHMzZBRGNuVXVxTlBReHYxTkFtQ1dGWkV1a0ZmNXZBWmtsbnBMamVycjFOOWRlYk9aR0JBTGZyT1ZDaHFqMklwMjNtWHYwOUltWTZLMDdCQWEtTkg2WU1NSE55VVE1TmV6MlE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:53:00+09:00",
+     "dup_count": 0,
+     "summary": "젠슨의 청문회 이후 엔비디아를 향한 골드만삭스의 태도가 변화했다."
+    },
+    {
+     "title": "Trump says Huang should remain at Nvidia, but his full-throated defense is softening",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkRrb1ZhbFBBTWFSNjB5aGRSVUJWTmNLMDFVcWxUVkl4Q3dRUzh4M2lsU0FGbTBzTm81cXI2UEZsS3U2V051bU5oaGRkVXdoTXI1UzdDN1BWZ0p1aVpkVkhOYlB0N1h3YnZuTlFkZUJVT0pFMkRIRmhUelFITTR4X04wWmlTYnNsc09YMmx1ZElIU3dPZF82M1RHekdjVUpJakFxZHBsRUNvemx5cVFwSlJaS21KSmtXZUFTbU1NOFd1N1pPcHZ4UzhBQXpkeFItZnlJQmZEdw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:39:58+09:00",
+     "dup_count": 0,
+     "summary": "트럼프는 황이 엔비디아에 남아야 한다고 했지만 방어 태세는 약화됐다."
+    },
+    {
+     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
+     "source": "CNBC",
+     "published": "2026-12-05T00:19:13+09:00",
+     "dup_count": 0,
+     "summary": "OpenAI의 매출 목표 우려가 나스닥 선물 시장에 하방 압력을 가했다."
+    },
+    {
+     "title": "OpenAI Hits a Raw Nerve for the Stock Market",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaFp0aG9Lc0hkRnhlSU13VlFlczV2VC1fSk14ZE1uTUhqYzExQ1dOeDNGM0JfQndydTVmNXpwYVVST0x0TTkxM0k0R0RtdG9kTkJnUzlrSkw1eWhIZGFjTE9rMFJXQXowS0RtWGZWNUN0Y3RMczlUbmNTeHhCNXBGRQ?oc=5",
+     "source": "Barron's",
+     "published": "2026-12-05T00:15:00+09:00",
+     "dup_count": 0,
+     "summary": "OpenAI가 주식 시장의 민감한 자극제를 건드리며 파장을 일으켰다."
+    },
+    {
+     "title": "Nvidia stock drops amid renewed AI trade jitters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04T23:54:28+09:00",
+     "dup_count": 0,
+     "summary": "AI 관련 우려가 다시 부각되면서 엔비디아 주가가 하락세를 기록했다."
     }
    ]
   },
   {
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "title": "기타 주식 및 기업 뉴스",
    "sources": [
-    "CNBC"
+    "Yahoo Finance"
    ],
-   "count": 1,
+   "count": 11,
    "items": [
     {
-     "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllUMEpzNWU1SVRyWnpiSzR2RkUyY1ZUVG9DZ09sR091M2N6VlBoT3RVN2Z5V2VvYTRuZHc0MHFHZHNwVFpoOUNBY19jQ25RdW4xY0NUU2ZYWjg2dVlJNURMbjJwS09pemQ4RmJfa096NmJxYlM4ZW5hd1dma1NTNHpneWxzMEXSAYwBQVVfeXFMT1JqUkMwdDJYTk5acHg4V29IeE5IQmlSRFFrV0pCbUp0ZElLdXBxZmg1bllxalB3UXJoNzBGamI3N0JMNXQzaG9UNWcyVkhZaDA3cmt4V0hHWFFZRlRNakFvN1hwVlVSSUFxQnNpT0R3bDU5UHhRMDU5X1hrLXVMT09wWHIxeHphSzJpdmQ?oc=5",
-     "source": "CNBC",
-     "published": "2026-12-04T13:57:00+09:00",
+     "title": "You Bought $50,000 of the Dow’s Highest-Yielding Stock 10 Years Ago. Here’s Your Balance Today",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFhzYzAxaFNLallNZXQ5cnhUVl9Pb3RsWElnVjQ0Y0x4ajdnLTdCRkNuUWJ0Uzl5VlZReGktWUZFMTdFZHRaTkJ6c1FjQU9QZkpSSDZOVEd5M3ZfMV9zdXhvQi1VZkFZeFQ4TzVHTEtWbnB0d0k0MjNsNWFwVU1KNDVDVnl5a3JLTFRQRWtncW9ESDd6?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04T23:32:36+09:00",
+     "dup_count": 2,
+     "summary": "10년 전 다우 고배당주에 5만 달러를 투자했을 때의 잔액을 계산했다."
+    },
+    {
+     "title": "Mike Rowe: America's AI boom may not have enough people to actually build it",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObER5QXBiVmpEenh4RXVNeHBSNTBsQWZPMkFMY1BWUUZpVnhsOWRlY2hyRGZ5TldKYzNuNWNCMmtuR1JOUWdCbVFhSDVTbWJZSHZLR2QwWWgtMTRXczhfcnpubnQteTRKa3NXb09GVjBQaUdRWDN6ZkgtRkNTWWVBRENLVUVqWkhITGFZUTYwT2FfVUwybUdncTF1VFF1emJ0Tlp1STI4RVFReG9Yem5lbDZrcWM4aVR1VXFxUWN3b1RtWExUUVJsWUJ1bw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:44:45+09:00",
+     "dup_count": 1,
+     "summary": "마이크 로우는 미국의 AI 붐에 건설 인력이 부족할 수 있다고 경과했다."
+    },
+    {
+     "title": "What a combined Tesla and SpaceX would look like in one chart",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmVEZHBGTVk4eE4ydkVGZ1RKZXdFQ0szUHhsWUFSVjd6LUx0am5GbnFnTk5YMGZGRjBuYWJYMGpPY25kbkoyWlZ6V1FKbGQxd0ZVWExDWmJ3TTdyNXhfT3pCTXBrX0lVMkkybC1jMFZobEtlb0lYR1BLN0ZVNElWNnFIWVFMMnBsWmJzZTZkWkx2SU5YUks3M3FlQWFXdFNGeXFSUmEwcUJDOHFTaHdDdVVPZzFXVWhJNU8wR0tB?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:21:56+09:00",
+     "dup_count": 1,
+     "summary": "테슬라와 스페이스X가 합병한다면 어떤 모습일지 차트로 보여준다."
+    },
+    {
+     "title": "Trade Desk stock rallies on report YouTube could let outside firms sell ads",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzFPM2lUNXNZSHpZM1gtWnFxYmNUcGdOWHpvUmxmM1Fxc3h2OTlWTnlOZ0lvTkdyVjFCMTVxQ28xa3ZnMkRJTHFCUWVkZGNsNFNaSUtmb3k2N19Rd3hqRHk1bUI4U2RCeERid2xvYjRxRGpjN1gwSk9aQ2paTHRjRGpaM3FNdER0RE02elRmVlpqUHVIV1VYbFNUZVE4SWk1dEdneEtyR09BTy04UFhLSXFTcmEwSGdNTXhCWm9uQTRjUktKNm82d2FOVFpxemE2V0FHaG13?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:48:16+09:00",
      "dup_count": 0,
-     "summary": ""
+     "summary": "유튜브의 외부 광고 판매 허용 보도에 Trade Desk 주가가 급등했다."
+    },
+    {
+     "title": "S&P 500 (^GSPC) Charts, Data & News",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05Vm8yM2lLRXFrWEhqVUdJZ3JhRWpCbjNiN3lDWGxXWkxXR1pNSzQ5S3lPcmIwYWxjRVVRN2p1Tkt6X29rWDIyaG1OLWxuODNmWFE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:42:28+09:00",
+     "dup_count": 0,
+     "summary": "S&P 500 지수의 최신 차트, 데이터 및 관련 뉴스를 제공한다."
+    },
+    {
+     "title": "Strategy’s Saylor Calls Bitcoin Quantum Fears a Marketing Campaign for Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUlSMnpXdmNZYjNDYlVTTDJ1dmo1OTVHdnlvUkJuZEFLaFRLUy14S3dweTV4ZVlmQjV1eHFJbk13NHE1V3hJN01TZjl0ZWRPbTRPZXhKby1hQ2NMLW4yWUhKcmFSSFhDSENHX3JRTEJ6b3JOQWd6eWd0aWl0Q1B1R3ZKcTN5SDhNWEMtZHI2eF9IQldlZWRVZU81dXFvTXFMblRucg?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:16:00+09:00",
+     "dup_count": 0,
+     "summary": "세일러는 비트코인 양자 우려가 앤트로픽을 위한 마케팅이라고 말했다."
+    },
+    {
+     "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:50:19+09:00",
+     "dup_count": 0,
+     "summary": "야후 파이낸스가 주식 시장 실시간 시세와 금융 뉴스를 제공한다."
+    },
+    {
+     "title": "Prediction: This Is What a $10,000 Investment in Berkshire Hathaway Will Be Worth in 20 Years",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0xFVXJpOV9IUU5yN2RHVy1oanVsaEp0NVJKWm9qQ3E0YzQ0c1NMS3ItU2I3UFU2eWFrSHhUUTdrMllIWVpBRlY5UExvMmFDRnJCdV8wWVBCU0pvWkVVN0c2ZFJMZ1diVHRyMDFSTG5NcWhhRVJyQVdHWWM5bm9EcXViRFV3aGNuMkZsOUtFWkpJeVBzdHJSTWxVTjdKRWoyNkduc3ZR?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:36:02+09:00",
+     "dup_count": 0,
+     "summary": "버크셔 해서웨이에 10,000달러를 투자했을 때의 20년 뒤 가치를 예측한다."
+    },
+    {
+     "title": "Archer Aviation To Cut 20% Of Workforce After Acquiring Boeing’s Units – Firm Eyes Up To $190M In Annual Savings",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3IyV1luTFJYamR4WnlFbGdYbXJqSDBDdDQwS19OUEpLa3I2eFpMTVlXZmlHVmp4UVBCTVlSNXVkcGk3bHFiUDZjanMtaXBJUm10Y0xtbkZXVUtpVTh1SlJNN2FjRWU2UDdYY1hSNE1ReldsMEdncV9lLWJRM0ZLMGxTVWpCdm44SlpDTlNITGFSNks4MGJkN1UxVHdUdw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:24:10+09:00",
+     "dup_count": 0,
+     "summary": "아처 에비에이션은 보잉 부문 인수한 뒤 인력 20%를 감축하기로 했다."
+    },
+    {
+     "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04T23:36:03+09:00",
+     "dup_count": 0,
+     "summary": "엔비디아(NVDA)의 실시간 주가, 뉴스 및 거래 내역을 제공한다."
+    },
+    {
+     "title": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGI2R0xVOVlMV0FGQXBQX3Nua2FnaGdWRHZDcEo3cGlqNjV3TFU0MGFvZDNGTGt0Z0lKcy11Y2NIbzM1dkVSNms4N2hjSi1KbkJuQ2kwRGwwWi16N3ZVdWhQNUNFWnczM2hxRlkxVEwwYlJlbUNmakU0NnVKeDRrNmdVVTVxc3gwVFljODgxVEhheDFrZS16RndQRGpweHM?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-04T23:22:35+09:00",
+     "dup_count": 0,
+     "summary": "SEC가 사기 혐의로 기소하면서 프리덤 홀딩 주가가 폭락했다."
+    }
+   ]
+  },
+  {
+   "title": "미국 고용 지표 및 연준(Fed) 금리 정책",
+   "sources": [
+    "Bloomberg.com",
+    "Investing.com",
+    "MarketWatch",
+    "Reuters",
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "count": 9,
+   "items": [
+    {
+     "title": "Why November's lower unemployment rate is actually bad news",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnRvS0szVVVZR1B4MEJndWR4d0JUN2ticXBOVVhWUXNQZTBjMDktcmNOVnpxVEVuVjZQVktxUzZrODFJeldMR1JHOW93V25FUGtfVkNnelltN0hDRU4xcU5SbG1JMXhGdlB0dG5sZXZnTVA2Ujk2WlRpVjdNa1gtZmFJRUdHUkRRODZpRUVfbGVmcGZkTHN2T29zalZpR1pxN0NzYm40WU14Q3R1ajQwWi1OTXk4QQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:44:35+09:00",
+     "dup_count": 1,
+     "summary": "11월의 낮은 실업률 수치가 실제로는 악재로 해석되는 이유를 짚었다."
+    },
+    {
+     "title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
+     "source": "Investing.com",
+     "published": "2026-12-05T02:26:15+09:00",
+     "dup_count": 0,
+     "summary": "부진한 미국 고용과 AI 우려로 주가는 하락하고 채권은 상승했다."
+    },
+    {
+     "title": "Hassett ‘Intrigued’ by Idea Fed Rate Cuts Could Lower Inflation",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJvLTlEd2RudDFsWVVxcjFqMENITjZ2X25mWTY5bmpaU2N5Z0RaR29yUy1MQ1F0RDJlXy1adHJaYnl1b21YbUtwN1pqSWZEekQ2NEJwNmV5bnh5VHhUeU1NU2NWY1dPLVZWelZ0VGllSWRMZ0Z6VGMyMkVRMTBxSHRoRVRTMXQtU1FHNXpWTzdLNHpwaWRnbmlrdHpHSl9rMUVjSXNuM054ZGJER3N3dUxB?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-05T01:35:36+09:00",
+     "dup_count": 0,
+     "summary": "해셋은 연준의 금리 인하가 인플레이션을 낮출 수 있다는 아이디어에 주목했다."
+    },
+    {
+     "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
+     "source": "MarketWatch",
+     "published": "2026-12-05T01:14:00+09:00",
+     "dup_count": 0,
+     "summary": "연준의 금리 인상을 앞두고 주택담보대출을 미리 받아야 할지 분석했다."
+    },
+    {
+     "title": "Sour November jobs report isn't likely to stop the Fed from hiking rates next week",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVA5TXlUSHdMb2lGQlM4VTdqNlN2NDFuUVc4cG5PVzlPNmxjTjNlc3AzVzNIQmZjaEZRY0E5My1MZXFjZjBlNzNaQS1BOEgwU0VmUzdzMk03eXRsT3Mwc3pvYkNHVjBrQndfcTdSMFNwM1ZZNFpiWXRmUU5DamgyZVNtSWt5Qk9aejE2RjFHRG0zMGZlMks1bVlSNVdyd01SYk5yTFlZTEdtODYxMFlpbnFBZWtpdmpsa0Q3bUdYVk95VFNUWklhNVlRbEVkQ2FqY1k2MmxIZ1pHb250VlE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T01:01:50+09:00",
+     "dup_count": 0,
+     "summary": "부진한 고용 지표에도 연준은 다음 주 금리 인상을 단행할 것으로 보인다."
+    },
+    {
+     "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-05T00:53:06+09:00",
+     "dup_count": 0,
+     "summary": "미국 고용 부진으로 금리 인상 우려가 완화되며 금 가격이 상승했다."
+    },
+    {
+     "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-05T00:36:52+09:00",
+     "dup_count": 0,
+     "summary": "고용 부진으로 연준의 금리 인상 기대가 줄며 미 국채 금리가 하락했다."
+    },
+    {
+     "title": "Friday rundown: Weak jobs report and tech sector getting hit",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdG54M1dWRXV6ZFVBNDJ0MDgwcm4xRE9oeTFnZGhSWmd3RGhrVjRSZ1dqeFNFQ3lYN2RHakl4cGJ6eUZ1eFFabGo1OTNuby0wMDFFdE5obDNrQzMzS284VUo2T182VFVrVFJYLTB1T0RCdE1wNkVBcE5EY3l2b3RuY196RVA3eVRMRUZZX21BMURnWjd3V3FNSzFxYTVicHRIVmI5SkMycDYtZw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T00:22:52+09:00",
+     "dup_count": 0,
+     "summary": "금요일 시장은 부진한 고용 보고서와 기술주 타격으로 요약된다."
+    },
+    {
+     "title": "Gold Futures Curb Losses Following U.S. Jobs Report",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hzTFUtb2JCeGtKM05nWVd6WmxReTRfM2o3MTMycE9GX3JfYWdLekhJa0FnMjJnOEc2dElnc1QxYmlkVVNMbGFiOE5Eb3BodER6MjRwSS1wb2tkUFdISVNKMC1Gb0dDLUVfbXowTDFkTVdFXzBFdGRCUTJHSjZLd1A0V29Ia05qYXA4Q2VoOGg2ZG8xeE4taVpVMmc?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-04T23:20:00+09:00",
+     "dup_count": 0,
+     "summary": "미국 고용 보고서 발표 후 금 선물 가격이 낙폭을 줄였다."
     }
    ]
   }
  ],
  "items": [
   {
-   "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+   "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYkZPMFVqUjQ1cnFDdTZPU01LWE5lZ09iX21oZ1JMT1daeWd1Vk9aNnZDY0taS0FfRTlSWEFqcHJmTXFLemduSlFubWFBVmtpelpOZ21lZWJkSDREYi1BaVkzdHBycEkxLTVJMGc1cVdiUHI3WjhxX2hVSEttWU5ZWTBoSjk0QXhYTTh0bmtiODRHNEZYVjBPWHVpNkVSMkxPLU1MaWZESks0VmhTOUFULU1Odkw2QQ?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-05T02:52:03+09:00",
+   "dup_count": 0,
+   "summary": "숏커버링으로 반등세의 지속성에 대한 의문이 제기되고 있다."
+  },
+  {
+   "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T02:28:56+09:00",
+   "dup_count": 0,
+   "summary": "마이크론이 치고 나가는 동안 엔비디아는 부진한 흐름을 보인다."
+  },
+  {
+   "title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-05T02:26:15+09:00",
+   "dup_count": 0,
+   "summary": "부진한 미국 고용과 AI 우려로 주가는 하락하고 채권은 상승했다."
+  },
+  {
+   "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-05T02:12:43+09:00",
+   "dup_count": 2,
+   "summary": "엔비디아와 OpenAI가 촉발한 AI 우려로 월스트리트 증시는 하락했다."
+  },
+  {
+   "title": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXNRQ1VFSTI2R20zc1NESndxSXFhNjF3b1BFSFVPTUxoU2pvcEpYYlJUa2FzM05QSS11UVQybWw5Wnl0UEpmbEYyemluT3NHOFlCR1JsV2VpN3psdEVMNHRYYmhGM2VOTEJfM1V5ZWxQcXZBZ3JGdXRPYUViMTRhZFVORFB4clcxS2txUmFPNllSYm5CdkE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T02:05:00+09:00",
+   "dup_count": 0,
+   "summary": "엔비디아의 분기 보고서 제출 지연 소식에 나스닥이 하락세를 보였다."
+  },
+  {
+   "title": "Trade Desk stock rallies on report YouTube could let outside firms sell ads",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzFPM2lUNXNZSHpZM1gtWnFxYmNUcGdOWHpvUmxmM1Fxc3h2OTlWTnlOZ0lvTkdyVjFCMTVxQ28xa3ZnMkRJTHFCUWVkZGNsNFNaSUtmb3k2N19Rd3hqRHk1bUI4U2RCeERid2xvYjRxRGpjN1gwSk9aQ2paTHRjRGpaM3FNdER0RE02elRmVlpqUHVIV1VYbFNUZVE4SWk1dEdneEtyR09BTy04UFhLSXFTcmEwSGdNTXhCWm9uQTRjUktKNm82d2FOVFpxemE2V0FHaG13?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:48:16+09:00",
+   "dup_count": 0,
+   "summary": "유튜브의 외부 광고 판매 허용 보도에 Trade Desk 주가가 급등했다."
+  },
+  {
+   "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-05T01:46:00+09:00",
+   "dup_count": 0,
+   "summary": "엔비디아, 마이크로소프트 등 주요 종목들이 오늘의 증시를 설명한다."
+  },
+  {
+   "title": "Mike Rowe: America's AI boom may not have enough people to actually build it",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObER5QXBiVmpEenh4RXVNeHBSNTBsQWZPMkFMY1BWUUZpVnhsOWRlY2hyRGZ5TldKYzNuNWNCMmtuR1JOUWdCbVFhSDVTbWJZSHZLR2QwWWgtMTRXczhfcnpubnQteTRKa3NXb09GVjBQaUdRWDN6ZkgtRkNTWWVBRENLVUVqWkhITGFZUTYwT2FfVUwybUdncTF1VFF1emJ0Tlp1STI4RVFReG9Yem5lbDZrcWM4aVR1VXFxUWN3b1RtWExUUVJsWUJ1bw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:44:45+09:00",
+   "dup_count": 1,
+   "summary": "마이크 로우는 미국의 AI 붐에 건설 인력이 부족할 수 있다고 경과했다."
+  },
+  {
+   "title": "Why November's lower unemployment rate is actually bad news",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnRvS0szVVVZR1B4MEJndWR4d0JUN2ticXBOVVhWUXNQZTBjMDktcmNOVnpxVEVuVjZQVktxUzZrODFJeldMR1JHOW93V25FUGtfVkNnelltN0hDRU4xcU5SbG1JMXhGdlB0dG5sZXZnTVA2Ujk2WlRpVjdNa1gtZmFJRUdHUkRRODZpRUVfbGVmcGZkTHN2T29zalZpR1pxN0NzYm40WU14Q3R1ajQwWi1OTXk4QQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:44:35+09:00",
+   "dup_count": 1,
+   "summary": "11월의 낮은 실업률 수치가 실제로는 악재로 해석되는 이유를 짚었다."
+  },
+  {
+   "title": "S&P 500 (^GSPC) Charts, Data & News",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05Vm8yM2lLRXFrWEhqVUdJZ3JhRWpCbjNiN3lDWGxXWkxXR1pNSzQ5S3lPcmIwYWxjRVVRN2p1Tkt6X29rWDIyaG1OLWxuODNmWFE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:42:28+09:00",
+   "dup_count": 0,
+   "summary": "S&P 500 지수의 최신 차트, 데이터 및 관련 뉴스를 제공한다."
+  },
+  {
+   "title": "Why Did Micron Stock Drop on Friday?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcndFTzlrWFJxYndadkROdjhPWWdNSUdhQ3hXZlNDdDE1bGI2MmtTRXlOcTdwVmd1V1lQWXZrTkpoamZYRmh6bC11bXlaSHhPUFFqQTYta0pJYzJwVmh4aHpBSTlYNGNfREM0R1UzRWplYnlBYl9URjJKd3Q3VXJzMVowSUdMZ1BLUUxUeXhHLXNqZ2l1?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:41:42+09:00",
+   "dup_count": 0,
+   "summary": "마이크론 주가가 금요일에 하락한 배경을 분석했다."
+  },
+  {
+   "title": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
    "source": "Bloomberg.com",
-   "published": "2026-12-04T20:03:05+09:00",
+   "published": "2026-12-05T01:40:35+09:00",
    "dup_count": 2,
-   "summary": "AI 우려와 실적 우려로 증시가 하락하고 채권은 상승했다."
+   "summary": "OpenAI 관련 보고서가 수익성 우려를 자식시키며 증시가 하락했다."
   },
   {
-   "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T19:37:40+09:00",
+   "title": "Hassett ‘Intrigued’ by Idea Fed Rate Cuts Could Lower Inflation",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJvLTlEd2RudDFsWVVxcjFqMENITjZ2X25mWTY5bmpaU2N5Z0RaR29yUy1MQ1F0RDJlXy1adHJaYnl1b21YbUtwN1pqSWZEekQ2NEJwNmV5bnh5VHhUeU1NU2NWY1dPLVZWelZ0VGllSWRMZ0Z6VGMyMkVRMTBxSHRoRVRTMXQtU1FHNXpWTzdLNHpwaWRnbmlrdHpHSl9rMUVjSXNuM054ZGJER3N3dUxB?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-05T01:35:36+09:00",
    "dup_count": 0,
-   "summary": ""
+   "summary": "해셋은 연준의 금리 인하가 인플레이션을 낮출 수 있다는 아이디어에 주목했다."
   },
   {
-   "title": "Stocks struggle as cyber and AI fears hit sentiment ahead of payrolls data",
+   "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzR1M2NPa2gxNFdNMmRuWUNYamI5cG1JR1l0SHNmX3pnVEhuQVRaMHdRVUNzVjFqS3g3U19mUnJPb1NZMENaelFNWTFnZGVxeWxUOXpKMkJ1czhBZmlSckZZbW9RX0p4aU9OMFQxcVhnZWxFek5XQk42VTlJZFpHWXBUUHZxWlVKanRaSXIzXzVQOWVJdENxYg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:24:38+09:00",
+   "dup_count": 1,
+   "summary": "OpenAI 매출이 목표에 미치지 못했다는 소식에 엔비디아는 8% 하락했다."
+  },
+  {
+   "title": "What a combined Tesla and SpaceX would look like in one chart",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmVEZHBGTVk4eE4ydkVGZ1RKZXdFQ0szUHhsWUFSVjd6LUx0am5GbnFnTk5YMGZGRjBuYWJYMGpPY25kbkoyWlZ6V1FKbGQxd0ZVWExDWmJ3TTdyNXhfT3pCTXBrX0lVMkkybC1jMFZobEtlb0lYR1BLN0ZVNElWNnFIWVFMMnBsWmJzZTZkWkx2SU5YUks3M3FlQWFXdFNGeXFSUmEwcUJDOHFTaHdDdVVPZzFXVWhJNU8wR0tB?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:21:56+09:00",
+   "dup_count": 1,
+   "summary": "테슬라와 스페이스X가 합병한다면 어떤 모습일지 차트로 보여준다."
+  },
+  {
+   "title": "Strategy’s Saylor Calls Bitcoin Quantum Fears a Marketing Campaign for Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUlSMnpXdmNZYjNDYlVTTDJ1dmo1OTVHdnlvUkJuZEFLaFRLUy14S3dweTV4ZVlmQjV1eHFJbk13NHE1V3hJN01TZjl0ZWRPbTRPZXhKby1hQ2NMLW4yWUhKcmFSSFhDSENHX3JRTEJ6b3JOQWd6eWd0aWl0Q1B1R3ZKcTN5SDhNWEMtZHI2eF9IQldlZWRVZU81dXFvTXFMblRucg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:16:00+09:00",
+   "dup_count": 0,
+   "summary": "세일러는 비트코인 양자 우려가 앤트로픽을 위한 마케팅이라고 말했다."
+  },
+  {
+   "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-05T01:14:00+09:00",
+   "dup_count": 0,
+   "summary": "연준의 금리 인상을 앞두고 주택담보대출을 미리 받아야 할지 분석했다."
+  },
+  {
+   "title": "Sour November jobs report isn't likely to stop the Fed from hiking rates next week",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOVA5TXlUSHdMb2lGQlM4VTdqNlN2NDFuUVc4cG5PVzlPNmxjTjNlc3AzVzNIQmZjaEZRY0E5My1MZXFjZjBlNzNaQS1BOEgwU0VmUzdzMk03eXRsT3Mwc3pvYkNHVjBrQndfcTdSMFNwM1ZZNFpiWXRmUU5DamgyZVNtSWt5Qk9aejE2RjFHRG0zMGZlMks1bVlSNVdyd01SYk5yTFlZTEdtODYxMFlpbnFBZWtpdmpsa0Q3bUdYVk95VFNUWklhNVlRbEVkQ2FqY1k2MmxIZ1pHb250VlE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T01:01:50+09:00",
+   "dup_count": 0,
+   "summary": "부진한 고용 지표에도 연준은 다음 주 금리 인상을 단행할 것으로 보인다."
+  },
+  {
+   "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-05T00:53:06+09:00",
+   "dup_count": 0,
+   "summary": "미국 고용 부진으로 금리 인상 우려가 완화되며 금 가격이 상승했다."
+  },
+  {
+   "title": "Why Goldman's tone on Nvidia just shifted after Jensen's hearing",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeFJhT0t3NmdVcExSWVM2ajNxdGVqTl8yZXA2ZGk2MlpPOEUxcXRkYXVXcEFkWlhoaTdTUVdIN24xS3h4a1JhVml6bHJHMzZBRGNuVXVxTlBReHYxTkFtQ1dGWkV1a0ZmNXZBWmtsbnBMamVycjFOOWRlYk9aR0JBTGZyT1ZDaHFqMklwMjNtWHYwOUltWTZLMDdCQWEtTkg2WU1NSE55VVE1TmV6MlE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T00:53:00+09:00",
+   "dup_count": 0,
+   "summary": "젠슨의 청문회 이후 엔비디아를 향한 골드만삭스의 태도가 변화했다."
+  },
+  {
+   "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T00:50:19+09:00",
+   "dup_count": 0,
+   "summary": "야후 파이낸스가 주식 시장 실시간 시세와 금융 뉴스를 제공한다."
+  },
+  {
+   "title": "Stocks slip on Nvidia filing delay",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
    "source": "Reuters",
-   "published": "2026-12-04T19:27:40+09:00",
-   "dup_count": 0,
-   "summary": ""
+   "published": "2026-12-05T00:46:07+09:00",
+   "dup_count": 1,
+   "summary": "엔비디아의 공시 지연 여파로 증시가 소폭 하락했다."
   },
   {
-   "title": "'Code red': Coinbase CEO sounds the alarm as Bitcoin's collapse deepens",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZXh3WmtZRGlDOWNkTzN0Nkg0eWpodW0wcmpGQTRLeFExcm5hSmhfV1RjbENVb0k2VU1odE5UN3c4SjlkakN1MUNhOE5FT1NsNWUxYzJndHNKN1RLd1BtQWtMQ2NJSmxONnNCYkcxZXA2N0JVUXJaMm9CeEdZWG9JZFljcFZxb3ZCamEyUVlQc3g0U2dVQ1M3R3A2OHFWaUM2LUM3aU9VTjFiQ0ZZcXpQR1RPbGI1bUMyNldZbzJZVFowX001elhweXZRUQ?oc=5",
+   "title": "Trump says Huang should remain at Nvidia, but his full-throated defense is softening",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkRrb1ZhbFBBTWFSNjB5aGRSVUJWTmNLMDFVcWxUVkl4Q3dRUzh4M2lsU0FGbTBzTm81cXI2UEZsS3U2V051bU5oaGRkVXdoTXI1UzdDN1BWZ0p1aVpkVkhOYlB0N1h3YnZuTlFkZUJVT0pFMkRIRmhUelFITTR4X04wWmlTYnNsc09YMmx1ZElIU3dPZF82M1RHekdjVUpJakFxZHBsRUNvemx5cVFwSlJaS21KSmtXZUFTbU1NOFd1N1pPcHZ4UzhBQXpkeFItZnlJQmZEdw?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-04T19:09:21+09:00",
+   "published": "2026-12-05T00:39:58+09:00",
    "dup_count": 0,
-   "summary": ""
+   "summary": "트럼프는 황이 엔비디아에 남아야 한다고 했지만 방어 태세는 약화됐다."
   },
   {
-   "title": "Friday's jobs report is expected to show a labor market that's back to slow growth",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkZlaGViQlZuNVlDalpLdUlvRWhxNW05YVp0QUhBMDQ0V2QxUUpibHNxbXM1OC1yQnJrWTJ5QmVHa3pZdE5SbFlhd3ZUUzdTNUhHSEVJZ1VLalk1OVNGMzNRcngwLVEzeVcxYzllUl96dXF4ZThzRnFNcjFoYjdfeTZtd2RJeHFTTVRkQU5adFFhUS1HU0gyZGd1QWpmaXhGYUxFN2dDUzY4aU1zQXQ0a1o2MUJGR0dwdVMxU2hEeTdLbTIxNVM2OGRuVkFUZmpQNndF?oc=5",
+   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-05T00:36:52+09:00",
+   "dup_count": 0,
+   "summary": "고용 부진으로 연준의 금리 인상 기대가 줄며 미 국채 금리가 하락했다."
+  },
+  {
+   "title": "Prediction: This Is What a $10,000 Investment in Berkshire Hathaway Will Be Worth in 20 Years",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0xFVXJpOV9IUU5yN2RHVy1oanVsaEp0NVJKWm9qQ3E0YzQ0c1NMS3ItU2I3UFU2eWFrSHhUUTdrMllIWVpBRlY5UExvMmFDRnJCdV8wWVBCU0pvWkVVN0c2ZFJMZ1diVHRyMDFSTG5NcWhhRVJyQVdHWWM5bm9EcXViRFV3aGNuMkZsOUtFWkpJeVBzdHJSTWxVTjdKRWoyNkduc3ZR?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-04T18:48:07+09:00",
+   "published": "2026-12-05T00:36:02+09:00",
    "dup_count": 0,
-   "summary": ""
+   "summary": "버크셔 해서웨이에 10,000달러를 투자했을 때의 20년 뒤 가치를 예측한다."
   },
   {
-   "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T18:32:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXNxaXVXaGhFbjNudHVIdnVMVDY0X3pfZzV1czNMOVFod2JxWVh0eEozbmlSV0xXYTFsRWhxS3J4Y0JsdkMwbzJqWmx4b1kyM1puSENGR3BYdUh3UzA1VUlEMkQ5bFhuSHhaaGJ6M2ZuNGlvX0dNLVlfM09qdGdTVzZlVERJbloyTlF2QjBQbDZJMzU0LWsxbXZ3RTVza1Bm?oc=5",
+   "title": "Archer Aviation To Cut 20% Of Workforce After Acquiring Boeing’s Units – Firm Eyes Up To $190M In Annual Savings",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3IyV1luTFJYamR4WnlFbGdYbXJqSDBDdDQwS19OUEpLa3I2eFpMTVlXZmlHVmp4UVBCTVlSNXVkcGk3bHFiUDZjanMtaXBJUm10Y0xtbkZXVUtpVTh1SlJNN2FjRWU2UDdYY1hSNE1ReldsMEdncV9lLWJRM0ZLMGxTVWpCdm44SlpDTlNITGFSNks4MGJkN1UxVHdUdw?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-04T18:20:14+09:00",
+   "published": "2026-12-05T00:24:10+09:00",
    "dup_count": 0,
-   "summary": ""
+   "summary": "아처 에비에이션은 보잉 부문 인수한 뒤 인력 20%를 감축하기로 했다."
   },
   {
-   "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
+   "title": "Friday rundown: Weak jobs report and tech sector getting hit",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdG54M1dWRXV6ZFVBNDJ0MDgwcm4xRE9oeTFnZGhSWmd3RGhrVjRSZ1dqeFNFQ3lYN2RHakl4cGJ6eUZ1eFFabGo1OTNuby0wMDFFdE5obDNrQzMzS284VUo2T182VFVrVFJYLTB1T0RCdE1wNkVBcE5EY3l2b3RuY196RVA3eVRMRUZZX21BMURnWjd3V3FNSzFxYTVicHRIVmI5SkMycDYtZw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-05T00:22:52+09:00",
+   "dup_count": 0,
+   "summary": "금요일 시장은 부진한 고용 보고서와 기술주 타격으로 요약된다."
+  },
+  {
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-05T00:19:13+09:00",
+   "dup_count": 0,
+   "summary": "OpenAI의 매출 목표 우려가 나스닥 선물 시장에 하방 압력을 가했다."
+  },
+  {
+   "title": "OpenAI Hits a Raw Nerve for the Stock Market",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaFp0aG9Lc0hkRnhlSU13VlFlczV2VC1fSk14ZE1uTUhqYzExQ1dOeDNGM0JfQndydTVmNXpwYVVST0x0TTkxM0k0R0RtdG9kTkJnUzlrSkw1eWhIZGFjTE9rMFJXQXowS0RtWGZWNUN0Y3RMczlUbmNTeHhCNXBGRQ?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-05T00:15:00+09:00",
+   "dup_count": 0,
+   "summary": "OpenAI가 주식 시장의 민감한 자극제를 건드리며 파장을 일으켰다."
+  },
+  {
+   "title": "Nvidia stock drops amid renewed AI trade jitters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T23:54:28+09:00",
+   "dup_count": 0,
+   "summary": "AI 관련 우려가 다시 부각되면서 엔비디아 주가가 하락세를 기록했다."
+  },
+  {
+   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T23:36:03+09:00",
+   "dup_count": 0,
+   "summary": "엔비디아(NVDA)의 실시간 주가, 뉴스 및 거래 내역을 제공한다."
+  },
+  {
+   "title": "You Bought $50,000 of the Dow’s Highest-Yielding Stock 10 Years Ago. Here’s Your Balance Today",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFhzYzAxaFNLallNZXQ5cnhUVl9Pb3RsWElnVjQ0Y0x4ajdnLTdCRkNuUWJ0Uzl5VlZReGktWUZFMTdFZHRaTkJ6c1FjQU9QZkpSSDZOVEd5M3ZfMV9zdXhvQi1VZkFZeFQ4TzVHTEtWbnB0d0k0MjNsNWFwVU1KNDVDVnl5a3JLTFRQRWtncW9ESDd6?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T23:32:36+09:00",
+   "dup_count": 2,
+   "summary": "10년 전 다우 고배당주에 5만 달러를 투자했을 때의 잔액을 계산했다."
+  },
+  {
+   "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T23:31:28+09:00",
+   "dup_count": 1,
+   "summary": "OpenAI 매출 우려로 AI 관련주와 반도체 주가가 급락했다."
+  },
+  {
+   "title": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGI2R0xVOVlMV0FGQXBQX3Nua2FnaGdWRHZDcEo3cGlqNjV3TFU0MGFvZDNGTGt0Z0lKcy11Y2NIbzM1dkVSNms4N2hjSi1KbkJuQ2kwRGwwWi16N3ZVdWhQNUNFWnczM2hxRlkxVEwwYlJlbUNmakU0NnVKeDRrNmdVVTVxc3gwVFljODgxVEhheDFrZS16RndQRGpweHM?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04T23:22:35+09:00",
+   "dup_count": 0,
+   "summary": "SEC가 사기 혐의로 기소하면서 프리덤 홀딩 주가가 폭락했다."
+  },
+  {
+   "title": "Gold Futures Curb Losses Following U.S. Jobs Report",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hzTFUtb2JCeGtKM05nWVd6WmxReTRfM2o3MTMycE9GX3JfYWdLekhJa0FnMjJnOEc2dElnc1QxYmlkVVNMbGFiOE5Eb3BodER6MjRwSS1wb2tkUFdISVNKMC1Gb0dDLUVfbXowTDFkTVdFXzBFdGRCUTJHSjZLd1A0V29Ia05qYXA4Q2VoOGg2ZG8xeE4taVpVMmc?oc=5",
    "source": "WSJ",
-   "published": "2026-12-04T18:18:00+09:00",
+   "published": "2026-12-04T23:20:00+09:00",
    "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Dollar Gains on Rate-Rise Bets, Weaker Risk Sentiment",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T18:17:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T17:43:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ1h3VmxzN1JKcU9BczRVMDBwa2h1eVZlaE1fa1lfSmd1Y2RlWWx3MHdsdHZVaklvWnBDRmFBSENMWlgxMnRYWmg1UDBWZW90YUxnYUI0VWVsTGl1eDRHWHdCX3o2UHRBT05BSXI5anRfb0VzNFlxN1F2QnpfWGpIWFNxdVpJY215LVZVNjVJOEMwRTV5bEJucmV3NVVvLWZ4ZWQzcmpPenJVX0RVdGJpYldVVTRoS1Q1LVpET1Fnb3NTS1BsM3B5aFJaUU54bHo2QkRKSl8xbVIzcS1xc2VJcW85VnNJTldY?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T17:02:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-04T16:08:45+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T15:10:00+09:00",
-   "dup_count": 1,
-   "summary": ""
-  },
-  {
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllUMEpzNWU1SVRyWnpiSzR2RkUyY1ZUVG9DZ09sR091M2N6VlBoT3RVN2Z5V2VvYTRuZHc0MHFHZHNwVFpoOUNBY19jQ25RdW4xY0NUU2ZYWjg2dVlJNURMbjJwS09pemQ4RmJfa096NmJxYlM4ZW5hd1dma1NTNHpneWxzMEXSAYwBQVVfeXFMT1JqUkMwdDJYTk5acHg4V29IeE5IQmlSRFFrV0pCbUp0ZElLdXBxZmg1bllxalB3UXJoNzBGamI3N0JMNXQzaG9UNWcyVkhZaDA3cmt4V0hHWFFZRlRNakFvN1hwVlVSSUFxQnNpT0R3bDU5UHhRMDU5X1hrLXVMT09wWHIxeHphSzJpdmQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-04T13:57:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Bill Gates ‘Heartbroken’ By Warren Buffett’s Passing, Michael Burry Says He Might Never Have Become An Investor Without Him",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkpLVW9hWmt2YlRTNlRFTm5faVhHeGZZeHFxVXc5NXFqQkc0bklpYzVjY25ZVW1sbzdFSVBoejg4Um5lN2c5dC1YYzQ3UWl3Y3NsdXRTbi1ETXp3TmI5Vks4aXliRlBnejNNbUgtTmluLTR4dG5jTUdYQi1kS3hRV0J0eko3dGVFUDkxUGttS0VvLUJzcWFDeUZXTGFmWW1QYkhoZQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T13:30:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFluS29Pdm1uc0x0Y0lwcEc4WDd5dVRHaDRIQXZpeUo2aW54R29NLUExREJncGpMVjI0clNCdHlaanNLam5kZXhvbGxTYmpGV3kyd2p0YmFYcUQtSHVmVldwVTNjeXFyUUJGYWMzRWp4M0QyYkNwUmEtY3FwQXZHeVg0TnZuRHUyeTdJVklXSmhHdw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T11:31:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Jensen Huang Told Lawmakers He Did Not Love Alleged Chinese Spy Alice Huang: ‘I’ve Told My Wife Everything’",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjJiWm0wX2pKNVdQLVYyaXdSWXQ0UlkzV1hHdC1fSEVFejVISk1kR2ZZbzhhQVZmTjcwbFFwc3REZG5wQ2Q0aXFfcVl6Sm80MlcydmdxSUhlRnhHek5BeUwzX3RTb0RFWm9NR1dsczlRUGdEZ0laeGIzS09xMVk1cFE1NmN0RGVIb29KblFDbWdjTWUtMUt5VUw0cW0?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T10:58:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T10:58:00+09:00",
-   "dup_count": 1,
-   "summary": ""
-  },
-  {
-   "title": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRS0zTkhHQlhnYW5KYWZ4OFhOZkxMZl9ITzNGdnpRVzZRWDB2TUFEV2w5Y2ZVeW5ObTM4ZlI1bDdCSnNiR2E2OXdRdlh0c0k1TzB3UW8tc2wyQ3MxWlNXbUFQbzNqcVZuU2o2Z0k4cjNQOUFOd3JHTm1SVDgyMUpfR01LS21wel9DdEhtNVZQMXRjbVlpRFdDeElUY09FSEktem8w?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T10:39:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "‘I Want the Total Truth to Come Out’: Trump Reportedly Says He Could ‘Very Easily Change My Mind’ on Nvidia CEO Jensen Huang",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1ZnbWV5b0R0MXBZUTRIMUoyMldCczJCU3llUXhhUnBSUndiem4yVkJscjJMTzFTYWRlSVM1TmdSam9uNWpjZ2tDbzVXSDN0bTRVbEdBZW92cFVYR2tqdm9YdUl5a0prZUlLRDhuUDBhcjN2cFRvME9uelMtRm5OT1JHWE45YXZrNWIxWE0zVGo3WUx5T3ZZ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T10:36:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T10:22:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "AI blamed for more job losses last month — but still far less than doomers’ dire predictions",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmYtX19DVzNLdGF0SWtCczRoWjY1OWgwN0VRZGswVDNBNHg0cElweVNySmVOV240c2VvaXV4bXNWR2lyV045bGV4TTBpN19SOVBNX0JuYmVnQ0VNVnEyRjhrN1loT2djUWotSmRwTG9xNk5rTDFRaHl3X09qT0pKdmlpZnVCOG5nTWRB?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T09:09:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-04T09:07:42+09:00",
-   "dup_count": 1,
-   "summary": ""
-  },
-  {
-   "title": "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3BYUHhBNjhaS0wtSC1DSHduQUZwVXJoeEtzaVdCaThHazczRG91Wi1NM0RSZXJPMklrQWd0ajQtRU9GUTRCcUhpc29la3k1OVlKMDJWY3ZVS0pwUndnQmgzc2tGRzB3cmdhX1BwNzNaRFF0Nkp6M0xGcTJOYkRINEMxcVZxcVRwSElXTjJ0MFA3QW1R?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T09:07:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmN4UFJHQl9yNXBjOXV0MVBpU1U3MkJZSS1jMUtSei1qSVcwUGN4dDhxR3N6NEQ5ejRmRHUydmN2bHpYRk1QN2h5djRlX18zNG02cDlUak5pZ2x1aFN5emFpbDF3ZkxMaWlWQmNtVEZyYkU3S3lRRHktQTdQX2VscmJJclI1VXJnS21jdjdScXNlUQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T08:08:27+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "5 Undervalued Stocks With Massive Upside Potential Right Now",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnA1MmNYY3NZZVNQV3o1VkQxVjdCSVBydTBsUlhvSUhCREk1ZUlRRHdNdkZ1VlU0VGRTcUpyMUFtTExoSllmVkU1TnFaalRlLUhweFFFaW92TGE2ckthOEtLdDZ2enJvSFJmaDBkS2dkTUFqZzlld253Xzk4LXhNWlpmbDlhY0UwNFJzaVRZM0xPTGdLTWxONWdZZjBkVmR3X1E?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T08:00:31+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDRraUhtRWRrVW5PMjFIYzNEOHBpTWFvYXhWdkZzZHR1bktHdUtaajhYQjA4dDBXc1BSOTJJZTF1d1J3a2FQZXZHM1UtRENRMU9xcFhTYkU0RDctdXBsT1ZEVUJyUlYxeEtPMkVOTGxJbS1JQXI4VFB5eUpzcXotRHhwWlpzU1lZaXFtak90dUxyUUk?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T07:58:52+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Ulta Beauty Inks Partnership Deal with NFL",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQURpTDlVMC1hemt6amRoT2VnZnhYYk93MGlERGJkTDFmX2doMmY3bldTelFmd05rbGM4dHZPTEF2TkttcTJQMWRSM1huSmY2SXRiWF9OVlRmdzVYZDh2MjdBREt6SUpwVVBwXzJWckY2bGNHMGlsaEpYYTJEZkJzVnM2VjRnMjRmSXdIYktiLWJCT0ZTekJpQ0pCQjQxM2Yx?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T07:43:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Trump says he spoke with Fed Chair Warsh about strong US economy",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-04T07:22:36+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1lLVh5VGpnY0Y1NVc5eTE2M3dMZGJHeW1oNmdaVk9tOFFULUF6V1JET21MM0FfYWMtWlIzOVA3amlObnMwZHltQ3FyaDBvMmZlbHZ2eklUZ1R1OF9lT1hyd0NfT1gxTnJoS0F0X3lzSEZJZ2pqdU01UEM5MXVIdnowcUd3N3phcWt5STJTQ21idDU3RUxWZWR1aml0QllZZWFSUV9Md1k1Q0FxTzExMw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T07:18:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVRGUXVLclRQaDNjbThGRzB3Y0t5VzA5cWdPVmt1TC03eVZBbXljT2Z4QU9oUF8tdlljVlY3eTlZMEwxRUZPbDlMTEV5TG5ybl93UklhdzFWeWhGNEtYaG5wT3U5dnJXSlFKVzdXYzNzZmJodkJDMExVT09hUXB0ZEh2Wk0ybG1YdEZwdXNrOTJhSzA?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T07:16:41+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fOUlBd1pNbDNXclhVT1dUYnE0T1dTRDQ0aWNyaTVfRl9wd3Zydno2OHR6Zm5pSDJ2blZZSkNSbVdUN2c5T3pQZmdlaHg2czNxNHAtaENSVEdHVHd5c01EbElkU3Q?oc=5",
-   "source": "Barron's",
-   "published": "2026-12-04T07:13:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlFjdHhLaVVWRWZQem5YTlBGcHZQSUxZQ1FBaE16R2o4eDVnOGl6WjllVm5IdjExUy1FZERRMFZSUzZWSFRwNHo0eGpYd0g4VW0wdXVfOFZLN1Zfem81Y2hrRWJfLUZjeFFRT2thY3piendfN2l1Q0JrM09vRXFueFRiZXNodmQyZm5xMFFVTlg4V05lSGRjUU1nM0xfQQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T07:05:00+09:00",
-   "dup_count": 0,
-   "summary": ""
-  },
-  {
-   "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMldsb3Mxck4zWDIxZnNlZWdERHZHdnlqbV9ZaEZEVTdhVzdKejFtTDFHWW9LVUlOVmFwYTBFTlZGYm1iUVNxZ1lGTnBQMVB2QVJ4LTdCMDN0eHRzOE9nTklOVzFQaW1UUXNXRUVFUUVJaGhJa2Z3czZqSDRlQUxfR2NQVW9zQ0dpZ2dQSW50Znl6VHVhZ3M2UmJFM2dfa2Zh?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-04T07:00:21+09:00",
-   "dup_count": 1,
-   "summary": ""
-  },
-  {
-   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-04T06:54:00+09:00",
-   "dup_count": 0,
-   "summary": ""
+   "summary": "미국 고용 보고서 발표 후 금 선물 가격이 낙폭을 줄였다."
   }
  ]
 }
