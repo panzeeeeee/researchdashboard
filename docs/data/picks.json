@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T07:01:02.330469+09:00",
+ "updated_at": "2026-12-04T20:36:56.322784+09:00",
  "picks": [
   {
    "code": "TENB",
@@ -41,7 +41,7 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.665,
+   "score": 0.666,
    "note": "G2",
    "source": "신고가·물극필반"
   },
@@ -120,7 +120,7 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.665,
+   "score": 0.666,
    "note": "G2",
    "rank": 4
   },
@@ -197,7 +197,7 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.585,
+   "score": 0.584,
    "note": "G1",
    "rank": 11
   },
@@ -274,7 +274,7 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.507,
+   "score": 0.508,
    "note": "G1",
    "rank": 18
   },
@@ -296,9 +296,20 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.501,
+   "score": 0.5,
    "note": "G1",
    "rank": 20
+  },
+  {
+   "code": "PLUS",
+   "name": "EPLUS",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.456,
+   "note": "G1",
+   "rank": 21
   },
   {
    "code": "CDW",
@@ -307,9 +318,20 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.452,
+   "score": 0.451,
    "note": "G1",
-   "rank": 21
+   "rank": 22
+  },
+  {
+   "code": "SHO",
+   "name": "SUNSTONE HOTEL INVESTORS REIT INC",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Real Estate",
+   "score": 0.45,
+   "note": "G1",
+   "rank": 23
   },
   {
    "code": "KYMR",
@@ -320,18 +342,7 @@
    "sector": "Healthcare",
    "score": 0.448,
    "note": "G1",
-   "rank": 22
-  },
-  {
-   "code": "PLUS",
-   "name": "EPLUS",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.447,
-   "note": "G1",
-   "rank": 23
+   "rank": 24
   },
   {
    "code": "COTY",
@@ -341,17 +352,6 @@
    "universe": "R2K",
    "sector": "Consumer Defensive",
    "score": 0.439,
-   "note": "G1",
-   "rank": 24
-  },
-  {
-   "code": "SHO",
-   "name": "SUNSTONE HOTEL INVESTORS REIT INC",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Real Estate",
-   "score": 0.427,
    "note": "G1",
    "rank": 25
   },
@@ -395,18 +395,18 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Industrials",
-   "score": 0.41,
+   "score": 0.413,
    "note": "G1",
    "rank": 29
   },
   {
-   "code": "KOD",
-   "name": "KODIAK SCIENCES",
+   "code": "DD",
+   "name": "DuPont",
    "market": "us",
    "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.406,
+   "universe": "SPX",
+   "sector": "Basic Materials",
+   "score": 0.407,
    "note": "G1",
    "rank": 30
   },
@@ -780,10 +780,10 @@
    "tickers": [
     "NDSN",
     "EXPD",
+    "SWBI",
     "ULCC",
     "NPK",
-    "UPS",
-    "SWBI"
+    "UPS"
    ],
    "strategies": [
     "딥밸류",
