@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "accession": "0001193125-26-487939",
+   "ticker": "SBR",
+   "company": "SABINE ROYALTY TRUST",
+   "cik": "0000710752",
+   "accepted_et": "2026-12-04 10:59",
+   "date_et": "2026-12-04",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
+   "react_status": "대기",
+   "sic": "6792",
+   "industry": "Oil Royalty Traders",
+   "sector": "금융",
+   "num_tries": 1
+  },
+  {
    "accession": "0001437749-26-038838",
    "ticker": "IDT",
    "company": "IDT CORP",
@@ -2266,11 +2281,16 @@
    "date_et": "2026-11-30",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "2836",
    "industry": "Biological Products, (No Diagnostic Substances)",
    "sector": "헬스케어",
-   "num_tries": 2
+   "num_tries": 2,
+   "react_pct": 4.4,
+   "spy_pct": 0.8,
+   "rel_pct": 3.5,
+   "react_from": "2026-11-30",
+   "react_to": "2026-12-01"
   },
   {
    "accession": "0001943896-26-000063",
@@ -92138,5 +92158,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-04T20:16:47.098557+09:00"
+ "updated_at": "2026-12-05T02:42:41.291265+09:00"
 }
