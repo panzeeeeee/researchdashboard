@@ -1,642 +1,676 @@
 {
- "updated_at": "2026-12-05T02:46:45.507725+09:00",
+ "updated_at": "2026-12-05T12:48:32.669553+09:00",
  "event_notes": {
-  "why": "오픈AI의 매출 정체 우려와 젠슨 황 쇼크로 인해 AI 매도세가 확산하며 반도체(-6.68%), 2차전지(-5.32%), 증권(-5.11%) 등 기술주와 주요 업종 전반이 큰 폭의 하락세를 보인 것으로 풀이됩니다. 반면 증시 불안감에 따른 위험회피 심리로 국고채 금리가 하락하고 인버스 ETF 거래량이 급증하는 등 자금 이동이 나타난 것으로 보입니다. 이 같은 시장 약세 속에서도 한국정보인증, 한컴위드, 지니언스 등 양자암호 및 정보보안 관련 일부 테마주로는 차별화된 매수세가 유입된 것으로 해석됩니다.",
-  "watch": "오픈AI를 비롯한 주요 AI 기업들의 수익성 논란 해소 여부와 삼성전자, SK하이닉스 등 핵심 반도체주의 주가 회복 여부를 지속해서 확인할 필요가 있습니다. 아울러 국고채 금리 추이와 기업은행 등 주요 종목의 공매도 비중 변화, 증시안정펀드 관련 움직임이 시장 변동성에 미치는 영향을 유의 깊게 살펴볼 필요가 있습니다."
+  "why": "코스피가 5.01%, 코스닥이 5.92% 폭락한 가운데 반도체 업종이 6.68% 급락하며 지수 하락을 주도했다. 미국 증시에서 AI주가 급락하고 24시간 거래의 공습 등 충격이 전해지면서 국내 증시에서도 변동성이 커졌기 때문으로 보인다. 다만 HBM과 SSD 수출이 11개월 연속 세 자릿수 성장세를 보이고 삼성전자와 SK하이닉스의 거래대금이 급증하는 등 수출 호조와 반도체·AI전력 ETF로의 자금 유입도 함께 나타났다.",
+  "watch": "미국 S&P 500의 주간 보합 흐름과 AI주 급락세가 진정될지 여부와 함께, 고성능 반도체 수출 실적과 40대 미만 가구 부채 증가 등 경제동향이 국내 증시에 미칠 영향을 지켜봐야 한다."
  },
  "clusters": [
   {
-   "title": "오픈AI 충격 및 국내외 증시 급락",
+   "title": "개별 종목 주가 변동 및 동향",
    "sources": [
     "cbci.co.kr",
-    "dailysportshankook.co.kr",
-    "donga.com",
-    "hankyung.com",
-    "imnews.imbc.com",
-    "kjdaily.com",
-    "newskr.kr",
-    "newspim.com",
-    "topstarnews.net"
+    "joongangenews.com"
    ],
    "count": 11,
    "items": [
     {
-     "title": "코스피 5%·코스닥 6% 폭락...반도체·로봇주 '검은 금요일'",
-     "url": "http://www.newskr.kr/news/articleView.html?idxno=108585",
-     "source": "newskr.kr",
-     "published": "2026-12-04T22:52:00+09:00",
-     "dup_count": 3,
-     "summary": "코스닥은 44.74포인트(5.92%) 내린 711.39에 마감했다. 코스피200은 5.26% 하락한 812.65, 코스닥150은 7.12% 떨어진 1171.28을"
-    },
-    {
-     "title": "코스피200 ETF 9.6조원 거래...인버스·레버리지 급증",
-     "url": "http://www.kjdaily.com/article.php?aid=1796397625694511276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:22:00+09:00",
-     "dup_count": 2,
-     "summary": "오픈AI 매출 둔화 여파로 코스피가 하락하며 관련 ETF 거래량이 급증했다."
-    },
-    {
-     "title": "‘오픈AI 충격’ 韓증시 덮쳤다... 코스피-코스닥 매도 사이드카",
-     "url": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
-     "source": "donga.com",
-     "published": "2026-12-05T01:46:00+09:00",
-     "dup_count": 1,
-     "summary": "오픈AI 성장 둔화 우려로 코스피와 코스닥에 매도 사이드카가 발동되며 급락했다."
-    },
-    {
-     "title": "오픈AI 매출 정체 소식에 코스피 5% 하락...VKOSPI 반등",
-     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436331",
-     "source": "dailysportshankook.co.kr",
-     "published": "2026-12-05T00:42:00+09:00",
-     "dup_count": 1,
-     "summary": "장 초반 46.66(-0.79%)까지 내리며 5거래일 연속 하락세를 이어가는 듯했으나, 코스피 급락과 함께 장 마감 직전 48.73(+3.61%)까지 치솟았다. "
-    },
-    {
-     "title": "코스피 5.01% 급락 5,241...오픈AI 우려에 삼성전자·SK하이닉스 5%대 하락",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633552",
+     "title": "삼천당제약 6%대 하락...18만9,500원으로 내려",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633613",
      "source": "cbci.co.kr",
-     "published": "2026-12-05T00:38:00+09:00",
+     "published": "2026-12-05T11:46:00+09:00",
      "dup_count": 1,
-     "summary": "오픈AI 우려로 삼성전자와 SK하이닉스가 하락하며 코스피는 5,241선으로 마감했다."
+     "summary": "코스피가 5.01% 하락한 가운데 삼천당제약은 18만9,500원으로 내렸다."
     },
     {
-     "title": "인버스 ETF·ETN 강세...SK하이닉스 인버스 12.31%↑",
-     "url": "http://www.kjdaily.com/article.php?aid=1796397744694512276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:24:00+09:00",
-     "dup_count": 1,
-     "summary": "코스피 급락 속에서 인버스 ETF와 SK하이닉스 인버스 상품이 강세를 보였다."
-    },
-    {
-     "title": "두산에너빌리티 주가 9.5% 하락...코스피 급락 속 애프터마켓선 5만원선...",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633508",
+     "title": "한화오션 6%대 하락...4만8,750원에 거래 마쳐",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633612",
      "source": "cbci.co.kr",
-     "published": "2026-12-05T00:06:00+09:00",
+     "published": "2026-12-05T11:10:00+09:00",
      "dup_count": 1,
-     "summary": "코스피 급락 여파로 두산에너빌리티 주가도 9.5% 내리며 하락세를 기록했다."
+     "summary": "코스피와 코스닥이 동반 급락한 가운데 한화오션은 4만8,750원에 거래를 마쳤다."
     },
     {
-     "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-     "url": "https://www.hankyung.com/article/202612050916i",
-     "source": "hankyung.com",
-     "published": "2026-12-05T01:31:00+09:00",
-     "dup_count": 0,
-     "summary": "엔비디아와 오픈AI 쇼크로 글로벌 증시에 AI 관련 매도세가 확산하고 있다."
+     "title": "최근 5거래일 신성델타테크 주가 급등 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569043",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T11:00:00+09:00",
+     "dup_count": 1,
+     "summary": "12월 4일 코스닥 시장에서 신성델타테크는 상한가를 기록하며 42,500원에 마감했다."
     },
     {
-     "title": "잘 가나싶더니..이번엔 '오픈AI' 암초 덜컹",
-     "url": "https://imnews.imbc.com/replay/2026/nw2500/article/6871113_36989.html",
-     "source": "imnews.imbc.com",
-     "published": "2026-12-05T00:56:00+09:00",
-     "dup_count": 0,
-     "summary": "코스피가 상승 출발했으나 오픈AI 악재로 매도 사이드카가 발동되며 5% 하락했다."
+     "title": "신성델타테크·파워로직스·서남 등 초전도체주 강세...새 주 향방은?",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633698",
+     "source": "cbci.co.kr",
+     "published": "2026-12-05T10:42:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피와 코스닥이 급락하고 사이드카가 발동된 가운데 초전도체주는 강세를 보였다."
     },
     {
-     "title": "미국증시, 오픈AI 매출 쇼크...엔비디아 7.83%·SK하이닉스 ADR 6.21% 급락",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293743",
-     "source": "topstarnews.net",
-     "published": "2026-12-04T23:52:00+09:00",
+     "title": "12월 1주차 한컴위드 주가 5600원대 마감 변동성 확대",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569103",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T12:34:00+09:00",
      "dup_count": 0,
-     "summary": "○ 삼성전자·SK하이닉스 추가 변동성 주목 앞서 4일 한국증시에서도 오픈AI발 악재로 코스피가 5.01% 하락한 5,241.55에 마감했다. 삼성전자와 SK하이닉"
+     "summary": "12월 1주차 코스닥 시장에서 한컴위드는 5,670원에 거래를 마감했다."
     },
     {
-     "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오픈AI발 충격에 AI·반도체株...",
-     "url": "https://www.newspim.com/news/view/20261204001170",
-     "source": "newspim.com",
-     "published": "2026-12-04T23:25:00+09:00",
+     "title": "12월 1주차 HLB 주가 변동 현황 3만원선 이탈",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569100",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T12:24:00+09:00",
      "dup_count": 0,
-     "summary": "기업들의 실적과 현금흐름, 재무 건전성에 미칠 영향에 대한 우려가 커지고 있다. ◆ 앤스로픽 2%대 하락... ◆ SK하이닉스 美 자회사, 뉴욕 낸드 공장 건설 "
+     "summary": "12월 5일 코스닥 시장에서 HLB는 28,800원으로 하락 마감했다."
+    },
+    {
+     "title": "성호전자 주가 최근 5거래일 등락 반복 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569088",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T11:42:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 5일 코스닥 시장에서 성호전자는 21,100원으로 하락 마감했다."
+    },
+    {
+     "title": "12월 1주차 대한광통신 주가 등락 반복 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569081",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T11:36:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 5일 코스닥 시장에서 대한광통신은 14,110원으로 장을 마감했다."
+    },
+    {
+     "title": "최근 5거래일 주성엔지니어링 주가 15만원대에서 17만원대 등락",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569073",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T11:30:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 5일 코스닥 시장에서 주성엔지니어링은 15만7,600원으로 하락 마감했다."
+    },
+    {
+     "title": "최근 5거래일 셀트리온 주가 217,500원대 마감 변동성 확대",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569053",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T11:12:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 4일 코스피 시장에서 셀트리온은 21만7,500원으로 장을 마감했다."
+    },
+    {
+     "title": "12월 1주차 엑스게이트 주가 가파른 상승 흐름 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=569034",
+     "source": "joongangenews.com",
+     "published": "2026-12-05T10:50:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 5일 코스닥 시장에서 엑스게이트는 31,650원으로 상승 마감했다."
     }
    ]
   },
   {
-   "title": "기타 경제 뉴스",
+   "title": "국내외 증시 및 코스피 변동",
    "sources": [
-    "biz.heraldcorp.com",
-    "cbci.co.kr",
-    "ddanzi.com",
     "ekn.kr",
-    "joongang.co.kr",
-    "junggi.co.kr",
-    "kjdaily.com",
-    "news.tf.co.kr",
-    "okfashion.co.kr",
-    "sedaily.com"
-   ],
-   "count": 11,
-   "items": [
-    {
-     "title": "국고채 금리 일제히 하락...코스피 급락에 채권 매수세 유입",
-     "url": "http://www.kjdaily.com/article.php?aid=1796397997694508276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:28:00+09:00",
-     "dup_count": 1,
-     "summary": "코스피 급락과 위험회피 심리 확산으로 국고채 금리가 일제히 하락했다."
-    },
-    {
-     "title": "기업은행 공매도 비중 1위...HD현대일렉트릭 723억",
-     "url": "http://www.kjdaily.com/article.php?aid=1796396774694520276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:08:00+09:00",
-     "dup_count": 1,
-     "summary": "코스피와 코스닥에 매도 사이드카가 발동된 가운데 공매도 비중 높은 종목들이 급락했다."
-    },
-    {
-     "title": "업종 전반 약세 속 대현·태광산업·졸스 등 일부 종목 상승",
-     "url": "https://okfashion.co.kr/detail.php?number=64469&thread=62r04",
-     "source": "okfashion.co.kr",
-     "published": "2026-12-04T23:22:00+09:00",
-     "dup_count": 1,
-     "summary": "코스피는 전 거래일보다 276.72포인트(-5.01%) 하락한 5,241.55로 마감했다. 7거래일 만에 하락세로 돌아섰으며, 코스닥도 44.74포인트(-5.92"
-    },
-    {
-     "title": "베트남은 한국이 될 수 있을까 : ‘한국+싱가포르’ 국가를 만드려는 사...",
-     "url": "http://www.ddanzi.com/901057299",
-     "source": "ddanzi.com",
-     "published": "2026-12-05T01:52:00+09:00",
-     "dup_count": 0,
-     "summary": "베트남은 반도체와 고숙련 인재를 바탕으로 고성장하며 경제 강국을 도모하고 있다."
-    },
-    {
-     "title": "‘4만 달러’ 시대에도 상가는 텅텅 “다들 월세도 못 낸대요...아, 눈물...",
-     "url": "https://www.joongang.co.kr/article/25484838",
-     "source": "joongang.co.kr",
-     "published": "2026-12-05T01:39:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 잇따른 기준금리 인상 여파로 반도체 종사자 지역 외의 소비가 위축됐다."
-    },
-    {
-     "title": "삼전닉스 주가 떠받치다 내 대출금리 상승?...증안펀드의 독한 청구서 [...",
-     "url": "https://biz.heraldcorp.com/article/10959853?ref=naver",
-     "source": "biz.heraldcorp.com",
-     "published": "2026-12-05T00:13:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행이 기준금리를 3.25%로 인상한 가운데 증시 부양과 물가 안정을 고심하고 있다."
-    },
-    {
-     "title": "[사설] 與 “추경 편성해 K보너스”...나라 곳간 거덜 낼 셈인가",
-     "url": "https://www.sedaily.com/article/20123094?ref=naver",
-     "source": "sedaily.com",
-     "published": "2026-12-05T00:02:00+09:00",
-     "dup_count": 0,
-     "summary": "정치권의 일회성 현금 지원 주장이 물가 상승을 부추겨 한국은행의 금리를 압박할 우려가 있다."
-    },
-    {
-     "title": "[주간사모펀드] 영풍·MBK vs 고려아연, 이번엔 '타이드스퀘어' 공방",
-     "url": "https://news.tf.co.kr/read/economy/2397137.htm",
-     "source": "news.tf.co.kr",
-     "published": "2026-12-05T00:01:00+09:00",
-     "dup_count": 0,
-     "summary": "영풍·MBK와 고려아연이 타이드스퀘어 공방을 벌이는 가운데 첨단산업 투"
-    },
-    {
-     "title": "오늘 금(금값, 금시세)는?, 순금 18K 14K 등 주말 흐름 '이목'",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633333",
-     "source": "cbci.co.kr",
-     "published": "2026-12-05T00:00:00+09:00",
-     "dup_count": 0,
-     "summary": "한편 글로벌 외환시장에서 미국 달러화 가치가 21개월 만에 최고치로 올라선 가운데 국내 원·달러 환율은 오히려 하락 마감하는 엇갈린 흐름을 보였다. 국내 증시 강"
-    },
-    {
-     "title": "딜로이트, 2027년 한국 경제 3대 변수로 AI 투자·중동 정세·미국 관세...",
-     "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38782",
-     "source": "junggi.co.kr",
-     "published": "2026-12-05T00:00:00+09:00",
-     "dup_count": 0,
-     "summary": "전체 수출에서 반도체가 차지하는 비중은 2021년 19.9%에서 2026년 42.7%로 높아졌다. 반도체 의존도가 커진 상황에서 미국의 현지 생산 확대 요구와 중"
-    },
-    {
-     "title": "[패트롤] 구미시-상주시",
-     "url": "https://www.ekn.kr/web/view.php?key=20261204027148615",
-     "source": "ekn.kr",
-     "published": "2026-12-04T23:32:00+09:00",
-     "dup_count": 0,
-     "summary": "식품산업의 수출 경쟁력 강화를 위한 푸드테크 지역혁신 클러스터 기반 조성사업이 대표적이다. 생성형 AI 기반 가상융합 콘텐츠 플랫폼 구축과 반도체 기반 첨단로봇용"
-    }
-   ]
-  },
-  {
-   "title": "엔비디아 및 미국 증시 관련 이슈",
-   "sources": [
-    "bizwnews.com",
-    "cbci.co.kr",
-    "coinreaders.com",
-    "hankyung.com",
-    "jemin.com",
-    "topstarnews.net"
-   ],
-   "count": 6,
-   "items": [
-    {
-     "title": "SK하닉 '60조' 美 공장 왜 철회했나...ADR 주가 7%대 하락",
-     "url": "https://www.hankyung.com/article/202612040890i",
-     "source": "hankyung.com",
-     "published": "2026-12-04T23:43:00+09:00",
-     "dup_count": 1,
-     "summary": "미국의 대중국 반도체 장비 수출 규제에 낸드플래시 시장 침체까지 겹치면서 한국 반도체 기업들의... 전일 월스트리트저널(WSJ) 보도로 오픈AI의 실적에 대한 우"
-    },
-    {
-     "title": "[속보] 엔비디아 주가 7.73% 폭락...젠슨 황 청문회 후폭풍, 140달러선 붕...",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633544",
-     "source": "cbci.co.kr",
-     "published": "2026-12-05T00:06:00+09:00",
-     "dup_count": 0,
-     "summary": "젠슨 황 청문회 후폭풍으로 엔비디아 주가가 7.73% 폭락하며 140달러가 무너졌다."
-    },
-    {
-     "title": "엔비디아, 분기 공시 지연 우려에 주가 급락...美 증권당국 제출 시한 촉...",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=849963",
-     "source": "jemin.com",
-     "published": "2026-12-04T23:40:00+09:00",
-     "dup_count": 0,
-     "summary": "엔비디아의 공시 문제는 미국 의회가 첨단 반도체의 중국 유입 가능성과 수출 규제 준수 여부를 살펴보는 상황에서 불거졌다. 회사의 위험 요인 공개와 내부 관리 체계"
-    },
-    {
-     "title": "[월가 영수증] 엔비디아 주가 20% 뛰었다...PER 9배 '1년 최저'",
-     "url": "http://coinreaders.com/275985",
-     "source": "coinreaders.com",
-     "published": "2026-12-04T23:10:00+09:00",
-     "dup_count": 0,
-     "summary": "관심은 실적으로 옮겨 갔다.10월 25일 마감한 회계연도 3분기 성적표는 AI 반도체 수요가 꺾이지 않았음을... 미국 연방 당국이 수출 통제 위반 가능성을 조사"
-    },
-    {
-     "title": "미국 증시 전망, AI 거품 터지나?",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293691",
-     "source": "topstarnews.net",
-     "published": "2026-12-04T22:42:00+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "美 증시, 연준 추가 인상 공포에 AI 신용·지역은행 리스크 이중고",
-     "url": "http://www.bizwnews.com/news/articleView.html?idxno=154238",
-     "source": "bizwnews.com",
-     "published": "2026-12-04T22:24:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행이 11월 26일 기준금리를 3.25%로 0.25%p 인상해 미국과의 금리 격차를 0.75%p로 좁혀놨지만 다음 주 연준이 추가 인상에 나서면 격차는 다시"
-    }
-   ]
-  },
-  {
-   "title": "수출의 날 및 기업 수출 성과",
-   "sources": [
-    "bzeronews.com",
-    "donga.com",
-    "dongponews.net",
-    "thelec.kr",
-    "worktoday.co.kr"
+    "etnews.com",
+    "kihoilbo.co.kr",
+    "startuptoday.co.kr",
+    "wowtv.co.kr"
    ],
    "count": 5,
    "items": [
     {
-     "title": "‘2000억 불 수출’ 금자탑 세운 삼성전자",
-     "url": "https://www.donga.com/news/People/article/all/20261204/135147017/2",
-     "source": "donga.com",
-     "published": "2026-12-05T01:44:00+09:00",
-     "dup_count": 0,
-     "summary": "삼성전자가 200억 불 수출의 탑을 수상하고 반도체 부문에서 금탑산업훈장을 받았다."
+     "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복...비트코인은...",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043171",
+     "source": "kihoilbo.co.kr",
+     "published": "2026-12-05T12:10:00+09:00",
+     "dup_count": 3,
+     "summary": "코스피 지수는 전주 대비 6.63% 급등하며 5,200선을 회복했다."
     },
     {
-     "title": "충남도, 무역의 날 '대통령 표창'...수출 지원 전국 최우수",
-     "url": "https://www.bzeronews.com/news/articleView.html?idxno=826373",
-     "source": "bzeronews.com",
-     "published": "2026-12-04T23:40:00+09:00",
-     "dup_count": 0,
-     "summary": "올해는 주력 산업인 반도체 수출 호조에 힘입어 역대 최대 수출 실적을 기대하고 있다. 충남도 관계자는 \"이번 수상은 도민과 수출기업, 관계기관이 함께 이뤄낸 성과"
+     "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락...어떤 기사 쏟아졌길래 맥 못...",
+     "url": "https://www.etnews.com/20261205000042",
+     "source": "etnews.com",
+     "published": "2026-12-05T11:41:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피는 상승 출발했으나 AI 관련 악재로 5% 이상 폭락했다."
     },
     {
-     "title": "수출 1조 달러 시대...세계시장 개척한 무역인 628점 포상",
-     "url": "https://www.dongponews.net/news/articleView.html?idxno=62101",
-     "source": "dongponews.net",
-     "published": "2026-12-04T23:20:00+09:00",
-     "dup_count": 0,
-     "summary": "전쟁의 폐허에서 노동집약적 제품을 수출하던 나라가 첨단 반도체와 산업기술을 공급하는 국가로... 일정 규모 이상의 수출 실적을 달성한 기업에 수여하는 '수출의 탑"
+     "title": "[주간증시] 6일간의 랠리 끝낸 코스피...FOMC 앞두고 다시 시험대",
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820980",
+     "source": "startuptoday.co.kr",
+     "published": "2026-12-05T11:00:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피가 6거래일 만에 랠리를 멈춘 가운데 종목별 차별화 장세가 이어지고 있다."
     },
     {
-     "title": "효성티앤씨, '10억불 수출의 탑' 수상 ... 효성중공업 김정현 전무 석탑...",
-     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93232",
-     "source": "worktoday.co.kr",
-     "published": "2026-12-04T22:42:00+09:00",
+     "title": "“코스피 5% 폭락했는데”...美 증시 ‘24시간 거래’의 공습 [머니+]",
+     "url": "https://www.ekn.kr/web/view.php?key=20261205021439177",
+     "source": "ekn.kr",
+     "published": "2026-12-05T12:22:00+09:00",
      "dup_count": 0,
-     "summary": "효성티앤씨는 10억달러 규모의 수출 실적을 달성해 수출의 탑을 수상했으며, 효성중공업 김정현 전무는 국산... 반도체·디스플레이 제조 공정에 활용되는 삼불화질소("
+     "summary": "코스피는 장중 최고가를 기록한 후 AI 반도체주 약세로 5.01% 급락했다."
     },
     {
-     "title": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
-     "url": "https://www.thelec.kr/news/articleView.html?idxno=66408",
-     "source": "thelec.kr",
-     "published": "2026-12-04T22:32:00+09:00",
+     "title": "'연말 국장에 산타 오실까'...과거 '랠리' 확률 봤더니",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050019&t=NN",
+     "source": "wowtv.co.kr",
+     "published": "2026-12-05T10:38:00+09:00",
      "dup_count": 0,
-     "summary": "김 부사장은 삼성전자 메모리 반도체 글로벌 마케팅과 영업, 상품기획, 응용기술 조직을 총괄했다.... 올해 수출의 탑 수상 기업 1847개사 중 수출 실적 1, "
+     "summary": "코스피가 오픈AI 매출 우려로 하락 반전하며 산타 랠리 여부에 관심이 쏠린다."
     }
    ]
   },
   {
-   "title": "양자암호 및 정보보안주 강세",
+   "title": "반도체 수출 및 관련 기업 동향",
    "sources": [
-    "kjdaily.com"
+    "kjdaily.com",
+    "m-economynews.com",
+    "ppss.kr",
+    "sidae.com"
+   ],
+   "count": 5,
+   "items": [
+    {
+     "title": "삼성전자·SK하이닉스 거래대금 25%·66%↑...주간 52조원 육박",
+     "url": "http://www.kjdaily.com/article.php?aid=1796440321694531276",
+     "source": "kjdaily.com",
+     "published": "2026-12-05T12:14:00+09:00",
+     "dup_count": 2,
+     "summary": "코스피가 6.63% 상승한 가운데 삼성전자와 SK하이닉스의 거래대금이 크게 증가했다."
+    },
+    {
+     "title": "반도체·AI전력 ETF 거래 급증...SK하이닉스 관련 2.4조원",
+     "url": "http://www.kjdaily.com/article.php?aid=1796440387694513276",
+     "source": "kjdaily.com",
+     "published": "2026-12-05T12:14:00+09:00",
+     "dup_count": 2,
+     "summary": "코스피는 외국인 순매도와 반도체주 하락으로 5.01% 내린 5,241.55에 마감했다."
+    },
+    {
+     "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타...글로벌 반도체주 동반 급락",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=325032",
+     "source": "ppss.kr",
+     "published": "2026-12-05T10:23:00+09:00",
+     "dup_count": 2,
+     "summary": "오픈AI 충격 여파로 필라델피아 반도체지수가 급락하는 등 글로벌 반도체주가 타격을 입었다."
+    },
+    {
+     "title": "HBM·SSD 수출 11개월 연속 세 자릿수 성장...고성능 반도체가 수출 견인",
+     "url": "https://www.m-economynews.com/news/article.html?no=74024",
+     "source": "m-economynews.com",
+     "published": "2026-12-05T11:32:00+09:00",
+     "dup_count": 0,
+     "summary": "1~11월 HBM과 SSD 등 고성능 반도체 수출이 11개월 연속 세 자릿수 성장을 기록했다."
+    },
+    {
+     "title": "SK하이닉스 솔리다임, 60조원 미국 낸드 공장 건설 백지화",
+     "url": "https://www.sidae.com/article/2026120510280494224",
+     "source": "sidae.com",
+     "published": "2026-12-05T10:45:00+09:00",
+     "dup_count": 0,
+     "summary": "미국의 대중국 반도체 장비 수출 규제에 낸드플래시 시장 침체가 겹치면서 국내 반도체 기업들의 생산시설... 전날 월스트리트저널(WSJ)이 오픈AI의 실적 우려를 "
+    }
+   ]
+  },
+  {
+   "title": "원·엔 환율 하락 및 일본 쇼핑·경제",
+   "sources": [
+    "biz.heraldcorp.com",
+    "gukjenews.com",
+    "pointe.co.kr"
+   ],
+   "count": 3,
+   "items": [
+    {
+     "title": "10만 엔 환전 82만 원대 시대 열렸다...원·엔 환율 장중 816원대 추락",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773146",
+     "source": "gukjenews.com",
+     "published": "2026-12-05T11:22:00+09:00",
+     "dup_count": 2,
+     "summary": "원·엔 환율이 장중 816원대로 추락하며 10만 엔 환전 82만 원대 시대가 열렸다."
+    },
+    {
+     "title": "[오늘 일본은] 메일 제목까지 광고 분석업체로...라인야후, 5년 9개월간 ...",
+     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88924",
+     "source": "pointe.co.kr",
+     "published": "2026-12-05T11:34:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피는 오픈AI 우려 여파로 5.01% 하락하며 7거래일 만에 내림세를 기록했다."
+    },
+    {
+     "title": "한국서 615만원 목걸이 일본선 520만원...이러니 도쿄로 쇼핑 가지",
+     "url": "https://biz.heraldcorp.com/article/10959809?ref=naver",
+     "source": "biz.heraldcorp.com",
+     "published": "2026-12-05T12:42:00+09:00",
+     "dup_count": 0,
+     "summary": "원·엔 환율 하락과 환율 안정으로 국내 명품 소비자들이 도쿄 쇼핑과 면세점으로 향하고 있다."
+    }
+   ]
+  },
+  {
+   "title": "거시경제 및 재정·국가 부채",
+   "sources": [
+    "newscj.com",
+    "sidae.com",
+    "todaykorea.co.kr"
+   ],
+   "count": 3,
+   "items": [
+    {
+     "title": "40대 미만 가구 빚 첫 1억...확장재정에 4년 뒤 나랏빚 이자 53조",
+     "url": "https://www.sidae.com/article/2026120510172680457",
+     "source": "sidae.com",
+     "published": "2026-12-05T11:59:00+09:00",
+     "dup_count": 0,
+     "summary": "한국은행의 금리 인상 속 40대 미만 가구 빚이 늘고 나랏빚 이자가 증가했다."
+    },
+    {
+     "title": "OECD, 韓 내년 성장률 3.1%로 상향···추가 재정 확대엔 경고",
+     "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409772",
+     "source": "todaykorea.co.kr",
+     "published": "2026-12-05T11:28:00+09:00",
+     "dup_count": 0,
+     "summary": "OECD의 전망에는 한국은행이 지난달 3.25%로 올린 기준금리를 내년 말까지 0.25%p 더 인상한다는 가정이 반영됐다. OECD는 반도체 수요 증가가 얼마나 "
+    },
+    {
+     "title": "경상수지 흑자 신기록 이어질까... 美 연준 금리 인상도 주목",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3454893",
+     "source": "newscj.com",
+     "published": "2026-12-05T11:02:00+09:00",
+     "dup_count": 0,
+     "summary": "1~9월 경상수지 흑자 규모가 이어지는 가운데 美 연준의 금리 결정에 이목이 쏠린다."
+    }
+   ]
+  },
+  {
+   "title": "미국 뉴욕증시 및 AI·금리 전망",
+   "sources": [
+    "dt.co.kr",
+    "thefairnews.co.kr",
+    "yna.co.kr"
+   ],
+   "count": 3,
+   "items": [
+    {
+     "title": "‘황 리스크’에도 美 S&P 500 주간 보합...AI주는 급락",
+     "url": "https://www.dt.co.kr/article/12098979?ref=naver",
+     "source": "dt.co.kr",
+     "published": "2026-12-05T11:37:00+09:00",
+     "dup_count": 0,
+     "summary": "젠슨 황 리스크와 오픈AI 우려 속에서 美 S&P 500은 주간 보합세를 보였다."
+    },
+    {
+     "title": "'황 리스크'에 출렁...AI주 급락에도 S&P 500 주간 보합",
+     "url": "https://www.yna.co.kr/view/AKR20261205028700009?input=1195m",
+     "source": "yna.co.kr",
+     "published": "2026-12-05T11:16:00+09:00",
+     "dup_count": 0,
+     "summary": "엔비디아 악재와 AI 투자 불안 속에서 S&P 500 지수는 주간 보합을 기록했다."
+    },
+    {
+     "title": "[뉴욕증시 주간전망] 금리 인상·AI 불안...기로에 선 월가",
+     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96633",
+     "source": "thefairnews.co.kr",
+     "published": "2026-12-05T10:58:00+09:00",
+     "dup_count": 0,
+     "summary": "뉴욕증시는 금리 인상과 AI 불안 속에서 향후 고용시장과 연준의 정책에 주목하고 있다."
+    }
+   ]
+  },
+  {
+   "title": "미국 증시 24시간 거래 및 야간 거래 이슈",
+   "sources": [
+    "biz.heraldcorp.com",
+    "megaeconomy.co.kr"
    ],
    "count": 2,
    "items": [
     {
-     "title": "한컴위드·지니언스 등 양자암호·정보보안 손바뀜 활발",
-     "url": "http://www.kjdaily.com/article.php?aid=1796397195694519276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:16:00+09:00",
-     "dup_count": 2,
-     "summary": "코스피가 5.01% 급락하며 6거래일 만에 상승세가 꺾이고 5,500선을 내줬다."
+     "title": "나스닥 야간 거래 '익영업일 매매일' 함정...환율 1300원대 급락 속 서학...",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573926605397",
+     "source": "megaeconomy.co.kr",
+     "published": "2026-12-05T11:26:00+09:00",
+     "dup_count": 0,
+     "summary": "원·달러 환율 급락과 미국 매매일 반영으로 서학개미들의 연말 절세 전략이 변동을 맞았다."
     },
     {
-     "title": "한국정보인증 상한가...코스피 급락에도 양자·보안주 강세",
-     "url": "http://www.kjdaily.com/article.php?aid=1796396942694518276",
-     "source": "kjdaily.com",
-     "published": "2026-12-05T00:12:00+09:00",
+     "title": "서학개미 ‘잠못드는 밤’ 끝난다...美 증시 하루 23시간 거래 [투자360]",
+     "url": "https://biz.heraldcorp.com/article/10959997?ref=naver",
+     "source": "biz.heraldcorp.com",
+     "published": "2026-12-05T11:04:00+09:00",
+     "dup_count": 0,
+     "summary": "美 증시 23시간 거래 도입으로 국내 투자자들의 자금 유출 우려가 커지고 있다."
+    }
+   ]
+  },
+  {
+   "title": "금 시세 정보",
+   "sources": [
+    "cbci.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "금(금값, 금시세) 12월 5일 가격은?",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633660",
+     "source": "cbci.co.kr",
+     "published": "2026-12-05T10:32:00+09:00",
+     "dup_count": 0,
+     "summary": "국제 금값 상승과 환율 반영으로 국내 금 시세가 오름세를 보였다."
+    }
+   ]
+  },
+  {
+   "title": "원·달러 환율 하락",
+   "sources": [
+    "womennews.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "원·달러 환율, 장중 1314원대까지 하락... 2년2개월 만에 최저",
+     "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285324",
+     "source": "womennews.co.kr",
+     "published": "2026-12-05T10:25:00+09:00",
      "dup_count": 2,
-     "summary": "코스피 급락 속에서도 한국정보인증 등 양자 및 보안 관련주는 강세를 보였다."
+     "summary": "원·달러 환율이 2년 2개월 만에 최저치로 하락한 가운데 코스피는 AI 충격으로 내렸다."
+    }
+   ]
+  },
+  {
+   "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ 4] 4분기 반격, 2027년 승부...K게...",
+   "sources": [
+    "news2day.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ 4] 4분기 반격, 2027년 승부...K게...",
+     "url": "https://www.news2day.co.kr/article/20261112500438",
+     "source": "news2day.co.kr",
+     "published": "2026-12-05T11:02:00+09:00",
+     "dup_count": 0,
+     "summary": "K-게임이 반도체를 잇는 새로운 수출 효자 산업으로 주목받고 있다."
     }
    ]
   }
  ],
  "items": [
   {
-   "title": "베트남은 한국이 될 수 있을까 : ‘한국+싱가포르’ 국가를 만드려는 사...",
-   "url": "http://www.ddanzi.com/901057299",
-   "source": "ddanzi.com",
-   "published": "2026-12-05T01:52:00+09:00",
-   "dup_count": 0,
-   "summary": "베트남은 반도체와 고숙련 인재를 바탕으로 고성장하며 경제 강국을 도모하고 있다."
-  },
-  {
-   "title": "‘오픈AI 충격’ 韓증시 덮쳤다... 코스피-코스닥 매도 사이드카",
-   "url": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2",
-   "source": "donga.com",
-   "published": "2026-12-05T01:46:00+09:00",
-   "dup_count": 1,
-   "summary": "오픈AI 성장 둔화 우려로 코스피와 코스닥에 매도 사이드카가 발동되며 급락했다."
-  },
-  {
-   "title": "‘2000억 불 수출’ 금자탑 세운 삼성전자",
-   "url": "https://www.donga.com/news/People/article/all/20261204/135147017/2",
-   "source": "donga.com",
-   "published": "2026-12-05T01:44:00+09:00",
-   "dup_count": 0,
-   "summary": "삼성전자가 200억 불 수출의 탑을 수상하고 반도체 부문에서 금탑산업훈장을 받았다."
-  },
-  {
-   "title": "‘4만 달러’ 시대에도 상가는 텅텅 “다들 월세도 못 낸대요...아, 눈물...",
-   "url": "https://www.joongang.co.kr/article/25484838",
-   "source": "joongang.co.kr",
-   "published": "2026-12-05T01:39:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 잇따른 기준금리 인상 여파로 반도체 종사자 지역 외의 소비가 위축됐다."
-  },
-  {
-   "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-   "url": "https://www.hankyung.com/article/202612050916i",
-   "source": "hankyung.com",
-   "published": "2026-12-05T01:31:00+09:00",
-   "dup_count": 0,
-   "summary": "엔비디아와 오픈AI 쇼크로 글로벌 증시에 AI 관련 매도세가 확산하고 있다."
-  },
-  {
-   "title": "잘 가나싶더니..이번엔 '오픈AI' 암초 덜컹",
-   "url": "https://imnews.imbc.com/replay/2026/nw2500/article/6871113_36989.html",
-   "source": "imnews.imbc.com",
-   "published": "2026-12-05T00:56:00+09:00",
-   "dup_count": 0,
-   "summary": "코스피가 상승 출발했으나 오픈AI 악재로 매도 사이드카가 발동되며 5% 하락했다."
-  },
-  {
-   "title": "오픈AI 매출 정체 소식에 코스피 5% 하락...VKOSPI 반등",
-   "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436331",
-   "source": "dailysportshankook.co.kr",
-   "published": "2026-12-05T00:42:00+09:00",
-   "dup_count": 1,
-   "summary": "장 초반 46.66(-0.79%)까지 내리며 5거래일 연속 하락세를 이어가는 듯했으나, 코스피 급락과 함께 장 마감 직전 48.73(+3.61%)까지 치솟았다. "
-  },
-  {
-   "title": "코스피 5.01% 급락 5,241...오픈AI 우려에 삼성전자·SK하이닉스 5%대 하락",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633552",
-   "source": "cbci.co.kr",
-   "published": "2026-12-05T00:38:00+09:00",
-   "dup_count": 1,
-   "summary": "오픈AI 우려로 삼성전자와 SK하이닉스가 하락하며 코스피는 5,241선으로 마감했다."
-  },
-  {
-   "title": "국고채 금리 일제히 하락...코스피 급락에 채권 매수세 유입",
-   "url": "http://www.kjdaily.com/article.php?aid=1796397997694508276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:28:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피 급락과 위험회피 심리 확산으로 국고채 금리가 일제히 하락했다."
-  },
-  {
-   "title": "인버스 ETF·ETN 강세...SK하이닉스 인버스 12.31%↑",
-   "url": "http://www.kjdaily.com/article.php?aid=1796397744694512276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:24:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피 급락 속에서 인버스 ETF와 SK하이닉스 인버스 상품이 강세를 보였다."
-  },
-  {
-   "title": "코스피200 ETF 9.6조원 거래...인버스·레버리지 급증",
-   "url": "http://www.kjdaily.com/article.php?aid=1796397625694511276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:22:00+09:00",
-   "dup_count": 2,
-   "summary": "오픈AI 매출 둔화 여파로 코스피가 하락하며 관련 ETF 거래량이 급증했다."
-  },
-  {
-   "title": "한컴위드·지니언스 등 양자암호·정보보안 손바뀜 활발",
-   "url": "http://www.kjdaily.com/article.php?aid=1796397195694519276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:16:00+09:00",
-   "dup_count": 2,
-   "summary": "코스피가 5.01% 급락하며 6거래일 만에 상승세가 꺾이고 5,500선을 내줬다."
-  },
-  {
-   "title": "삼전닉스 주가 떠받치다 내 대출금리 상승?...증안펀드의 독한 청구서 [...",
-   "url": "https://biz.heraldcorp.com/article/10959853?ref=naver",
+   "title": "한국서 615만원 목걸이 일본선 520만원...이러니 도쿄로 쇼핑 가지",
+   "url": "https://biz.heraldcorp.com/article/10959809?ref=naver",
    "source": "biz.heraldcorp.com",
-   "published": "2026-12-05T00:13:00+09:00",
+   "published": "2026-12-05T12:42:00+09:00",
    "dup_count": 0,
-   "summary": "한국은행이 기준금리를 3.25%로 인상한 가운데 증시 부양과 물가 안정을 고심하고 있다."
+   "summary": "원·엔 환율 하락과 환율 안정으로 국내 명품 소비자들이 도쿄 쇼핑과 면세점으로 향하고 있다."
   },
   {
-   "title": "한국정보인증 상한가...코스피 급락에도 양자·보안주 강세",
-   "url": "http://www.kjdaily.com/article.php?aid=1796396942694518276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:12:00+09:00",
-   "dup_count": 2,
-   "summary": "코스피 급락 속에서도 한국정보인증 등 양자 및 보안 관련주는 강세를 보였다."
-  },
-  {
-   "title": "기업은행 공매도 비중 1위...HD현대일렉트릭 723억",
-   "url": "http://www.kjdaily.com/article.php?aid=1796396774694520276",
-   "source": "kjdaily.com",
-   "published": "2026-12-05T00:08:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피와 코스닥에 매도 사이드카가 발동된 가운데 공매도 비중 높은 종목들이 급락했다."
-  },
-  {
-   "title": "두산에너빌리티 주가 9.5% 하락...코스피 급락 속 애프터마켓선 5만원선...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633508",
-   "source": "cbci.co.kr",
-   "published": "2026-12-05T00:06:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피 급락 여파로 두산에너빌리티 주가도 9.5% 내리며 하락세를 기록했다."
-  },
-  {
-   "title": "[속보] 엔비디아 주가 7.73% 폭락...젠슨 황 청문회 후폭풍, 140달러선 붕...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633544",
-   "source": "cbci.co.kr",
-   "published": "2026-12-05T00:06:00+09:00",
+   "title": "12월 1주차 한컴위드 주가 5600원대 마감 변동성 확대",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569103",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T12:34:00+09:00",
    "dup_count": 0,
-   "summary": "젠슨 황 청문회 후폭풍으로 엔비디아 주가가 7.73% 폭락하며 140달러가 무너졌다."
+   "summary": "12월 1주차 코스닥 시장에서 한컴위드는 5,670원에 거래를 마감했다."
   },
   {
-   "title": "[사설] 與 “추경 편성해 K보너스”...나라 곳간 거덜 낼 셈인가",
-   "url": "https://www.sedaily.com/article/20123094?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-05T00:02:00+09:00",
+   "title": "12월 1주차 HLB 주가 변동 현황 3만원선 이탈",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569100",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T12:24:00+09:00",
    "dup_count": 0,
-   "summary": "정치권의 일회성 현금 지원 주장이 물가 상승을 부추겨 한국은행의 금리를 압박할 우려가 있다."
+   "summary": "12월 5일 코스닥 시장에서 HLB는 28,800원으로 하락 마감했다."
   },
   {
-   "title": "[주간사모펀드] 영풍·MBK vs 고려아연, 이번엔 '타이드스퀘어' 공방",
-   "url": "https://news.tf.co.kr/read/economy/2397137.htm",
-   "source": "news.tf.co.kr",
-   "published": "2026-12-05T00:01:00+09:00",
-   "dup_count": 0,
-   "summary": "영풍·MBK와 고려아연이 타이드스퀘어 공방을 벌이는 가운데 첨단산업 투"
-  },
-  {
-   "title": "오늘 금(금값, 금시세)는?, 순금 18K 14K 등 주말 흐름 '이목'",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633333",
-   "source": "cbci.co.kr",
-   "published": "2026-12-05T00:00:00+09:00",
-   "dup_count": 0,
-   "summary": "한편 글로벌 외환시장에서 미국 달러화 가치가 21개월 만에 최고치로 올라선 가운데 국내 원·달러 환율은 오히려 하락 마감하는 엇갈린 흐름을 보였다. 국내 증시 강"
-  },
-  {
-   "title": "딜로이트, 2027년 한국 경제 3대 변수로 AI 투자·중동 정세·미국 관세...",
-   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38782",
-   "source": "junggi.co.kr",
-   "published": "2026-12-05T00:00:00+09:00",
-   "dup_count": 0,
-   "summary": "전체 수출에서 반도체가 차지하는 비중은 2021년 19.9%에서 2026년 42.7%로 높아졌다. 반도체 의존도가 커진 상황에서 미국의 현지 생산 확대 요구와 중"
-  },
-  {
-   "title": "미국증시, 오픈AI 매출 쇼크...엔비디아 7.83%·SK하이닉스 ADR 6.21% 급락",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293743",
-   "source": "topstarnews.net",
-   "published": "2026-12-04T23:52:00+09:00",
-   "dup_count": 0,
-   "summary": "○ 삼성전자·SK하이닉스 추가 변동성 주목 앞서 4일 한국증시에서도 오픈AI발 악재로 코스피가 5.01% 하락한 5,241.55에 마감했다. 삼성전자와 SK하이닉"
-  },
-  {
-   "title": "SK하닉 '60조' 美 공장 왜 철회했나...ADR 주가 7%대 하락",
-   "url": "https://www.hankyung.com/article/202612040890i",
-   "source": "hankyung.com",
-   "published": "2026-12-04T23:43:00+09:00",
-   "dup_count": 1,
-   "summary": "미국의 대중국 반도체 장비 수출 규제에 낸드플래시 시장 침체까지 겹치면서 한국 반도체 기업들의... 전일 월스트리트저널(WSJ) 보도로 오픈AI의 실적에 대한 우"
-  },
-  {
-   "title": "엔비디아, 분기 공시 지연 우려에 주가 급락...美 증권당국 제출 시한 촉...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=849963",
-   "source": "jemin.com",
-   "published": "2026-12-04T23:40:00+09:00",
-   "dup_count": 0,
-   "summary": "엔비디아의 공시 문제는 미국 의회가 첨단 반도체의 중국 유입 가능성과 수출 규제 준수 여부를 살펴보는 상황에서 불거졌다. 회사의 위험 요인 공개와 내부 관리 체계"
-  },
-  {
-   "title": "충남도, 무역의 날 '대통령 표창'...수출 지원 전국 최우수",
-   "url": "https://www.bzeronews.com/news/articleView.html?idxno=826373",
-   "source": "bzeronews.com",
-   "published": "2026-12-04T23:40:00+09:00",
-   "dup_count": 0,
-   "summary": "올해는 주력 산업인 반도체 수출 호조에 힘입어 역대 최대 수출 실적을 기대하고 있다. 충남도 관계자는 \"이번 수상은 도민과 수출기업, 관계기관이 함께 이뤄낸 성과"
-  },
-  {
-   "title": "[패트롤] 구미시-상주시",
-   "url": "https://www.ekn.kr/web/view.php?key=20261204027148615",
+   "title": "“코스피 5% 폭락했는데”...美 증시 ‘24시간 거래’의 공습 [머니+]",
+   "url": "https://www.ekn.kr/web/view.php?key=20261205021439177",
    "source": "ekn.kr",
-   "published": "2026-12-04T23:32:00+09:00",
+   "published": "2026-12-05T12:22:00+09:00",
    "dup_count": 0,
-   "summary": "식품산업의 수출 경쟁력 강화를 위한 푸드테크 지역혁신 클러스터 기반 조성사업이 대표적이다. 생성형 AI 기반 가상융합 콘텐츠 플랫폼 구축과 반도체 기반 첨단로봇용"
+   "summary": "코스피는 장중 최고가를 기록한 후 AI 반도체주 약세로 5.01% 급락했다."
   },
   {
-   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오픈AI발 충격에 AI·반도체株...",
-   "url": "https://www.newspim.com/news/view/20261204001170",
-   "source": "newspim.com",
-   "published": "2026-12-04T23:25:00+09:00",
-   "dup_count": 0,
-   "summary": "기업들의 실적과 현금흐름, 재무 건전성에 미칠 영향에 대한 우려가 커지고 있다. ◆ 앤스로픽 2%대 하락... ◆ SK하이닉스 美 자회사, 뉴욕 낸드 공장 건설 "
+   "title": "삼성전자·SK하이닉스 거래대금 25%·66%↑...주간 52조원 육박",
+   "url": "http://www.kjdaily.com/article.php?aid=1796440321694531276",
+   "source": "kjdaily.com",
+   "published": "2026-12-05T12:14:00+09:00",
+   "dup_count": 2,
+   "summary": "코스피가 6.63% 상승한 가운데 삼성전자와 SK하이닉스의 거래대금이 크게 증가했다."
   },
   {
-   "title": "업종 전반 약세 속 대현·태광산업·졸스 등 일부 종목 상승",
-   "url": "https://okfashion.co.kr/detail.php?number=64469&thread=62r04",
-   "source": "okfashion.co.kr",
-   "published": "2026-12-04T23:22:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피는 전 거래일보다 276.72포인트(-5.01%) 하락한 5,241.55로 마감했다. 7거래일 만에 하락세로 돌아섰으며, 코스닥도 44.74포인트(-5.92"
+   "title": "반도체·AI전력 ETF 거래 급증...SK하이닉스 관련 2.4조원",
+   "url": "http://www.kjdaily.com/article.php?aid=1796440387694513276",
+   "source": "kjdaily.com",
+   "published": "2026-12-05T12:14:00+09:00",
+   "dup_count": 2,
+   "summary": "코스피는 외국인 순매도와 반도체주 하락으로 5.01% 내린 5,241.55에 마감했다."
   },
   {
-   "title": "수출 1조 달러 시대...세계시장 개척한 무역인 628점 포상",
-   "url": "https://www.dongponews.net/news/articleView.html?idxno=62101",
-   "source": "dongponews.net",
-   "published": "2026-12-04T23:20:00+09:00",
-   "dup_count": 0,
-   "summary": "전쟁의 폐허에서 노동집약적 제품을 수출하던 나라가 첨단 반도체와 산업기술을 공급하는 국가로... 일정 규모 이상의 수출 실적을 달성한 기업에 수여하는 '수출의 탑"
-  },
-  {
-   "title": "[월가 영수증] 엔비디아 주가 20% 뛰었다...PER 9배 '1년 최저'",
-   "url": "http://coinreaders.com/275985",
-   "source": "coinreaders.com",
-   "published": "2026-12-04T23:10:00+09:00",
-   "dup_count": 0,
-   "summary": "관심은 실적으로 옮겨 갔다.10월 25일 마감한 회계연도 3분기 성적표는 AI 반도체 수요가 꺾이지 않았음을... 미국 연방 당국이 수출 통제 위반 가능성을 조사"
-  },
-  {
-   "title": "코스피 5%·코스닥 6% 폭락...반도체·로봇주 '검은 금요일'",
-   "url": "http://www.newskr.kr/news/articleView.html?idxno=108585",
-   "source": "newskr.kr",
-   "published": "2026-12-04T22:52:00+09:00",
+   "title": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복...비트코인은...",
+   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043171",
+   "source": "kihoilbo.co.kr",
+   "published": "2026-12-05T12:10:00+09:00",
    "dup_count": 3,
-   "summary": "코스닥은 44.74포인트(5.92%) 내린 711.39에 마감했다. 코스피200은 5.26% 하락한 812.65, 코스닥150은 7.12% 떨어진 1171.28을"
+   "summary": "코스피 지수는 전주 대비 6.63% 급등하며 5,200선을 회복했다."
   },
   {
-   "title": "효성티앤씨, '10억불 수출의 탑' 수상 ... 효성중공업 김정현 전무 석탑...",
-   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93232",
-   "source": "worktoday.co.kr",
-   "published": "2026-12-04T22:42:00+09:00",
+   "title": "40대 미만 가구 빚 첫 1억...확장재정에 4년 뒤 나랏빚 이자 53조",
+   "url": "https://www.sidae.com/article/2026120510172680457",
+   "source": "sidae.com",
+   "published": "2026-12-05T11:59:00+09:00",
    "dup_count": 0,
-   "summary": "효성티앤씨는 10억달러 규모의 수출 실적을 달성해 수출의 탑을 수상했으며, 효성중공업 김정현 전무는 국산... 반도체·디스플레이 제조 공정에 활용되는 삼불화질소("
+   "summary": "한국은행의 금리 인상 속 40대 미만 가구 빚이 늘고 나랏빚 이자가 증가했다."
   },
   {
-   "title": "미국 증시 전망, AI 거품 터지나?",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293691",
-   "source": "topstarnews.net",
-   "published": "2026-12-04T22:42:00+09:00",
-   "dup_count": 0,
-   "summary": ""
+   "title": "삼천당제약 6%대 하락...18만9,500원으로 내려",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633613",
+   "source": "cbci.co.kr",
+   "published": "2026-12-05T11:46:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피가 5.01% 하락한 가운데 삼천당제약은 18만9,500원으로 내렸다."
   },
   {
-   "title": "삼전닉스 부사장, 무역의 날 '금탑산업훈장' 수훈",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66408",
-   "source": "thelec.kr",
-   "published": "2026-12-04T22:32:00+09:00",
+   "title": "성호전자 주가 최근 5거래일 등락 반복 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569088",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T11:42:00+09:00",
    "dup_count": 0,
-   "summary": "김 부사장은 삼성전자 메모리 반도체 글로벌 마케팅과 영업, 상품기획, 응용기술 조직을 총괄했다.... 올해 수출의 탑 수상 기업 1847개사 중 수출 실적 1, "
+   "summary": "12월 5일 코스닥 시장에서 성호전자는 21,100원으로 하락 마감했다."
   },
   {
-   "title": "美 증시, 연준 추가 인상 공포에 AI 신용·지역은행 리스크 이중고",
-   "url": "http://www.bizwnews.com/news/articleView.html?idxno=154238",
-   "source": "bizwnews.com",
-   "published": "2026-12-04T22:24:00+09:00",
+   "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락...어떤 기사 쏟아졌길래 맥 못...",
+   "url": "https://www.etnews.com/20261205000042",
+   "source": "etnews.com",
+   "published": "2026-12-05T11:41:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피는 상승 출발했으나 AI 관련 악재로 5% 이상 폭락했다."
+  },
+  {
+   "title": "‘황 리스크’에도 美 S&P 500 주간 보합...AI주는 급락",
+   "url": "https://www.dt.co.kr/article/12098979?ref=naver",
+   "source": "dt.co.kr",
+   "published": "2026-12-05T11:37:00+09:00",
    "dup_count": 0,
-   "summary": "한국은행이 11월 26일 기준금리를 3.25%로 0.25%p 인상해 미국과의 금리 격차를 0.75%p로 좁혀놨지만 다음 주 연준이 추가 인상에 나서면 격차는 다시"
+   "summary": "젠슨 황 리스크와 오픈AI 우려 속에서 美 S&P 500은 주간 보합세를 보였다."
+  },
+  {
+   "title": "12월 1주차 대한광통신 주가 등락 반복 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569081",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T11:36:00+09:00",
+   "dup_count": 0,
+   "summary": "12월 5일 코스닥 시장에서 대한광통신은 14,110원으로 장을 마감했다."
+  },
+  {
+   "title": "[오늘 일본은] 메일 제목까지 광고 분석업체로...라인야후, 5년 9개월간 ...",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88924",
+   "source": "pointe.co.kr",
+   "published": "2026-12-05T11:34:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피는 오픈AI 우려 여파로 5.01% 하락하며 7거래일 만에 내림세를 기록했다."
+  },
+  {
+   "title": "HBM·SSD 수출 11개월 연속 세 자릿수 성장...고성능 반도체가 수출 견인",
+   "url": "https://www.m-economynews.com/news/article.html?no=74024",
+   "source": "m-economynews.com",
+   "published": "2026-12-05T11:32:00+09:00",
+   "dup_count": 0,
+   "summary": "1~11월 HBM과 SSD 등 고성능 반도체 수출이 11개월 연속 세 자릿수 성장을 기록했다."
+  },
+  {
+   "title": "최근 5거래일 주성엔지니어링 주가 15만원대에서 17만원대 등락",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569073",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T11:30:00+09:00",
+   "dup_count": 0,
+   "summary": "12월 5일 코스닥 시장에서 주성엔지니어링은 15만7,600원으로 하락 마감했다."
+  },
+  {
+   "title": "OECD, 韓 내년 성장률 3.1%로 상향···추가 재정 확대엔 경고",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409772",
+   "source": "todaykorea.co.kr",
+   "published": "2026-12-05T11:28:00+09:00",
+   "dup_count": 0,
+   "summary": "OECD의 전망에는 한국은행이 지난달 3.25%로 올린 기준금리를 내년 말까지 0.25%p 더 인상한다는 가정이 반영됐다. OECD는 반도체 수요 증가가 얼마나 "
+  },
+  {
+   "title": "나스닥 야간 거래 '익영업일 매매일' 함정...환율 1300원대 급락 속 서학...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573926605397",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-05T11:26:00+09:00",
+   "dup_count": 0,
+   "summary": "원·달러 환율 급락과 미국 매매일 반영으로 서학개미들의 연말 절세 전략이 변동을 맞았다."
+  },
+  {
+   "title": "10만 엔 환전 82만 원대 시대 열렸다...원·엔 환율 장중 816원대 추락",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773146",
+   "source": "gukjenews.com",
+   "published": "2026-12-05T11:22:00+09:00",
+   "dup_count": 2,
+   "summary": "원·엔 환율이 장중 816원대로 추락하며 10만 엔 환전 82만 원대 시대가 열렸다."
+  },
+  {
+   "title": "'황 리스크'에 출렁...AI주 급락에도 S&P 500 주간 보합",
+   "url": "https://www.yna.co.kr/view/AKR20261205028700009?input=1195m",
+   "source": "yna.co.kr",
+   "published": "2026-12-05T11:16:00+09:00",
+   "dup_count": 0,
+   "summary": "엔비디아 악재와 AI 투자 불안 속에서 S&P 500 지수는 주간 보합을 기록했다."
+  },
+  {
+   "title": "최근 5거래일 셀트리온 주가 217,500원대 마감 변동성 확대",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569053",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T11:12:00+09:00",
+   "dup_count": 0,
+   "summary": "12월 4일 코스피 시장에서 셀트리온은 21만7,500원으로 장을 마감했다."
+  },
+  {
+   "title": "한화오션 6%대 하락...4만8,750원에 거래 마쳐",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633612",
+   "source": "cbci.co.kr",
+   "published": "2026-12-05T11:10:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피와 코스닥이 동반 급락한 가운데 한화오션은 4만8,750원에 거래를 마쳤다."
+  },
+  {
+   "title": "서학개미 ‘잠못드는 밤’ 끝난다...美 증시 하루 23시간 거래 [투자360]",
+   "url": "https://biz.heraldcorp.com/article/10959997?ref=naver",
+   "source": "biz.heraldcorp.com",
+   "published": "2026-12-05T11:04:00+09:00",
+   "dup_count": 0,
+   "summary": "美 증시 23시간 거래 도입으로 국내 투자자들의 자금 유출 우려가 커지고 있다."
+  },
+  {
+   "title": "경상수지 흑자 신기록 이어질까... 美 연준 금리 인상도 주목",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3454893",
+   "source": "newscj.com",
+   "published": "2026-12-05T11:02:00+09:00",
+   "dup_count": 0,
+   "summary": "1~9월 경상수지 흑자 규모가 이어지는 가운데 美 연준의 금리 결정에 이목이 쏠린다."
+  },
+  {
+   "title": "[K-게임, 반도체 잇는 ‘수출 엔진’ 4] 4분기 반격, 2027년 승부...K게...",
+   "url": "https://www.news2day.co.kr/article/20261112500438",
+   "source": "news2day.co.kr",
+   "published": "2026-12-05T11:02:00+09:00",
+   "dup_count": 0,
+   "summary": "K-게임이 반도체를 잇는 새로운 수출 효자 산업으로 주목받고 있다."
+  },
+  {
+   "title": "최근 5거래일 신성델타테크 주가 급등 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569043",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T11:00:00+09:00",
+   "dup_count": 1,
+   "summary": "12월 4일 코스닥 시장에서 신성델타테크는 상한가를 기록하며 42,500원에 마감했다."
+  },
+  {
+   "title": "[주간증시] 6일간의 랠리 끝낸 코스피...FOMC 앞두고 다시 시험대",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820980",
+   "source": "startuptoday.co.kr",
+   "published": "2026-12-05T11:00:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피가 6거래일 만에 랠리를 멈춘 가운데 종목별 차별화 장세가 이어지고 있다."
+  },
+  {
+   "title": "[뉴욕증시 주간전망] 금리 인상·AI 불안...기로에 선 월가",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96633",
+   "source": "thefairnews.co.kr",
+   "published": "2026-12-05T10:58:00+09:00",
+   "dup_count": 0,
+   "summary": "뉴욕증시는 금리 인상과 AI 불안 속에서 향후 고용시장과 연준의 정책에 주목하고 있다."
+  },
+  {
+   "title": "12월 1주차 엑스게이트 주가 가파른 상승 흐름 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569034",
+   "source": "joongangenews.com",
+   "published": "2026-12-05T10:50:00+09:00",
+   "dup_count": 0,
+   "summary": "12월 5일 코스닥 시장에서 엑스게이트는 31,650원으로 상승 마감했다."
+  },
+  {
+   "title": "SK하이닉스 솔리다임, 60조원 미국 낸드 공장 건설 백지화",
+   "url": "https://www.sidae.com/article/2026120510280494224",
+   "source": "sidae.com",
+   "published": "2026-12-05T10:45:00+09:00",
+   "dup_count": 0,
+   "summary": "미국의 대중국 반도체 장비 수출 규제에 낸드플래시 시장 침체가 겹치면서 국내 반도체 기업들의 생산시설... 전날 월스트리트저널(WSJ)이 오픈AI의 실적 우려를 "
+  },
+  {
+   "title": "신성델타테크·파워로직스·서남 등 초전도체주 강세...새 주 향방은?",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633698",
+   "source": "cbci.co.kr",
+   "published": "2026-12-05T10:42:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피와 코스닥이 급락하고 사이드카가 발동된 가운데 초전도체주는 강세를 보였다."
+  },
+  {
+   "title": "'연말 국장에 산타 오실까'...과거 '랠리' 확률 봤더니",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050019&t=NN",
+   "source": "wowtv.co.kr",
+   "published": "2026-12-05T10:38:00+09:00",
+   "dup_count": 0,
+   "summary": "코스피가 오픈AI 매출 우려로 하락 반전하며 산타 랠리 여부에 관심이 쏠린다."
+  },
+  {
+   "title": "금(금값, 금시세) 12월 5일 가격은?",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633660",
+   "source": "cbci.co.kr",
+   "published": "2026-12-05T10:32:00+09:00",
+   "dup_count": 0,
+   "summary": "국제 금값 상승과 환율 반영으로 국내 금 시세가 오름세를 보였다."
+  },
+  {
+   "title": "원·달러 환율, 장중 1314원대까지 하락... 2년2개월 만에 최저",
+   "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285324",
+   "source": "womennews.co.kr",
+   "published": "2026-12-05T10:25:00+09:00",
+   "dup_count": 2,
+   "summary": "원·달러 환율이 2년 2개월 만에 최저치로 하락한 가운데 코스피는 AI 충격으로 내렸다."
+  },
+  {
+   "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타...글로벌 반도체주 동반 급락",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=325032",
+   "source": "ppss.kr",
+   "published": "2026-12-05T10:23:00+09:00",
+   "dup_count": 2,
+   "summary": "오픈AI 충격 여파로 필라델피아 반도체지수가 급락하는 등 글로벌 반도체주가 타격을 입었다."
   }
  ]
 }
