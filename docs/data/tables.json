@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08T08:23:33.428216+09:00",
+ "updated_at": "2026-12-08T17:06:00.131969+09:00",
  "breakout": [
   {
    "code": "REPL",
    "name": "REPLIMUNE GROUP",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.785,
+   "score": 0.784,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량",
    "missing_n": 3,
@@ -32,7 +32,7 @@
    "name": "Walt Disney Company (The)",
    "universe": "SPX",
    "sector": "Communication Services",
-   "score": 0.726,
+   "score": 0.73,
    "gates": 2,
    "missing": "G1신고가나이, T거래량, TRS",
    "missing_n": 3,
@@ -45,7 +45,7 @@
    "name": "CRICUT CLASS A",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.675,
+   "score": 0.674,
    "gates": 3,
    "missing": "T거래량",
    "missing_n": 1,
@@ -54,28 +54,28 @@
    "final": false
   },
   {
-   "code": "ADP",
-   "name": "Automatic Data Processing",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.657,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
    "code": "PUBM",
    "name": "PUBMATIC CLASS A",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.656,
+   "score": 0.655,
    "gates": 2,
    "missing": "G3바닥횡보, T거래량",
    "missing_n": 2,
    "drawdown": 82.2,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "ADP",
+   "name": "Automatic Data Processing",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.651,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량",
+   "missing_n": 3,
+   "drawdown": 0.0,
    "buyable": false,
    "final": false
   },
@@ -93,19 +93,6 @@
    "final": false
   },
   {
-   "code": "TGT",
-   "name": "Target Corporation",
-   "universe": "SPX",
-   "sector": "Consumer Defensive",
-   "score": 0.618,
-   "gates": 2,
-   "missing": "G1신고가나이, T거래량, TRS, T신선도",
-   "missing_n": 4,
-   "drawdown": 62.1,
-   "buyable": false,
-   "final": false
-  },
-  {
    "code": "GKOS",
    "name": "GLAUKOS",
    "universe": "R2K",
@@ -119,11 +106,24 @@
    "final": false
   },
   {
+   "code": "TGT",
+   "name": "Target Corporation",
+   "universe": "SPX",
+   "sector": "Consumer Defensive",
+   "score": 0.614,
+   "gates": 2,
+   "missing": "G1신고가나이, T거래량, TRS, T신선도",
+   "missing_n": 4,
+   "drawdown": 62.1,
+   "buyable": false,
+   "final": false
+  },
+  {
    "code": "ALEC",
    "name": "ALECTOR",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.611,
+   "score": 0.61,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량",
    "missing_n": 3,
@@ -149,7 +149,7 @@
    "name": "Edwards Lifesciences",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.594,
+   "score": 0.59,
    "gates": 2,
    "missing": "G1신고가나이, T거래량, TRS",
    "missing_n": 3,
@@ -201,7 +201,7 @@
    "name": "American Water Works",
    "universe": "SPX",
    "sector": "Utilities",
-   "score": 0.546,
+   "score": 0.541,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -214,7 +214,7 @@
    "name": "SUNSTONE HOTEL INVESTORS REIT INC",
    "universe": "R2K",
    "sector": "Real Estate",
-   "score": 0.537,
+   "score": 0.536,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -227,7 +227,7 @@
    "name": "HAEMONETICS CORP",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.52,
+   "score": 0.518,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -240,7 +240,7 @@
    "name": "KINIKSA PHARMACEUTICALS INTERNATIO",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.508,
+   "score": 0.506,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
    "missing_n": 4,
@@ -253,7 +253,7 @@
    "name": "Mastercard",
    "universe": "SPX",
    "sector": "Financial Services",
-   "score": 0.503,
+   "score": 0.497,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -276,7 +276,7 @@
    "below200": 159,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "태양광 패널 수요 둔화 및 정책 불확실성"
+   "why": "태양광 패널 가격 하락과 정책 불확실성 영향"
   },
   {
    "code": "NFLX",
@@ -291,7 +291,7 @@
    "below200": 250,
    "earn_yld": 4.2,
    "triggered": true,
-   "why": ""
+   "why": "가입자 성장 둔화 우려와 경쟁 심화 요인"
   },
   {
    "code": "WLDN",
@@ -306,7 +306,7 @@
    "below200": 194,
    "earn_yld": 3.3,
    "triggered": true,
-   "why": ""
+   "why": "에너지 효율 프로젝트 지연 및 비용 증가 요인"
   },
   {
    "code": "HUBG",
@@ -321,7 +321,7 @@
    "below200": 108,
    "earn_yld": 12.1,
    "triggered": true,
-   "why": ""
+   "why": "화물 운송 수요 둔화와 마진 압박 요인"
   },
   {
    "code": "LVS",
@@ -336,7 +336,7 @@
    "below200": 186,
    "earn_yld": 8.6,
    "triggered": true,
-   "why": ""
+   "why": "마카오 카"
   },
   {
    "code": "DXCM",
@@ -637,7 +637,7 @@
   ],
   [
    "illiquid",
-   185
+   186
   ],
   [
    "not_neglected_long_enough",
@@ -649,7 +649,7 @@
   ],
   [
    "no_price_history",
-   73
+   72
   ],
   [
    "dilution",
