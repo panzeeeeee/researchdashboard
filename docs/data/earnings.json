@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "accession": "0001634117-26-000124",
+   "ticker": "BNED",
+   "company": "Barnes & Noble Education, Inc.",
+   "cik": "0001634117",
+   "accepted_et": "2026-12-08 16:53",
+   "date_et": "2026-12-08",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/0001634117-26-000124-index.htm",
+   "react_status": "대기",
+   "sic": "5940",
+   "industry": "Retail-Miscellaneous Shopping Goods Stores",
+   "sector": "경기소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 664.0,
+    "revenue_prior": 644.4,
+    "eps_gaap": 0.88,
+    "eps_gaap_prior": 0.73,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q2 FY2027",
+    "guidance": "유지",
+    "summary": "First Day 호조로 매출과 순이익이 늘었으나 매장 폐점 영향으로 성장이 일부 상쇄됐다.",
+    "revenue_yoy": 3.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/exhibit991-fy27ytdq2earnin.htm"
+  },
+  {
+   "accession": "0001326380-26-000074",
+   "ticker": "GME",
+   "company": "GameStop Corp.",
+   "cik": "0001326380",
+   "accepted_et": "2026-12-08 16:52",
+   "date_et": "2026-12-08",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm",
+   "react_status": "대기",
+   "sic": "5734",
+   "industry": "Retail-Computer & Computer Software Stores",
+   "sector": "경기소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 746.0,
+    "revenue_prior": 821.0,
+    "eps_gaap": 0.06,
+    "eps_gaap_prior": 0.13,
+    "eps_adj": 0.3,
+    "eps_adj_prior": 0.24,
+    "period": "Q3 FY2026",
+    "guidance": "없음",
+    "summary": "영업이익과 조정 EPS는 크게 개선됐으나 매장 폐쇄로 매출과 GAAP 순익은 감소함.",
+    "revenue_yoy": -9.1
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+  },
+  {
    "accession": "0001493152-26-055865",
    "ticker": "MAMA",
    "company": "Mama's Creations, Inc.",
@@ -12,7 +68,21 @@
    "react_status": "대기",
    "sic": "2013",
    "industry": "Sausages & Other Prepared Meat Products",
-   "sector": "필수소비재"
+   "sector": "필수소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 53.9,
+    "revenue_prior": 47.3,
+    "eps_gaap": -0.03,
+    "eps_gaap_prior": 0.01,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2027",
+    "guidance": "유지",
+    "summary": "매출은 14% 성장했으나, 공사 및 인건비 비효율로 적자 전환했다.",
+    "revenue_yoy": 14.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm"
   },
   {
    "accession": "0000726958-26-000093",
@@ -54,7 +124,21 @@
    "react_status": "대기",
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
-   "sector": "헬스케어"
+   "sector": "헬스케어",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": null,
+    "revenue_prior": null,
+    "eps_gaap": -0.96,
+    "eps_gaap_prior": -1.55,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "FY 2026",
+    "guidance": "없음",
+    "summary": "판관비 감소로 순손실이 개선되었으며 임상 개발이 진행 중이다.",
+    "revenue_yoy": null
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm"
   },
   {
    "accession": "0001437749-26-039142",
@@ -68,7 +152,21 @@
    "react_status": "대기",
    "sic": "3812",
    "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
-   "sector": "산업재"
+   "sector": "산업재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 2.812,
+    "revenue_prior": 9.688,
+    "eps_gaap": -0.32,
+    "eps_gaap_prior": 0.01,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2027",
+    "guidance": "없음",
+    "summary": "수주 및 출하 감소로 매출이 하락하고 적자 전환했으나 수주 잔고는 증가함.",
+    "revenue_yoy": -71.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/926423/000143774926039142/ex_1016813.htm"
   },
   {
    "accession": "0001628280-26-077939",
@@ -166,7 +264,21 @@
    "react_status": "대기",
    "sic": "5990",
    "industry": "Retail-Retail Stores, NEC",
-   "sector": "경기소비재"
+   "sector": "경기소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 1460.2,
+    "revenue_prior": 1464.411,
+    "eps_gaap": -0.0,
+    "eps_gaap_prior": 0.03,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "하향",
+    "summary": "조정 EBITDA는 소폭 성장했으나 순손실 전환 및 연간 가이던스를 하향 조정했다.",
+    "revenue_yoy": -0.3
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm"
   },
   {
    "accession": "0001397187-26-000149",
@@ -208,7 +320,21 @@
    "react_status": "대기",
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
-   "sector": "IT"
+   "sector": "IT",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 60.71,
+    "revenue_prior": 32.552,
+    "eps_gaap": -0.14,
+    "eps_gaap_prior": -6.08,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "상향",
+    "summary": "매출이 크게 증가하고 순손실이 축소되었으며 연간 매출 가이던스를 상향 조정했다.",
+    "revenue_yoy": 86.5
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/gloo-ex99_1.htm"
   },
   {
    "accession": "0001676238-26-000047",
@@ -316,7 +442,8 @@
    "react_status": "확정",
    "sic": "0100",
    "industry": "Agricultural Production-Crops",
-   "sector": "필수소비재"
+   "sector": "필수소비재",
+   "num_tries": 1
   },
   {
    "accession": "0001817358-26-000160",
@@ -435,7 +562,20 @@
    "sic": "2300",
    "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
    "sector": "경기소비재",
-   "num_tries": 1
+   "num_tries": 2,
+   "numbers": {
+    "revenue": 932.6,
+    "revenue_prior": 988.6,
+    "eps_gaap": 0.92,
+    "eps_gaap_prior": 1.84,
+    "eps_adj": 1.53,
+    "eps_adj_prior": 1.9,
+    "period": "Q3 FY2027",
+    "guidance": "첫 제시",
+    "summary": "매출총이익률은 개선되었으나, 전년 대비 매출과 순이익은 모두 감소함.",
+    "revenue_yoy": -5.7
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm"
   },
   {
    "accession": "0001628280-26-077803",
@@ -685,7 +825,8 @@
    "react_status": "확정",
    "sic": "5661",
    "industry": "Retail-Shoe Stores",
-   "sector": "경기소비재"
+   "sector": "경기소비재",
+   "num_tries": 1
   },
   {
    "accession": "0000730263-26-000038",
@@ -93135,5 +93276,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-09T06:44:01.210488+09:00"
+ "updated_at": "2026-12-09T16:12:18.948945+09:00"
 }

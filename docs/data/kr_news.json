@@ -1,732 +1,886 @@
 {
- "updated_at": "2026-12-09T06:44:36.483269+09:00",
+ "updated_at": "2026-12-09T16:12:56.326991+09:00",
  "event_notes": {
-  "why": "뉴욕증시 반등에도 불구하고 굵직한 대외 이벤트를 앞둔 관망심리가 강화되면서 코스피와 코스닥 지수는 각각 0.34퍼센트와 0.58퍼센트 하락 마감했다. 다만 업종별로는 2차전지와 에너지화학 등이 큰 폭의 상승세를 기록한 반면, 엔비디아의 5일 연속 하락과 주가 목표치 대폭 하향 조정 리포트 등의 영향으로 반도체 관련주는 지수 하락 속에서도 제한적인 상승세를 보인 것으로 보인다.",
-  "watch": "향후 증시 방향성은 바클레이즈가 언급한 연방공개시장위원회의 매파 기조 변화 여부와 함께 물가 지표 추이를 지켜봐야 할 것으로 보인다."
+  "why": "미국 FOMC 회의와 엔비디아 실적 발표라는 슈퍼 목요일을 앞둔 경계감으로 외국인과 기관이 동반 매도에 나서면서 코스피는 1.27퍼센트 하락한 5260선으로 마감했다. 반면 현대약품은 임신중지약 국내 허가 소식에 상한가를 기록했고 이삭엔지니어링도 이삭토스트 영상 대박 호재로 급등하는 등 개별 종목 장세가 나타났다. 업종별로는 자동차와 에너지화학 등이 상승한 반면 3분기 경제 성적표에서 반도체가 성장을 견인했다는 소식에도 불구하고 차익실현 매물이 출회되며 반도체 업종은 2.32퍼센트 하락했다.",
+  "watch": "시장을 압박했던 미국 FOMC의 금리 결정과 엔비디아의 실적 보고서 내용이 어떻게 발표되는지에 따라 향후 국내 증시의 방향성이 결정될 것으로 보인다."
  },
  "clusters": [
   {
-   "title": "물가 및 가계 경제 동향",
+   "title": "3분기 한국 경제 성적표... 반도체가 끌어올린 1.1% 성장, 민간소비는 뒷...",
    "sources": [
-    "megaeconomy.co.kr",
-    "mk.co.kr",
-    "sedaily.com",
-    "segye.com",
-    "tfmedia.co.kr"
+    "ohmynews.com"
    ],
-   "count": 5,
+   "count": 1,
    "items": [
     {
-     "title": "“물가 2.7% 둔화라는데 기름값 11.1%·컴퓨터 25% 급등”...김장 채소·최...",
-     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562285313983",
-     "source": "megaeconomy.co.kr",
-     "published": "2026-12-09T06:36:00+09:00",
+     "title": "3분기 한국 경제 성적표... 반도체가 끌어올린 1.1% 성장, 민간소비는 뒷...",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292916&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "source": "ohmynews.com",
+     "published": "2026-12-09T16:11:00+09:00",
      "dup_count": 0,
-     "summary": "한국은행의 긴축 기조와 물가 안정 정책 간 엇박자로 인해 고물가 부담이 지속되고 있다."
-    },
-    {
-     "title": "그 귀한 고정금리인데 인기 최악...보금자리론 외면받는 진짜 이유",
-     "url": "https://www.mk.co.kr/article/12229440",
-     "source": "mk.co.kr",
-     "published": "2026-12-09T06:10:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 기준금리 인상 여파로 보금자리론 등 고정금리 상품이 외면받고 있다."
-    },
-    {
-     "title": "서울 아파트 월세 부담 1년 새 370만 원 늘었다...전환율 9년여 만에 최고...",
-     "url": "https://www.sedaily.com/article/20124324?ref=naver",
-     "source": "sedaily.com",
-     "published": "2026-12-09T05:45:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 연이은 기준금리 인상으로 서울 아파트 월세 부담이 크게 증가했다."
-    },
-    {
-     "title": "5억 빌려 5년간 1.3억 냈는데...아직도 빚이 4.7억인 이유",
-     "url": "https://www.segye.com/newsView/20261209501072?OutUrl=naver",
-     "source": "segye.com",
-     "published": "2026-12-09T05:02:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 기준금리 인상과 높은 DSR 규제로 인해 대출 차주들의 이자 부담이 가중되고 있다."
-    },
-    {
-     "title": "신현송 한은총재 \"K자형 경제 뚜렷...물가 2% 수렴 확신까지 긴축\"",
-     "url": "https://www.tfmedia.co.kr/news/article.html?no=209588",
-     "source": "tfmedia.co.kr",
-     "published": "2026-12-09T01:42:00+09:00",
-     "dup_count": 0,
-     "summary": "신현송 한은총재는 K자형 경제를 진단하며 물가 안정 확신까지 긴축 기조를 유지하겠다고 밝혔다."
+     "summary": "반도체 호황에 3분기 한국 경제가 1.1% 성장률을 기록했다."
     }
    ]
   },
   {
-   "title": "뉴욕증시와 코스피 전망",
+   "title": "코스피 1.27% 하락 5260선 마감",
    "sources": [
-    "edaily.co.kr",
-    "moneystorm.kr",
-    "newsis.com",
-    "wowtv.co.kr"
+    "thereport.co.kr"
    ],
-   "count": 4,
+   "count": 1,
    "items": [
     {
-     "title": "[글로벌 마켓뷰] 반등한 뉴욕증시, 바닥 다지는 코스피에 우군될듯...MS...",
-     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9341",
-     "source": "moneystorm.kr",
-     "published": "2026-12-09T06:40:00+09:00",
-     "dup_count": 0,
-     "summary": "마이크로소프트 상승 등에 힘입어 뉴욕증시가 반등하며 바닥을 다지는 코스피에 우군이 될 전망이다."
-    },
-    {
-     "title": "나스닥 0.8% 반등했지만...엔비디아 5일째 하락[월스트리트in]",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=01617046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "source": "edaily.co.kr",
-     "published": "2026-12-09T06:39:00+09:00",
-     "dup_count": 0,
-     "summary": "엔비디아는 기소와 청문회 등 삼중고 속에 0.7% 내려 5거래일 연속 하락세를 이어갔다."
-    },
-    {
-     "title": "[속보] 사실상 금리인상 무게뒀지만...'얼마나 올릴까' 나스닥 0.84% ↑",
-     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090005&t=NN",
-     "source": "wowtv.co.kr",
-     "published": "2026-12-09T06:15:00+09:00",
-     "dup_count": 0,
-     "summary": "금리 인상 가능성이 대두된 가운데 나스닥은 0.84% 상승하며 마감했다."
-    },
-    {
-     "title": "오락가락 코스피...굵직한 이벤트 앞두고 관망심리 강화",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900774",
-     "source": "newsis.com",
-     "published": "2026-12-09T06:00:00+09:00",
-     "dup_count": 0,
-     "summary": "코스피가 104.47포인트 오른 가운데 굵직한 경제벤트를 앞두고 관망심리가 강화됐다."
+     "title": "코스피 1.27% 하락 5260선 마감",
+     "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94194",
+     "source": "thereport.co.kr",
+     "published": "2026-12-09T16:10:00+09:00",
+     "dup_count": 3,
+     "summary": "FOMC 경계감과 외인 매도에 코스피가 1.27% 하락했다."
     }
    ]
   },
   {
-   "title": "반도체 및 메모리 시장 동향",
+   "title": "[마감시황] 코스피, 외인·기관 매도에 5300선 반납",
    "sources": [
-    "g-enews.com",
-    "inews24.com",
-    "it.chosun.com",
-    "the-today.com"
+    "segyebiz.com"
    ],
-   "count": 4,
+   "count": 1,
    "items": [
     {
-     "title": "내년 HBM4 가격 두 배 전망⋯범용 D램·낸드는 고점",
-     "url": "http://www.inews24.com/view/2035321",
-     "source": "inews24.com",
-     "published": "2026-12-09T06:30:00+09:00",
-     "dup_count": 0,
-     "summary": "SK하이닉스는 지난 3분기 실적발표 콘퍼런스콜에서 \"주요 고객과 내년 HBM 물량 및 가격을 포함한 거래... 메모리 가격 급등으로 일부 스마트폰과 컴퓨터(PC)"
-    },
-    {
-     "title": "AI 호황이 키운 中 메모리...삼성·SK, 2년 뒤 주도권 시험대",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002878",
-     "source": "it.chosun.com",
-     "published": "2026-12-09T06:00:00+09:00",
-     "dup_count": 0,
-     "summary": "AI 호황으로 중국 메모리 투자가 늘었으나 2028년 이후의 투자 불확실성이 존재한다."
-    },
-    {
-     "title": "동남아 AI 서버 부품 증설 경쟁...삼성전기 베트남 2.5조, 무라타는 5년 ...",
-     "url": "https://www.the-today.com/news/articleView.html?idxno=94803",
-     "source": "the-today.com",
-     "published": "2026-12-09T05:26:00+09:00",
-     "dup_count": 0,
-     "summary": "삼성전기와 무라타 등이 동남아 지역의 AI 서버 부품 및 MLCC 증설 경쟁에 나섰다."
-    },
-    {
-     "title": "SK하이닉스 59조 미국 공장 접고 삼성은 부지 11곳 확보...2027년 메모리 ...",
-     "url": "https://www.g-enews.com/view.php?ud=202612081832178341fbbec65dfb_1",
-     "source": "g-enews.com",
-     "published": "2026-12-09T03:06:00+09:00",
-     "dup_count": 0,
-     "summary": "SK하이닉스가 미국 공장 계획을 조정하고 삼성은 부지를 확보하는 등 메모리 시장 경쟁이 치열하다."
+     "title": "[마감시황] 코스피, 외인·기관 매도에 5300선 반납",
+     "url": "http://www.segyebiz.com/newsView/20261209514280?OutUrl=naver",
+     "source": "segyebiz.com",
+     "published": "2026-12-09T16:10:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피가 외인과 기관의 동반 매도로 5300선을 내줬다."
     }
    ]
   },
   {
-   "title": "지역 경제 및 수출 산업",
+   "title": "알체라 1,350원, 1~9월 영업손실 113억원",
    "sources": [
-    "biz.chosun.com",
-    "cctoday.co.kr",
-    "g-enews.com"
+    "job-post.co.kr"
    ],
-   "count": 3,
+   "count": 1,
    "items": [
     {
-     "title": "[시선] 반도체가 끌어올린 청주 수출, 산업 다각화를 고민할 때",
-     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241774",
-     "source": "cctoday.co.kr",
-     "published": "2026-12-09T06:02:00+09:00",
+     "title": "알체라 1,350원, 1~9월 영업손실 113억원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244242",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:10:00+09:00",
      "dup_count": 0,
-     "summary": "청주 수출은 반도체에 편중되어 있어 향후 산업 다각화와 타 주력산업의 성장이 시급하다."
-    },
-    {
-     "title": "[Why] 선크림 하나로 수출탑 셋?... K뷰티 ‘1억불 클럽’의 착시",
-     "url": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/09/G53LCBMYUNDBTNH74F5NGDWYY4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "source": "biz.chosun.com",
-     "published": "2026-12-09T06:01:00+09:00",
-     "dup_count": 0,
-     "summary": "K뷰티 화장품 기업들이 수출 순위 상위권에 오르며 가파른 성장세를 보여주고 있다."
-    },
-    {
-     "title": "中 11월 수출 30.2% 급증... 무역흑자 1.1조 달러 돌파, 사상 최대치 육박",
-     "url": "https://www.g-enews.com/view.php?ud=2026120817365729600c8c1c064d_1",
-     "source": "g-enews.com",
-     "published": "2026-12-09T05:46:00+09:00",
-     "dup_count": 0,
-     "summary": "중국의 11월 수출이 30.2% 급증하며 사상 최대치 무역흑자를 기록했다."
+     "summary": "알체라 주가가 12.41% 올라 1,350원에 마감했다."
     }
    ]
   },
   {
-   "title": "JP모건의 코스피 전망 하향",
+   "title": "바이브컴퍼니 2,380원, 누적 영업손실 16억원",
    "sources": [
-    "biz.sbs.co.kr",
-    "sedaily.com"
+    "job-post.co.kr"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "JP모건, 코스피 목표치 6월보다 42% 낮춰...내년 7200 제시 [줍줍리포트]",
-     "url": "https://www.sedaily.com/article/20124369?ref=naver",
-     "source": "sedaily.com",
-     "published": "2026-12-09T06:32:00+09:00",
+     "title": "바이브컴퍼니 2,380원, 누적 영업손실 16억원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244239",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:10:00+09:00",
      "dup_count": 0,
-     "summary": "JP모건은 데이터센터 인허가 지연 등을 이유로 내년 코스피 목표치를 7200으로 낮췄다."
-    },
-    {
-     "title": "1만2500까지 간다더니...JP모건 \"내년 코스피 눈높이 7200\"",
-     "url": "https://biz.sbs.co.kr/article_hub/20000351581?division=NAVER",
-     "source": "biz.sbs.co.kr",
-     "published": "2026-12-09T06:24:00+09:00",
-     "dup_count": 0,
-     "summary": "JP모건은 한국 증시 전망 보고서에서 내년 코스피 기본 전망치를 7200으로 42.4% 하향 조정했다."
+     "summary": "바이브컴퍼니 주가가 12.80% 상승해 2,380원을 기록했다."
     }
    ]
   },
   {
-   "title": "환율 및 금리 등 거시경제 변수",
+   "title": "이스트에이드 1,926원, 거래량은 2만4,887주",
    "sources": [
-    "chosun.com",
-    "wowtv.co.kr"
+    "job-post.co.kr"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "바클레이즈 “원달러환율 내년 말 1,230원”...FOMC 매파 기조는 변수 [글...",
-     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090002&t=NN",
-     "source": "wowtv.co.kr",
-     "published": "2026-12-09T06:18:00+09:00",
+     "title": "이스트에이드 1,926원, 거래량은 2만4,887주",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244241",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:10:00+09:00",
      "dup_count": 0,
-     "summary": "바클레이즈는 내년 말 원달러 환율이 1,230원을 기록할 것으로 전망했다."
-    },
-    {
-     "title": "美 금리 인상 확실... “채권 투자, 단기채 위주로 해야”",
-     "url": "https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "source": "chosun.com",
-     "published": "2026-12-09T00:36:00+09:00",
-     "dup_count": 0,
-     "summary": "미국의 금리 인상 확실시로 채권 투자 시 단기채 위주 대응이 권고되고 있다."
+     "summary": "이스트에이드 주가는 12.50% 오른 1,926원으로 마감했다."
     }
    ]
   },
   {
-   "title": "테슬라 및 빅테크 동향",
+   "title": "슈프리마에이치큐 1만4,000원, 11.46% 상승",
    "sources": [
-    "donga.com",
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "슈프리마에이치큐 1만4,000원, 11.46% 상승",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244244",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:10:00+09:00",
+     "dup_count": 0,
+     "summary": "슈프리마에이치큐가 11.46% 상승해 1만4,000원에 거래됐다."
+    }
+   ]
+  },
+  {
+   "title": "AI 호황에도 '신용 양극화'...고금리에 기업·금융사 조달 부담",
+   "sources": [
     "pinpointnews.co.kr"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "테슬라, 스페이스X 합병 무산에 10%대 급락... 한숨 커진 서학개미",
-     "url": "https://www.donga.com/news/Economy/article/all/20261209/135165513/2",
-     "source": "donga.com",
-     "published": "2026-12-09T04:36:00+09:00",
-     "dup_count": 1,
-     "summary": "테슬라는 스페이스X 합병 무산으로 10%대 급락했고 국내 증시는 상승 마감했다."
-    },
-    {
-     "title": "마이크로소프트 4%·팔란티어 4% 상승...더존비즈온·엠로·솔트룩스 성장...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512293",
+     "title": "AI 호황에도 '신용 양극화'...고금리에 기업·금융사 조달 부담",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512467",
      "source": "pinpointnews.co.kr",
-     "published": "2026-12-09T05:12:00+09:00",
+     "published": "2026-12-09T16:10:00+09:00",
      "dup_count": 0,
-     "summary": "마이크로소프트와 팔란티어의 상승에 힘입어 국내 관련 소프트웨어주들도 주목받고 있다."
+     "summary": "AI 호황 속 고금리로 인해 기업들의 자달 부담이 커졌다."
     }
    ]
   },
   {
-   "title": "인프라 및 광역철도 계획",
+   "title": "‘슈퍼 목요일’ 앞둔 경계감...코스피, 1.3% 내린 5260선 마감",
    "sources": [
-    "pinpointnews.co.kr",
-    "pointdaily.co.kr"
+    "dt.co.kr"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "[출근길포인트]2040년 광역철도 3000km로 확대...5극3특 '1시간 교통생활...",
-     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329152",
-     "source": "pointdaily.co.kr",
-     "published": "2026-12-09T05:00:00+09:00",
-     "dup_count": 1,
-     "summary": "코스피가 2.00% 상승 마감한 가운데 2040년 광역철도 확충 계획이 발표됐다."
-    },
-    {
-     "title": "뉴욕 증세안에 월가·부동산 시장 촉각...공공투자 수혜 업종은?",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512284",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-09T04:18:00+09:00",
-     "dup_count": 0,
-     "summary": "뉴욕의 증세안 추진이 월가와 글로벌 금융·부동산 시장에 미칠 파급 효과에 이목이 쏠린다."
+     "title": "‘슈퍼 목요일’ 앞둔 경계감...코스피, 1.3% 내린 5260선 마감",
+     "url": "https://www.dt.co.kr/article/12099793?ref=naver",
+     "source": "dt.co.kr",
+     "published": "2026-12-09T16:09:00+09:00",
+     "dup_count": 3,
+     "summary": "슈퍼 목요일 앞둔 경계감에 코스피가 1%대 하락했다."
     }
    ]
   },
   {
-   "title": "AI 데이터센터 및 관련 수혜주",
+   "title": "이삭토스트 영상 대박에...이삭엔지니어링 돌연 상한가 “이것이 국장”",
    "sources": [
-    "pinpointnews.co.kr",
-    "tokenpost.kr"
+    "mk.co.kr"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "AI 데이터센터가 바꾼 미국 수입 지도...이수페타시스·삼성전기 눈길가...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512285",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-09T04:22:00+09:00",
+     "title": "이삭토스트 영상 대박에...이삭엔지니어링 돌연 상한가 “이것이 국장”",
+     "url": "https://www.mk.co.kr/article/12229994",
+     "source": "mk.co.kr",
+     "published": "2026-12-09T16:09:00+09:00",
      "dup_count": 0,
-     "summary": "미국의 AI 투자 확대에 따라 이수페타시스와 삼성전기 등 국내 기업의 대미 수출이 주목받고 있다."
-    },
-    {
-     "title": "세레브라스 CEO \"AI 수요 넘치지만 데이터센터와 자금이 병목\"",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/451649",
-     "source": "tokenpost.kr",
-     "published": "2026-12-09T02:24:00+09:00",
-     "dup_count": 0,
-     "summary": "국내외의 다양한 최첨단 AI 연구기업과 거래하기를 희망하며 고객 다변화가 내년 재무 실적에 나타나기 시작할 것이라고 전망했다. 미국의 대중국 반도체 수출 통제에는"
+     "summary": "이삭엔지니어링이 영상 대박 호재로 9.11% 상승했다."
     }
    ]
   },
   {
-   "title": "증시 대기자금 및 투자 동향",
+   "title": "[오늘의금시세] 금값 60만원 턱걸이...국제금시세와 1793원 차",
    "sources": [
-    "kjdaily.com"
+    "topstarnews.net"
    ],
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "코스피200 반등에도 관련 ETF·ETN 거래 21.6% 감소",
-     "url": "http://www.kjdaily.com/article.php?aid=1796743473694826276",
-     "source": "kjdaily.com",
-     "published": "2026-12-09T00:26:00+09:00",
-     "dup_count": 1,
-     "summary": "◇코스피200 2.33% 하락 출발 후 1.87% 상승 마감 이날 코스피200지수는 전 거래일보다 15.08포인트(1.87%) 오른 822.32에 마감했다. 지난"
-    },
-    {
-     "title": "증시 대기자금 92조원 돌파...투자자예탁금 두 달 만에 최대",
-     "url": "http://www.kjdaily.com/article.php?aid=1796743957694825276",
-     "source": "kjdaily.com",
-     "published": "2026-12-09T00:36:00+09:00",
-     "dup_count": 0,
-     "summary": "투자자예탁금이 92조 원을 돌파하며 두 달 만에 최대치를 기록했다."
-    }
-   ]
-  },
-  {
-   "title": "테마별 ETF 및 보안주 동향",
-   "sources": [
-    "kjdaily.com"
-   ],
-   "count": 2,
-   "items": [
-    {
-     "title": "이차전지 레버리지 ETF·ETN 13~16% 급등...상승률 1~5위 석권",
-     "url": "http://www.kjdaily.com/article.php?aid=1796743971694827276",
-     "source": "kjdaily.com",
-     "published": "2026-12-09T00:34:00+09:00",
+     "title": "[오늘의금시세] 금값 60만원 턱걸이...국제금시세와 1793원 차",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297393",
+     "source": "topstarnews.net",
+     "published": "2026-12-09T16:08:00+09:00",
      "dup_count": 2,
-     "summary": "국내 증시에서 이차전지 관련 주가와 레버리지 ETF·ETN이 급등세를 기록했다."
-    },
+     "summary": "9일 국내 금값은 1g당 16만90원으로 하락 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "코스피, 외국인·기관 동반 매도에 1.27% 하락...5260대 마감",
+   "sources": [
+    "pinpointnews.co.kr"
+   ],
+   "count": 1,
+   "items": [
     {
-     "title": "휴네시온·한싹 손바뀜 활발...보안주 회전율 상위권",
-     "url": "http://www.kjdaily.com/article.php?aid=1796743635694917276",
-     "source": "kjdaily.com",
-     "published": "2026-12-09T00:28:00+09:00",
+     "title": "코스피, 외국인·기관 동반 매도에 1.27% 하락...5260대 마감",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512602",
+     "source": "pinpointnews.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
      "dup_count": 2,
-     "summary": "코스피와 코스닥이 상승 마감한 가운데 휴네시온과 한싹 등 보안주 거래가 활발했다."
+     "summary": "코스피와 코스닥이 외인·기관 매도세에 동반 하락했다."
     }
    ]
   },
   {
-   "title": "엔비디아 및 중국 관련 이슈",
+   "title": "[급등락주 짚어보기] 현대약품, 임신중지약 국내 허가 '上'...이렘 신주...",
    "sources": [
-    "sedaily.com"
+    "etoday.co.kr"
    ],
    "count": 1,
    "items": [
     {
-     "title": "엔비디아, 中에 비공개 2개 조항...“기술 美 이전 안 한다”[글로벌 모...",
-     "url": "https://www.sedaily.com/article/20124392?ref=naver",
-     "source": "sedaily.com",
-     "published": "2026-12-09T06:04:00+09:00",
+     "title": "[급등락주 짚어보기] 현대약품, 임신중지약 국내 허가 '上'...이렘 신주...",
+     "url": "https://www.etoday.co.kr/news/view/2658919",
+     "source": "etoday.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
      "dup_count": 1,
-     "summary": "엔비디아가 기술 미 이전 등 비공개 조항을 제시한 가운데 코스피는 2.00% 올랐다."
+     "summary": "현대약품 등이 임신중지약 국내 허가로 상한가를 기록했다."
     }
    ]
   },
   {
-   "title": "발행어음 및 금융사 점검",
+   "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감... 코스피 1.27% 하락 마감",
    "sources": [
-    "kbanker.co.kr"
+    "biz.chosun.com"
    ],
    "count": 1,
    "items": [
     {
-     "title": "[발행어음 점검] 3특판 경쟁에, 수익성 하방 압력 커진다",
-     "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226627",
-     "source": "kbanker.co.kr",
-     "published": "2026-12-09T06:00:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 기준금리 인상 시사에 따라 발행어음 금리도 동반 상승 압력을 받고 있다."
+     "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감... 코스피 1.27% 하락 마감",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "source": "biz.chosun.com",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 3,
+     "summary": "FOMC와 엔비디아 보고서를 앞두고 코스피가 하락했다."
     }
    ]
   },
   {
-   "title": "부동산 시장 동향",
+   "title": "코스피,미 FOMC 경계감에 하락...5260선 마감",
    "sources": [
-    "newsis.com"
+    "cstimes.com"
    ],
    "count": 1,
    "items": [
     {
-     "title": "매물 쌓이고, 거래 얼어붙고...서울 외곽 집값도 '흔들'",
-     "url": "https://www.newsis.com/view/NISX20261208_0003899831",
-     "source": "newsis.com",
-     "published": "2026-12-09T06:00:00+09:00",
-     "dup_count": 0,
-     "summary": "한국은행의 기준금리 인상 여파로 서울 외곽 집값의 매물이 쌓이고 거래가 얼어붙고 있다."
+     "title": "코스피,미 FOMC 경계감에 하락...5260선 마감",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=731295",
+     "source": "cstimes.com",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 3,
+     "summary": "FOMC 경계감과 AI 악재로 코스피가 5260선으로 내렸다."
     }
    ]
   },
   {
-   "title": "경제 구조 및 성장 과실",
+   "title": "코스피, 약세 마감...FOMC 대기",
    "sources": [
-    "newsverse.kr"
+    "wowtv.co.kr"
    ],
    "count": 1,
    "items": [
     {
-     "title": "성장의 과실은 어디로 갔는가...낙수효과와 동반성장의 한계",
-     "url": "https://www.newsverse.kr/news/articleView.html?idxno=12093",
-     "source": "newsverse.kr",
-     "published": "2026-12-09T01:46:00+09:00",
-     "dup_count": 0,
-     "summary": "반도체 수출 호황 속에서도 기업 규모별 수익성 격차로 인해 동반성장의 한계가 드러났다."
+     "title": "코스피, 약세 마감...FOMC 대기",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090151&t=NN",
+     "source": "wowtv.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 2,
+     "summary": "코스피는 FOMC 대기 속 약세로 5,260선에 마감했다."
     }
    ]
   },
   {
-   "title": "비교 대상 없는 기사",
+   "title": "외인·기관 ‘팔자’에 다시 5300선 아래로⋯코스피 1.3% 하락 마감",
    "sources": [
-    "yeongnam.com"
+    "etoday.co.kr"
    ],
    "count": 1,
    "items": [
     {
-     "title": "[동대구로에서] 낭만의 시대를 그리다",
-     "url": "https://www.yeongnam.com/web/view.php?key=20261208023135291",
-     "source": "yeongnam.com",
-     "published": "2026-12-09T06:02:00+09:00",
+     "title": "외인·기관 ‘팔자’에 다시 5300선 아래로⋯코스피 1.3% 하락 마감",
+     "url": "https://www.etoday.co.kr/news/view/2658916",
+     "source": "etoday.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 3,
+     "summary": "외인과 기관의 팔자에 코스피가 1.3% 하락 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "FOMC 경계·반도체 약세에 코스피 1.27%↓...거래대금 연중 최저[시황종합...",
+   "sources": [
+    "news1.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "FOMC 경계·반도체 약세에 코스피 1.27%↓...거래대금 연중 최저[시황종합...",
+     "url": "https://www.news1.kr/finance/general-stock/6381427",
+     "source": "news1.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 3,
+     "summary": "FOMC 경계와 반도체 약세로 코스피가 1.27% 내렸다."
+    }
+   ]
+  },
+  {
+   "title": "씨메스로보틱스 2만3,900원, 3분기 매출 105억원",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "씨메스로보틱스 2만3,900원, 3분기 매출 105억원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244238",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
      "dup_count": 0,
-     "summary": "반도체가 수출 1조 달러 돌파를 견인했으나 경영 손실과 현장 안일함 등이 과제로 지적된다."
+     "summary": "씨메스로보틱스가 13.00% 상승해 2만3,900원에 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "매드업 1만840원, 거래대금 690억8,300만원",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "매드업 1만840원, 거래대금 690억8,300만원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244235",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 0,
+     "summary": "매드업 주가는 16.43% 급등해 1만840원을 기록했다."
+    }
+   ]
+  },
+  {
+   "title": "에이전트AI 2,770원, 3분기 누적 영업손실 41억원",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "에이전트AI 2,770원, 3분기 누적 영업손실 41억원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244234",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 0,
+     "summary": "에이전트AI 주가가 16.63% 올라 2,770원에 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "케이엔솔 8,960원, 장중 한때 1만원 넘어",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "케이엔솔 8,960원, 장중 한때 1만원 넘어",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244237",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 0,
+     "summary": "케이엔솔 주가가 13.27% 상승하며 8,960원을 기록했다."
+    }
+   ]
+  },
+  {
+   "title": "그리드위즈 14.08% 상승, 3분기 영업이익 31억원",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "그리드위즈 14.08% 상승, 3분기 영업이익 31억원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244236",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 0,
+     "summary": "그리드위즈가 14.08% 상승하며 1만1,670원에 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "AI 투자기업 빚 불안...내년 원리금 상환금 62%가 하반기 몰려",
+   "sources": [
+    "junggi.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "AI 투자기업 빚 불안...내년 원리금 상환금 62%가 하반기 몰려",
+     "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38835",
+     "source": "junggi.co.kr",
+     "published": "2026-12-09T16:08:00+09:00",
+     "dup_count": 1,
+     "summary": "AI 투자기업의 내년 하반기 원리금 상환 부담이 가중된다."
+    }
+   ]
+  },
+  {
+   "title": "코스피, 1.2% 하락 '5260' 마감⋯외인·기관 1.3조 '팔자'",
+   "sources": [
+    "inews24.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "코스피, 1.2% 하락 '5260' 마감⋯외인·기관 1.3조 '팔자'",
+     "url": "http://www.inews24.com/view/2035668",
+     "source": "inews24.com",
+     "published": "2026-12-09T16:07:00+09:00",
+     "dup_count": 1,
+     "summary": "외인·기관의 대규모 매도에 코스피가 5260선으로 밀렸다."
+    }
+   ]
+  },
+  {
+   "title": "‘슈퍼 목요일’ 앞둔 코스피, 경계 심리에 5300선 밑으로 [시황]",
+   "sources": [
+    "dailian.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "‘슈퍼 목요일’ 앞둔 코스피, 경계 심리에 5300선 밑으로 [시황]",
+     "url": "https://www.dailian.co.kr/news/view/1725247/?sc=Naver",
+     "source": "dailian.co.kr",
+     "published": "2026-12-09T16:07:00+09:00",
+     "dup_count": 0,
+     "summary": "FOMC 결정을 앞둔 경계 심리에 코스피가 하락했다."
+    }
+   ]
+  },
+  {
+   "title": "NH농협은행, 비대면 정기예금 금리 0.1%p↑...최고 연 3.75%",
+   "sources": [
+    "dailian.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "NH농협은행, 비대면 정기예금 금리 0.1%p↑...최고 연 3.75%",
+     "url": "https://www.dailian.co.kr/news/view/1725279/?sc=Naver",
+     "source": "dailian.co.kr",
+     "published": "2026-12-09T16:07:00+09:00",
+     "dup_count": 0,
+     "summary": "NH농협은행이 'NH올원e예금' 금리를 3.75%로 올렸다."
+    }
+   ]
+  },
+  {
+   "title": "코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 ... 5260선 후퇴",
+   "sources": [
+    "biz.newdaily.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 ... 5260선 후퇴",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html",
+     "source": "biz.newdaily.co.kr",
+     "published": "2026-12-09T16:06:00+09:00",
+     "dup_count": 4,
+     "summary": "FOMC 경계감과 외국인 매도로 코스피가 후퇴했다."
+    }
+   ]
+  },
+  {
+   "title": "한국전자인증 5,300원, 거래량 2,364만주 넘어",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "한국전자인증 5,300원, 거래량 2,364만주 넘어",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244230",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:06:00+09:00",
+     "dup_count": 0,
+     "summary": "한국전자인증 주가가 19.50% 급등해 5,300원에 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "MSDI 3,155원, 장중 고가 3,200원",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "MSDI 3,155원, 장중 고가 3,200원",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244231",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:06:00+09:00",
+     "dup_count": 0,
+     "summary": "MSDI 주가가 17.94% 상승해 3,155원으로 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "코스피, 1%대 하락하며 5,260 마감...코스닥은 약보합",
+   "sources": [
+    "seouleconews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "코스피, 1%대 하락하며 5,260 마감...코스닥은 약보합",
+     "url": "http://www.seouleconews.com/news/articleView.html?idxno=95559",
+     "source": "seouleconews.com",
+     "published": "2026-12-09T16:04:00+09:00",
+     "dup_count": 4,
+     "summary": "코스피는 1%대 하락하고 코스닥은 약보합으로 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "코스피, 반도체 약세에 1%대 하락...5260선 마감",
+   "sources": [
+    "sentv.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "코스피, 반도체 약세에 1%대 하락...5260선 마감",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612090243",
+     "source": "sentv.co.kr",
+     "published": "2026-12-09T16:04:00+09:00",
+     "dup_count": 1,
+     "summary": "반도체 약세와 FOMC 경계감에 코스피가 하락했다."
+    }
+   ]
+  },
+  {
+   "title": "'FOMC 경계감' 외인 팔자...코스피 1%대↓ [MTN 마감시황]",
+   "sources": [
+    "news.mtn.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "'FOMC 경계감' 외인 팔자...코스피 1%대↓ [MTN 마감시황]",
+     "url": "https://news.mtn.co.kr/article/2026120916032779155",
+     "source": "news.mtn.co.kr",
+     "published": "2026-12-09T16:04:00+09:00",
+     "dup_count": 3,
+     "summary": "사진=MTN미국의 연방공개시장위원회(FOMC)에 대한 경계심리가 강화되며 코스피 지수가 1%대 하락 마감했다.9일 한국거래소에 따르면 코스피는 전장보다 67.53"
+    }
+   ]
+  },
+  {
+   "title": "네오오토 1만1,930원, 장중 1만2,220원까지 상승",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "네오오토 1만1,930원, 장중 1만2,220원까지 상승",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244223",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:04:00+09:00",
+     "dup_count": 0,
+     "summary": "네오오토 주가는 26.91% 급등해 1만1,930원에 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "아이티센엔텍 8,960원, 거래대금 204억원 넘어",
+   "sources": [
+    "job-post.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "아이티센엔텍 8,960원, 거래대금 204억원 넘어",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244228",
+     "source": "job-post.co.kr",
+     "published": "2026-12-09T16:04:00+09:00",
+     "dup_count": 0,
+     "summary": "아이티센엔텍 주가가 25.49% 상승해 8,960원에 마감했다."
     }
    ]
   }
  ],
  "items": [
   {
-   "title": "[글로벌 마켓뷰] 반등한 뉴욕증시, 바닥 다지는 코스피에 우군될듯...MS...",
-   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9341",
-   "source": "moneystorm.kr",
-   "published": "2026-12-09T06:40:00+09:00",
+   "title": "3분기 한국 경제 성적표... 반도체가 끌어올린 1.1% 성장, 민간소비는 뒷...",
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292916&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "ohmynews.com",
+   "published": "2026-12-09T16:11:00+09:00",
    "dup_count": 0,
-   "summary": "마이크로소프트 상승 등에 힘입어 뉴욕증시가 반등하며 바닥을 다지는 코스피에 우군이 될 전망이다."
+   "summary": "반도체 호황에 3분기 한국 경제가 1.1% 성장률을 기록했다."
   },
   {
-   "title": "나스닥 0.8% 반등했지만...엔비디아 5일째 하락[월스트리트in]",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01617046645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-09T06:39:00+09:00",
-   "dup_count": 0,
-   "summary": "엔비디아는 기소와 청문회 등 삼중고 속에 0.7% 내려 5거래일 연속 하락세를 이어갔다."
+   "title": "코스피 1.27% 하락 5260선 마감",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94194",
+   "source": "thereport.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
+   "dup_count": 3,
+   "summary": "FOMC 경계감과 외인 매도에 코스피가 1.27% 하락했다."
   },
   {
-   "title": "“물가 2.7% 둔화라는데 기름값 11.1%·컴퓨터 25% 급등”...김장 채소·최...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562285313983",
-   "source": "megaeconomy.co.kr",
-   "published": "2026-12-09T06:36:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 긴축 기조와 물가 안정 정책 간 엇박자로 인해 고물가 부담이 지속되고 있다."
+   "title": "[마감시황] 코스피, 외인·기관 매도에 5300선 반납",
+   "url": "http://www.segyebiz.com/newsView/20261209514280?OutUrl=naver",
+   "source": "segyebiz.com",
+   "published": "2026-12-09T16:10:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피가 외인과 기관의 동반 매도로 5300선을 내줬다."
   },
   {
-   "title": "JP모건, 코스피 목표치 6월보다 42% 낮춰...내년 7200 제시 [줍줍리포트]",
-   "url": "https://www.sedaily.com/article/20124369?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-09T06:32:00+09:00",
+   "title": "알체라 1,350원, 1~9월 영업손실 113억원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244242",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
    "dup_count": 0,
-   "summary": "JP모건은 데이터센터 인허가 지연 등을 이유로 내년 코스피 목표치를 7200으로 낮췄다."
+   "summary": "알체라 주가가 12.41% 올라 1,350원에 마감했다."
   },
   {
-   "title": "내년 HBM4 가격 두 배 전망⋯범용 D램·낸드는 고점",
-   "url": "http://www.inews24.com/view/2035321",
-   "source": "inews24.com",
-   "published": "2026-12-09T06:30:00+09:00",
+   "title": "바이브컴퍼니 2,380원, 누적 영업손실 16억원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244239",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
    "dup_count": 0,
-   "summary": "SK하이닉스는 지난 3분기 실적발표 콘퍼런스콜에서 \"주요 고객과 내년 HBM 물량 및 가격을 포함한 거래... 메모리 가격 급등으로 일부 스마트폰과 컴퓨터(PC)"
+   "summary": "바이브컴퍼니 주가가 12.80% 상승해 2,380원을 기록했다."
   },
   {
-   "title": "1만2500까지 간다더니...JP모건 \"내년 코스피 눈높이 7200\"",
-   "url": "https://biz.sbs.co.kr/article_hub/20000351581?division=NAVER",
-   "source": "biz.sbs.co.kr",
-   "published": "2026-12-09T06:24:00+09:00",
+   "title": "이스트에이드 1,926원, 거래량은 2만4,887주",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244241",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
    "dup_count": 0,
-   "summary": "JP모건은 한국 증시 전망 보고서에서 내년 코스피 기본 전망치를 7200으로 42.4% 하향 조정했다."
+   "summary": "이스트에이드 주가는 12.50% 오른 1,926원으로 마감했다."
   },
   {
-   "title": "바클레이즈 “원달러환율 내년 말 1,230원”...FOMC 매파 기조는 변수 [글...",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090002&t=NN",
-   "source": "wowtv.co.kr",
-   "published": "2026-12-09T06:18:00+09:00",
+   "title": "슈프리마에이치큐 1만4,000원, 11.46% 상승",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244244",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
    "dup_count": 0,
-   "summary": "바클레이즈는 내년 말 원달러 환율이 1,230원을 기록할 것으로 전망했다."
+   "summary": "슈프리마에이치큐가 11.46% 상승해 1만4,000원에 거래됐다."
   },
   {
-   "title": "[속보] 사실상 금리인상 무게뒀지만...'얼마나 올릴까' 나스닥 0.84% ↑",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090005&t=NN",
-   "source": "wowtv.co.kr",
-   "published": "2026-12-09T06:15:00+09:00",
+   "title": "AI 호황에도 '신용 양극화'...고금리에 기업·금융사 조달 부담",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512467",
+   "source": "pinpointnews.co.kr",
+   "published": "2026-12-09T16:10:00+09:00",
    "dup_count": 0,
-   "summary": "금리 인상 가능성이 대두된 가운데 나스닥은 0.84% 상승하며 마감했다."
+   "summary": "AI 호황 속 고금리로 인해 기업들의 자달 부담이 커졌다."
   },
   {
-   "title": "그 귀한 고정금리인데 인기 최악...보금자리론 외면받는 진짜 이유",
-   "url": "https://www.mk.co.kr/article/12229440",
+   "title": "‘슈퍼 목요일’ 앞둔 경계감...코스피, 1.3% 내린 5260선 마감",
+   "url": "https://www.dt.co.kr/article/12099793?ref=naver",
+   "source": "dt.co.kr",
+   "published": "2026-12-09T16:09:00+09:00",
+   "dup_count": 3,
+   "summary": "슈퍼 목요일 앞둔 경계감에 코스피가 1%대 하락했다."
+  },
+  {
+   "title": "이삭토스트 영상 대박에...이삭엔지니어링 돌연 상한가 “이것이 국장”",
+   "url": "https://www.mk.co.kr/article/12229994",
    "source": "mk.co.kr",
-   "published": "2026-12-09T06:10:00+09:00",
+   "published": "2026-12-09T16:09:00+09:00",
    "dup_count": 0,
-   "summary": "한국은행의 기준금리 인상 여파로 보금자리론 등 고정금리 상품이 외면받고 있다."
+   "summary": "이삭엔지니어링이 영상 대박 호재로 9.11% 상승했다."
   },
   {
-   "title": "엔비디아, 中에 비공개 2개 조항...“기술 美 이전 안 한다”[글로벌 모...",
-   "url": "https://www.sedaily.com/article/20124392?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-09T06:04:00+09:00",
+   "title": "[오늘의금시세] 금값 60만원 턱걸이...국제금시세와 1793원 차",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297393",
+   "source": "topstarnews.net",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 2,
+   "summary": "9일 국내 금값은 1g당 16만90원으로 하락 마감했다."
+  },
+  {
+   "title": "코스피, 외국인·기관 동반 매도에 1.27% 하락...5260대 마감",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512602",
+   "source": "pinpointnews.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 2,
+   "summary": "코스피와 코스닥이 외인·기관 매도세에 동반 하락했다."
+  },
+  {
+   "title": "[급등락주 짚어보기] 현대약품, 임신중지약 국내 허가 '上'...이렘 신주...",
+   "url": "https://www.etoday.co.kr/news/view/2658919",
+   "source": "etoday.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
    "dup_count": 1,
-   "summary": "엔비디아가 기술 미 이전 등 비공개 조항을 제시한 가운데 코스피는 2.00% 올랐다."
+   "summary": "현대약품 등이 임신중지약 국내 허가로 상한가를 기록했다."
   },
   {
-   "title": "[시선] 반도체가 끌어올린 청주 수출, 산업 다각화를 고민할 때",
-   "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241774",
-   "source": "cctoday.co.kr",
-   "published": "2026-12-09T06:02:00+09:00",
-   "dup_count": 0,
-   "summary": "청주 수출은 반도체에 편중되어 있어 향후 산업 다각화와 타 주력산업의 성장이 시급하다."
-  },
-  {
-   "title": "[동대구로에서] 낭만의 시대를 그리다",
-   "url": "https://www.yeongnam.com/web/view.php?key=20261208023135291",
-   "source": "yeongnam.com",
-   "published": "2026-12-09T06:02:00+09:00",
-   "dup_count": 0,
-   "summary": "반도체가 수출 1조 달러 돌파를 견인했으나 경영 손실과 현장 안일함 등이 과제로 지적된다."
-  },
-  {
-   "title": "[Why] 선크림 하나로 수출탑 셋?... K뷰티 ‘1억불 클럽’의 착시",
-   "url": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/09/G53LCBMYUNDBTNH74F5NGDWYY4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "title": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감... 코스피 1.27% 하락 마감",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "biz.chosun.com",
-   "published": "2026-12-09T06:01:00+09:00",
-   "dup_count": 0,
-   "summary": "K뷰티 화장품 기업들이 수출 순위 상위권에 오르며 가파른 성장세를 보여주고 있다."
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 3,
+   "summary": "FOMC와 엔비디아 보고서를 앞두고 코스피가 하락했다."
   },
   {
-   "title": "오락가락 코스피...굵직한 이벤트 앞두고 관망심리 강화",
-   "url": "https://www.newsis.com/view/NISX20261208_0003900774",
-   "source": "newsis.com",
-   "published": "2026-12-09T06:00:00+09:00",
-   "dup_count": 0,
-   "summary": "코스피가 104.47포인트 오른 가운데 굵직한 경제벤트를 앞두고 관망심리가 강화됐다."
+   "title": "코스피,미 FOMC 경계감에 하락...5260선 마감",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=731295",
+   "source": "cstimes.com",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 3,
+   "summary": "FOMC 경계감과 AI 악재로 코스피가 5260선으로 내렸다."
   },
   {
-   "title": "[발행어음 점검] 3특판 경쟁에, 수익성 하방 압력 커진다",
-   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226627",
-   "source": "kbanker.co.kr",
-   "published": "2026-12-09T06:00:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 기준금리 인상 시사에 따라 발행어음 금리도 동반 상승 압력을 받고 있다."
-  },
-  {
-   "title": "매물 쌓이고, 거래 얼어붙고...서울 외곽 집값도 '흔들'",
-   "url": "https://www.newsis.com/view/NISX20261208_0003899831",
-   "source": "newsis.com",
-   "published": "2026-12-09T06:00:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 기준금리 인상 여파로 서울 외곽 집값의 매물이 쌓이고 거래가 얼어붙고 있다."
-  },
-  {
-   "title": "AI 호황이 키운 中 메모리...삼성·SK, 2년 뒤 주도권 시험대",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002878",
-   "source": "it.chosun.com",
-   "published": "2026-12-09T06:00:00+09:00",
-   "dup_count": 0,
-   "summary": "AI 호황으로 중국 메모리 투자가 늘었으나 2028년 이후의 투자 불확실성이 존재한다."
-  },
-  {
-   "title": "中 11월 수출 30.2% 급증... 무역흑자 1.1조 달러 돌파, 사상 최대치 육박",
-   "url": "https://www.g-enews.com/view.php?ud=2026120817365729600c8c1c064d_1",
-   "source": "g-enews.com",
-   "published": "2026-12-09T05:46:00+09:00",
-   "dup_count": 0,
-   "summary": "중국의 11월 수출이 30.2% 급증하며 사상 최대치 무역흑자를 기록했다."
-  },
-  {
-   "title": "서울 아파트 월세 부담 1년 새 370만 원 늘었다...전환율 9년여 만에 최고...",
-   "url": "https://www.sedaily.com/article/20124324?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-09T05:45:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 연이은 기준금리 인상으로 서울 아파트 월세 부담이 크게 증가했다."
-  },
-  {
-   "title": "동남아 AI 서버 부품 증설 경쟁...삼성전기 베트남 2.5조, 무라타는 5년 ...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=94803",
-   "source": "the-today.com",
-   "published": "2026-12-09T05:26:00+09:00",
-   "dup_count": 0,
-   "summary": "삼성전기와 무라타 등이 동남아 지역의 AI 서버 부품 및 MLCC 증설 경쟁에 나섰다."
-  },
-  {
-   "title": "마이크로소프트 4%·팔란티어 4% 상승...더존비즈온·엠로·솔트룩스 성장...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512293",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-09T05:12:00+09:00",
-   "dup_count": 0,
-   "summary": "마이크로소프트와 팔란티어의 상승에 힘입어 국내 관련 소프트웨어주들도 주목받고 있다."
-  },
-  {
-   "title": "5억 빌려 5년간 1.3억 냈는데...아직도 빚이 4.7억인 이유",
-   "url": "https://www.segye.com/newsView/20261209501072?OutUrl=naver",
-   "source": "segye.com",
-   "published": "2026-12-09T05:02:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행의 기준금리 인상과 높은 DSR 규제로 인해 대출 차주들의 이자 부담이 가중되고 있다."
-  },
-  {
-   "title": "[출근길포인트]2040년 광역철도 3000km로 확대...5극3특 '1시간 교통생활...",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329152",
-   "source": "pointdaily.co.kr",
-   "published": "2026-12-09T05:00:00+09:00",
-   "dup_count": 1,
-   "summary": "코스피가 2.00% 상승 마감한 가운데 2040년 광역철도 확충 계획이 발표됐다."
-  },
-  {
-   "title": "테슬라, 스페이스X 합병 무산에 10%대 급락... 한숨 커진 서학개미",
-   "url": "https://www.donga.com/news/Economy/article/all/20261209/135165513/2",
-   "source": "donga.com",
-   "published": "2026-12-09T04:36:00+09:00",
-   "dup_count": 1,
-   "summary": "테슬라는 스페이스X 합병 무산으로 10%대 급락했고 국내 증시는 상승 마감했다."
-  },
-  {
-   "title": "AI 데이터센터가 바꾼 미국 수입 지도...이수페타시스·삼성전기 눈길가...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512285",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-09T04:22:00+09:00",
-   "dup_count": 0,
-   "summary": "미국의 AI 투자 확대에 따라 이수페타시스와 삼성전기 등 국내 기업의 대미 수출이 주목받고 있다."
-  },
-  {
-   "title": "뉴욕 증세안에 월가·부동산 시장 촉각...공공투자 수혜 업종은?",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512284",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-09T04:18:00+09:00",
-   "dup_count": 0,
-   "summary": "뉴욕의 증세안 추진이 월가와 글로벌 금융·부동산 시장에 미칠 파급 효과에 이목이 쏠린다."
-  },
-  {
-   "title": "SK하이닉스 59조 미국 공장 접고 삼성은 부지 11곳 확보...2027년 메모리 ...",
-   "url": "https://www.g-enews.com/view.php?ud=202612081832178341fbbec65dfb_1",
-   "source": "g-enews.com",
-   "published": "2026-12-09T03:06:00+09:00",
-   "dup_count": 0,
-   "summary": "SK하이닉스가 미국 공장 계획을 조정하고 삼성은 부지를 확보하는 등 메모리 시장 경쟁이 치열하다."
-  },
-  {
-   "title": "세레브라스 CEO \"AI 수요 넘치지만 데이터센터와 자금이 병목\"",
-   "url": "https://www.tokenpost.kr/news/cryptocurrency/451649",
-   "source": "tokenpost.kr",
-   "published": "2026-12-09T02:24:00+09:00",
-   "dup_count": 0,
-   "summary": "국내외의 다양한 최첨단 AI 연구기업과 거래하기를 희망하며 고객 다변화가 내년 재무 실적에 나타나기 시작할 것이라고 전망했다. 미국의 대중국 반도체 수출 통제에는"
-  },
-  {
-   "title": "성장의 과실은 어디로 갔는가...낙수효과와 동반성장의 한계",
-   "url": "https://www.newsverse.kr/news/articleView.html?idxno=12093",
-   "source": "newsverse.kr",
-   "published": "2026-12-09T01:46:00+09:00",
-   "dup_count": 0,
-   "summary": "반도체 수출 호황 속에서도 기업 규모별 수익성 격차로 인해 동반성장의 한계가 드러났다."
-  },
-  {
-   "title": "신현송 한은총재 \"K자형 경제 뚜렷...물가 2% 수렴 확신까지 긴축\"",
-   "url": "https://www.tfmedia.co.kr/news/article.html?no=209588",
-   "source": "tfmedia.co.kr",
-   "published": "2026-12-09T01:42:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은총재는 K자형 경제를 진단하며 물가 안정 확신까지 긴축 기조를 유지하겠다고 밝혔다."
-  },
-  {
-   "title": "증시 대기자금 92조원 돌파...투자자예탁금 두 달 만에 최대",
-   "url": "http://www.kjdaily.com/article.php?aid=1796743957694825276",
-   "source": "kjdaily.com",
-   "published": "2026-12-09T00:36:00+09:00",
-   "dup_count": 0,
-   "summary": "투자자예탁금이 92조 원을 돌파하며 두 달 만에 최대치를 기록했다."
-  },
-  {
-   "title": "美 금리 인상 확실... “채권 투자, 단기채 위주로 해야”",
-   "url": "https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-09T00:36:00+09:00",
-   "dup_count": 0,
-   "summary": "미국의 금리 인상 확실시로 채권 투자 시 단기채 위주 대응이 권고되고 있다."
-  },
-  {
-   "title": "이차전지 레버리지 ETF·ETN 13~16% 급등...상승률 1~5위 석권",
-   "url": "http://www.kjdaily.com/article.php?aid=1796743971694827276",
-   "source": "kjdaily.com",
-   "published": "2026-12-09T00:34:00+09:00",
+   "title": "코스피, 약세 마감...FOMC 대기",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090151&t=NN",
+   "source": "wowtv.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
    "dup_count": 2,
-   "summary": "국내 증시에서 이차전지 관련 주가와 레버리지 ETF·ETN이 급등세를 기록했다."
+   "summary": "코스피는 FOMC 대기 속 약세로 5,260선에 마감했다."
   },
   {
-   "title": "휴네시온·한싹 손바뀜 활발...보안주 회전율 상위권",
-   "url": "http://www.kjdaily.com/article.php?aid=1796743635694917276",
-   "source": "kjdaily.com",
-   "published": "2026-12-09T00:28:00+09:00",
-   "dup_count": 2,
-   "summary": "코스피와 코스닥이 상승 마감한 가운데 휴네시온과 한싹 등 보안주 거래가 활발했다."
+   "title": "외인·기관 ‘팔자’에 다시 5300선 아래로⋯코스피 1.3% 하락 마감",
+   "url": "https://www.etoday.co.kr/news/view/2658916",
+   "source": "etoday.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 3,
+   "summary": "외인과 기관의 팔자에 코스피가 1.3% 하락 마감했다."
   },
   {
-   "title": "코스피200 반등에도 관련 ETF·ETN 거래 21.6% 감소",
-   "url": "http://www.kjdaily.com/article.php?aid=1796743473694826276",
-   "source": "kjdaily.com",
-   "published": "2026-12-09T00:26:00+09:00",
+   "title": "FOMC 경계·반도체 약세에 코스피 1.27%↓...거래대금 연중 최저[시황종합...",
+   "url": "https://www.news1.kr/finance/general-stock/6381427",
+   "source": "news1.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 3,
+   "summary": "FOMC 경계와 반도체 약세로 코스피가 1.27% 내렸다."
+  },
+  {
+   "title": "씨메스로보틱스 2만3,900원, 3분기 매출 105억원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244238",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 0,
+   "summary": "씨메스로보틱스가 13.00% 상승해 2만3,900원에 마감했다."
+  },
+  {
+   "title": "매드업 1만840원, 거래대금 690억8,300만원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244235",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 0,
+   "summary": "매드업 주가는 16.43% 급등해 1만840원을 기록했다."
+  },
+  {
+   "title": "에이전트AI 2,770원, 3분기 누적 영업손실 41억원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244234",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 0,
+   "summary": "에이전트AI 주가가 16.63% 올라 2,770원에 마감했다."
+  },
+  {
+   "title": "케이엔솔 8,960원, 장중 한때 1만원 넘어",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244237",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 0,
+   "summary": "케이엔솔 주가가 13.27% 상승하며 8,960원을 기록했다."
+  },
+  {
+   "title": "그리드위즈 14.08% 상승, 3분기 영업이익 31억원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244236",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
+   "dup_count": 0,
+   "summary": "그리드위즈가 14.08% 상승하며 1만1,670원에 마감했다."
+  },
+  {
+   "title": "AI 투자기업 빚 불안...내년 원리금 상환금 62%가 하반기 몰려",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38835",
+   "source": "junggi.co.kr",
+   "published": "2026-12-09T16:08:00+09:00",
    "dup_count": 1,
-   "summary": "◇코스피200 2.33% 하락 출발 후 1.87% 상승 마감 이날 코스피200지수는 전 거래일보다 15.08포인트(1.87%) 오른 822.32에 마감했다. 지난"
+   "summary": "AI 투자기업의 내년 하반기 원리금 상환 부담이 가중된다."
+  },
+  {
+   "title": "코스피, 1.2% 하락 '5260' 마감⋯외인·기관 1.3조 '팔자'",
+   "url": "http://www.inews24.com/view/2035668",
+   "source": "inews24.com",
+   "published": "2026-12-09T16:07:00+09:00",
+   "dup_count": 1,
+   "summary": "외인·기관의 대규모 매도에 코스피가 5260선으로 밀렸다."
+  },
+  {
+   "title": "‘슈퍼 목요일’ 앞둔 코스피, 경계 심리에 5300선 밑으로 [시황]",
+   "url": "https://www.dailian.co.kr/news/view/1725247/?sc=Naver",
+   "source": "dailian.co.kr",
+   "published": "2026-12-09T16:07:00+09:00",
+   "dup_count": 0,
+   "summary": "FOMC 결정을 앞둔 경계 심리에 코스피가 하락했다."
+  },
+  {
+   "title": "NH농협은행, 비대면 정기예금 금리 0.1%p↑...최고 연 3.75%",
+   "url": "https://www.dailian.co.kr/news/view/1725279/?sc=Naver",
+   "source": "dailian.co.kr",
+   "published": "2026-12-09T16:07:00+09:00",
+   "dup_count": 0,
+   "summary": "NH농협은행이 'NH올원e예금' 금리를 3.75%로 올렸다."
+  },
+  {
+   "title": "코스피, FOMC 경계감·외국인 매도에 1.27% 하락 마감 ... 5260선 후퇴",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html",
+   "source": "biz.newdaily.co.kr",
+   "published": "2026-12-09T16:06:00+09:00",
+   "dup_count": 4,
+   "summary": "FOMC 경계감과 외국인 매도로 코스피가 후퇴했다."
+  },
+  {
+   "title": "한국전자인증 5,300원, 거래량 2,364만주 넘어",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244230",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:06:00+09:00",
+   "dup_count": 0,
+   "summary": "한국전자인증 주가가 19.50% 급등해 5,300원에 마감했다."
+  },
+  {
+   "title": "MSDI 3,155원, 장중 고가 3,200원",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244231",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:06:00+09:00",
+   "dup_count": 0,
+   "summary": "MSDI 주가가 17.94% 상승해 3,155원으로 마감했다."
+  },
+  {
+   "title": "코스피, 1%대 하락하며 5,260 마감...코스닥은 약보합",
+   "url": "http://www.seouleconews.com/news/articleView.html?idxno=95559",
+   "source": "seouleconews.com",
+   "published": "2026-12-09T16:04:00+09:00",
+   "dup_count": 4,
+   "summary": "코스피는 1%대 하락하고 코스닥은 약보합으로 마감했다."
+  },
+  {
+   "title": "코스피, 반도체 약세에 1%대 하락...5260선 마감",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612090243",
+   "source": "sentv.co.kr",
+   "published": "2026-12-09T16:04:00+09:00",
+   "dup_count": 1,
+   "summary": "반도체 약세와 FOMC 경계감에 코스피가 하락했다."
+  },
+  {
+   "title": "'FOMC 경계감' 외인 팔자...코스피 1%대↓ [MTN 마감시황]",
+   "url": "https://news.mtn.co.kr/article/2026120916032779155",
+   "source": "news.mtn.co.kr",
+   "published": "2026-12-09T16:04:00+09:00",
+   "dup_count": 3,
+   "summary": "사진=MTN미국의 연방공개시장위원회(FOMC)에 대한 경계심리가 강화되며 코스피 지수가 1%대 하락 마감했다.9일 한국거래소에 따르면 코스피는 전장보다 67.53"
+  },
+  {
+   "title": "네오오토 1만1,930원, 장중 1만2,220원까지 상승",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244223",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:04:00+09:00",
+   "dup_count": 0,
+   "summary": "네오오토 주가는 26.91% 급등해 1만1,930원에 마감했다."
+  },
+  {
+   "title": "아이티센엔텍 8,960원, 거래대금 204억원 넘어",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244228",
+   "source": "job-post.co.kr",
+   "published": "2026-12-09T16:04:00+09:00",
+   "dup_count": 0,
+   "summary": "아이티센엔텍 주가가 25.49% 상승해 8,960원에 마감했다."
   }
  ]
 }
