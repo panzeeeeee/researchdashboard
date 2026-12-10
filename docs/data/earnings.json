@@ -12,7 +12,8 @@
    "react_status": "대기",
    "sic": "7363",
    "industry": "Services-Help Supply Services",
-   "sector": "산업재"
+   "sector": "산업재",
+   "num_tries": 1
   },
   {
    "accession": "0000065270-26-000070",
@@ -306,7 +307,21 @@
    "react_status": "대기",
    "sic": "7372",
    "industry": "Services-Prepackaged Software",
-   "sector": "IT"
+   "sector": "IT",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 96.668,
+    "revenue_prior": 100.798,
+    "eps_gaap": -17.27,
+    "eps_gaap_prior": -1.58,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2027",
+    "guidance": "상향",
+    "summary": "조정 상각전 영업이익(EBITDA) 전망치는 상향했으나 매출은 전년 대비 감소함.",
+    "revenue_yoy": -4.1
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/ex_1016891.htm"
   },
   {
    "accession": "0001628280-26-078138",
@@ -409,7 +424,21 @@
    "react_status": "확정",
    "sic": "3724",
    "industry": "Aircraft Engines & Engine Parts",
-   "sector": "산업재"
+   "sector": "산업재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 30.195,
+    "revenue_prior": 22.81,
+    "eps_gaap": 1.43,
+    "eps_gaap_prior": -0.08,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q4 FY2026",
+    "guidance": "없음",
+    "summary": "매출과 순이익이 모두 증가했으나, 향후 전망에 대한 가이던스는 제공되지 않았다.",
+    "revenue_yoy": 32.4
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm"
   },
   {
    "accession": "0001437749-26-039193",
@@ -462,7 +491,7 @@
    "sic": "2836",
    "industry": "Biological Products, (No Diagnostic Substances)",
    "sector": "헬스케어",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0000016732-26-000040",
@@ -1109,7 +1138,7 @@
    "sic": "0100",
    "industry": "Agricultural Production-Crops",
    "sector": "필수소비재",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0001817358-26-000160",
@@ -93955,5 +93984,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-10T08:55:41.732609+09:00"
+ "updated_at": "2026-12-10T19:44:34.696442+09:00"
 }
