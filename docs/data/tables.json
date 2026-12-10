@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:32:58.171497+09:00",
+ "updated_at": "2026-12-10T20:07:04.608376+09:00",
  "breakout": [
   {
    "code": "CRCT",
@@ -41,6 +41,19 @@
    "final": false
   },
   {
+   "code": "ICE",
+   "name": "Intercontinental Exchange",
+   "universe": "SPX",
+   "sector": "Financial Services",
+   "score": 0.547,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
+   "missing_n": 4,
+   "drawdown": 33.9,
+   "buyable": false,
+   "final": false
+  },
+  {
    "code": "APLE",
    "name": "APPLE HOSPITALITY REIT INC",
    "universe": "R2K",
@@ -63,19 +76,6 @@
    "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
    "missing_n": 4,
    "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "ICE",
-   "name": "Intercontinental Exchange",
-   "universe": "SPX",
-   "sector": "Financial Services",
-   "score": 0.519,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 33.9,
    "buyable": false,
    "final": false
   },
@@ -110,7 +110,7 @@
    "name": "PORCH GROUP",
    "universe": "R2K",
    "sector": "Financial Services",
-   "score": 0.486,
+   "score": 0.487,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T신선도",
    "missing_n": 3,
@@ -223,19 +223,6 @@
    "final": false
   },
   {
-   "code": "YUM",
-   "name": "Yum! Brands",
-   "universe": "SPX",
-   "sector": "Consumer Cyclical",
-   "score": 0.427,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
    "code": "UPBD",
    "name": "UPBOUND GROUP",
    "universe": "R2K",
@@ -245,6 +232,19 @@
    "missing": "G1신고가나이, T거래량, T신선도",
    "missing_n": 3,
    "drawdown": 63.5,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "YUM",
+   "name": "Yum! Brands",
+   "universe": "SPX",
+   "sector": "Consumer Cyclical",
+   "score": 0.423,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
+   "missing_n": 4,
+   "drawdown": 0.0,
    "buyable": false,
    "final": false
   },
@@ -276,7 +276,7 @@
    "below200": 161,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "태양광 패널 공급 과잉과 정책 불확실성 영향"
+   "why": "태양광 모듈 가격 하락과 정책 불확실성 영향"
   },
   {
    "code": "NFLX",
@@ -291,7 +291,7 @@
    "below200": 250,
    "earn_yld": 4.3,
    "triggered": true,
-   "why": "성장 둔화 우려와 콘텐츠 투자 비용 증가 요인"
+   "why": "경쟁 심화와 가입자 성장 둔화 우려 반영"
   },
   {
    "code": "HUBG",
@@ -306,7 +306,7 @@
    "below200": 110,
    "earn_yld": 12.9,
    "triggered": true,
-   "why": "화물 운송 수요 부진과 물류 마진 압박 때문"
+   "why": "화물 운송 수요 둔화 및 물류 비용 증가"
   },
   {
    "code": "LVS",
@@ -321,7 +321,7 @@
    "below200": 188,
    "earn_yld": 8.6,
    "triggered": true,
-   "why": "마카오 카지노 시장의 회복 지연과 소비 둔화"
+   "why": "마카오 등 아시아 카지노 시장 회복 지연"
   },
   {
    "code": "NFLX",
@@ -336,7 +336,7 @@
    "below200": 250,
    "earn_yld": 4.3,
    "triggered": true,
-   "why": "성장 둔화 우려와 콘텐츠 투자 비용 증가 요인"
+   "why": "경쟁 심화와 가입자 성장 둔화 우려 반영"
   },
   {
    "code": "ARM",
