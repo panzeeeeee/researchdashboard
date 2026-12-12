@@ -1,782 +1,763 @@
 {
- "updated_at": "2026-12-11T20:45:58.118731+09:00",
+ "updated_at": "2026-12-12T11:14:40.079176+09:00",
  "event_notes": {
-  "why": "미국 뉴욕증시에서 제기된 AI 자금 조달 우려와 데이터센터 공사 중단 소식이 자금난 공포로 이어지면서, 대형 기술주와 반도체 업종에 타격을 주어 코스피가 5퍼센트 넘게 급락한 것으로 보인다. 최태원 회장과 신현송 총재가 언급한 금리 관련 우려 및 연준의 추가 긴축 전망이 겹치면서 은행과 증시를 비롯한 전 업종이 큰 폭의 하락세를 기록했다. 다만 12월 초순 반도체 수출액이 역대 최대를 기록했음에도 불구하고 거시경제적 자금난 공포를 방어하기에는 역부족이었던 것으로 보인다.",
-  "watch": "AI 자금난 우려가 해소될 수 있을지 뉴욕증시의 흐름과 연준의 통화 정책 관련 추가 발언을 주시해야 한다. 또한 반도체 수출 호조세가 실제 기업 실적으로 이어질지 12월 전체 수출 지표를 확인할 필요가 있다."
+  "why": "미국 AI 신용위기 우려와 데이터센터 자금난 소식으로 반도체와 증권, 은행 등 주요 업종이 큰 폭으로 급락했으나, 마이크론의 LPDDR6 호재와 미국 반도체주 반등 소식이 전해지면서 코스피와 코스닥 지수는 반발 매수세 유입으로 각각 1.71퍼센트와 1.26퍼센트 상승 마감한 것으로 보인다.",
+  "watch": "코스피가 5000 지지선을 지키며 반등세를 이어갈 수 있을지는 마이크론과 오라클의 실적 발표 및 글로벌 AI 산업의 실제 성장성을 가늠할 AI 실적 관련 지표들에 달려 있다."
  },
  "clusters": [
   {
-   "title": "한은 신현송 총재 금리 관련 발언 및 최태원 회장 대담",
+   "title": "미국 AI 신용위기 및 반도체·증시 영향",
    "sources": [
-    "biz.chosun.com",
-    "fnnews.com",
-    "futurechosun.com",
-    "jnilbo.com",
-    "joseilbo.com",
-    "news.tvchosun.com",
-    "ytn.co.kr"
+    "coinreaders.com",
+    "g-enews.com",
+    "globale.co.kr",
+    "greened.kr",
+    "mediawatch.kr",
+    "opinionnews.co.kr",
+    "sedaily.com",
+    "sisajournal-e.com",
+    "startuptoday.co.kr"
    ],
-   "count": 7,
+   "count": 11,
    "items": [
     {
-     "title": "[더나은미래 경제브리핑] 최태원 “앞으로도 AI 반도체 수요 이상 없을...",
-     "url": "https://futurechosun.com/?p=169464",
-     "source": "futurechosun.com",
-     "published": "2026-12-11T19:42:00+09:00",
-     "dup_count": 3,
-     "summary": "AI 반도체 수요 전망이 긍정적인 가운데 코스피는 5.36% 하락 마감했다."
+     "title": "[심층분석] ‘코스피 1만’ 기대 꺾은 글로벌 IB... 이들이 눈높이를 낮...",
+     "url": "https://www.mediawatch.kr/news/article.html?no=262115",
+     "source": "mediawatch.kr",
+     "published": "2026-12-12T11:08:00+09:00",
+     "dup_count": 2,
+     "summary": "글로벌 IB들이 AI 인프라 조달 문제와 실적 우려로 코스피 눈높이를 낮췄다."
     },
     {
-     "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
-     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
-     "source": "jnilbo.com",
-     "published": "2026-12-11T20:41:00+09:00",
-     "dup_count": 0,
-     "summary": "신현송 한은 총재가 주요국의 추가 금리 인상에 유연하게 대응하겠다고 밝혔다."
+     "title": "뉴욕증시, 유가 7%대 급락·반도체 급등에 혼조",
+     "url": "https://www.globale.co.kr/news/articleView.html?idxno=42207",
+     "source": "globale.co.kr",
+     "published": "2026-12-12T09:38:00+09:00",
+     "dup_count": 2,
+     "summary": "국내 증시는 지난 금요일 코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%)로 급락 마감했으나, 미국 시장에서 텍사스 감사 결과가 사업성 있"
     },
     {
-     "title": "최태원 \"주요국 금리 따라가나\" 질문에...신현송 \"기계적 대응 안 해\"",
-     "url": "http://www.joseilbo.com/news/news_read.php?uid=581652&class=1&grp=",
-     "source": "joseilbo.com",
-     "published": "2026-12-11T20:01:00+09:00",
-     "dup_count": 0,
-     "summary": "신현송 한은 총재가 주요국 금리 인상에 기계적으로 대응하지 않겠다고 밝혔다."
+     "title": "美 반도체주 반등에 코스피 5000선 지킬까...마이크론·오라클 실적에 쏠...",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357275",
+     "source": "greened.kr",
+     "published": "2026-12-12T10:51:00+09:00",
+     "dup_count": 1,
+     "summary": "미국 반도체주 반등에 힘입어 코스피가 5000선을 지킬지 주목된다."
     },
     {
-     "title": "최태원 “한국도 금리 올리나” 신현송 “선제적 대응했다”",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/11/Z4KVPY3JKVFTHN35GI74BSAMBQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "source": "biz.chosun.com",
-     "published": "2026-12-11T19:18:00+09:00",
-     "dup_count": 0,
-     "summary": "최태원 회장과 신현송 총재가 한은·대한상의 세미나에서 금리 방향을 논의했다."
+     "title": "美 AI 신용위기 우려에 코스피 5.36% 급락...매도 사이드카 발동",
+     "url": "https://www.sedaily.com/article/20125889?ref=naver",
+     "source": "sedaily.com",
+     "published": "2026-12-12T10:46:00+09:00",
+     "dup_count": 1,
+     "summary": "AI發 신용위기 공포에 반도체 쏠림 韓 경제 비상 - 핵심 요약: 미국 AI 기업의 자금 조달 불안이 신용위기 우려로 확산하며 코스피가 5.36% 급락해 5064"
     },
     {
-     "title": "최태원 \"금리 오르냐\" 질문에...신현송 \"호미로 여력 확보\"",
-     "url": "https://www.fnnews.com/news/202612111828211637",
-     "source": "fnnews.com",
-     "published": "2026-12-11T18:45:00+09:00",
-     "dup_count": 0,
-     "summary": "신현송 한은 총재가 선제 대응 덕분에 금리 인상 재량을 확보했다고 밝혔다."
+     "title": "[위클리 PICK 3] 코레일 파업 극적 철회부터 美 'AI 자금난' 영향 코스피...",
+     "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148214",
+     "source": "opinionnews.co.kr",
+     "published": "2026-12-12T09:20:00+09:00",
+     "dup_count": 1,
+     "summary": "고금리 장기화에 따른 AI 인프라 자금난으로 코스피가 5130선으로 밀려났다."
     },
     {
-     "title": "신현송 한은 총재 \"집무실에 호미 갖다 놔...선제 대응한 만큼 재량 확보...",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190259.html",
-     "source": "news.tvchosun.com",
-     "published": "2026-12-11T18:36:00+09:00",
+     "title": "[주간증시] 금리 고비 넘으니 경기 걱정...코스피 반등 열쇠는 'AI 실적'",
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821709",
+     "source": "startuptoday.co.kr",
+     "published": "2026-12-12T11:00:00+09:00",
      "dup_count": 0,
-     "summary": "신현송 한은 총재가 선제적 대응으로 금리 정책의 재량을 확보했다고 강조했다."
+     "summary": "코스피 반등의 열쇠로 미 FOMC 소화 이후 주요 AI 기업의 실적이 꼽혔다."
     },
     {
-     "title": "한은 총재, 금리 인상 질문에 \"집무실에 호미 마련\"",
-     "url": "https://www.ytn.co.kr/_ln/0102_202612111828435685",
-     "source": "ytn.co.kr",
-     "published": "2026-12-11T18:28:00+09:00",
+     "title": "엔스케일, 690억달러 데이터센터 자금난...핵심 부지 매각 검토",
+     "url": "https://www.sedaily.com/article/20125891?ref=naver",
+     "source": "sedaily.com",
+     "published": "2026-12-12T10:46:00+09:00",
      "dup_count": 0,
-     "summary": "신현송 한은 총재가 타국의 금리 인상에 휩쓸리지 않겠다는 뜻을 밝혔다."
+     "summary": "엔스케일의 690억 달러 데이터센터 자금난으로 코스피가 5064선으로 폭락했다."
+    },
+    {
+     "title": "마이크론 LPDDR6 호재에 美 반도체주 '들썩'···삼전·하닉도 온기 이...",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425752",
+     "source": "sisajournal-e.com",
+     "published": "2026-12-12T10:46:00+09:00",
+     "dup_count": 0,
+     "summary": "반도체 업종의 실적 성장 기대감이 유지되는 상황에서 주가가 큰 폭으로 하락한 만큼, 저가 매수세가... 김동원 KB증권 연구원은 \"글로벌 AI 투자는 미국의 첨단"
+    },
+    {
+     "title": "“다시 5000 지지선 시험대”...패닉셀 받아낼 자사주 매입도 끝물",
+     "url": "https://www.sedaily.com/article/20125884?ref=naver",
+     "source": "sedaily.com",
+     "published": "2026-12-12T10:44:00+09:00",
+     "dup_count": 0,
+     "summary": "코스피가 5.36% 급락해 5064.32로 마감하며 5000선 지지선 시험대에 올랐다."
+    },
+    {
+     "title": "[김대호 진단] 머스크의 경고 \"데이터센터 빨간불\"",
+     "url": "https://www.g-enews.com/view.php?ud=202612120908038108906806b77b_1",
+     "source": "g-enews.com",
+     "published": "2026-12-12T09:14:00+09:00",
+     "dup_count": 0,
+     "summary": "머스크의 데이터센터 경고와 반도체 수출 비중 탓에 코스피가 5.36% 급락했다."
+    },
+    {
+     "title": "[서학개미 레이더] 브로드컴 주가 8.72% 뛴 날, 델은 8.85% 털렸다",
+     "url": "http://coinreaders.com/278142",
+     "source": "coinreaders.com",
+     "published": "2026-12-12T08:44:00+09:00",
+     "dup_count": 0,
+     "summary": "나스닥이 상승 마감한 가운데 미국 10년물 국채 금리와 원달러 환율이 안정세를 보였다."
     }
    ]
   },
   {
-   "title": "AI 자금난 및 긴축 우려에 따른 코스피 급락",
+   "title": "환율 및 글로벌 경제 전망",
    "sources": [
-    "magazine.hankyung.com",
-    "news.jtbc.co.kr",
-    "news.kbs.co.kr",
-    "newspim.com",
-    "yonhapnewstv.co.kr",
-    "ytn.co.kr"
+    "news.einfomax.co.kr",
+    "thepublic.kr"
    ],
-   "count": 6,
+   "count": 3,
    "items": [
     {
-     "title": "코스피, '검은 금요일' 또 덮쳤다...미국발 AI 자금난 우려",
-     "url": "https://magazine.hankyung.com/money/article/202612115275c",
-     "source": "magazine.hankyung.com",
-     "published": "2026-12-11T18:46:00+09:00",
-     "dup_count": 2,
-     "summary": "미국발 AI 자금난 우려로 코스피가 5% 이상 급락하며 검은 금요일을 맞았다."
-    },
-    {
-     "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
-     "url": "https://www.ytn.co.kr/_ln/0102_202612111837511658",
-     "source": "ytn.co.kr",
-     "published": "2026-12-11T18:37:00+09:00",
-     "dup_count": 2,
-     "summary": "외국인이 약 2조7천억 원, 기관이 5천4백억 원어치를 순매도하면서, 5,100선을 내준 코스피는 끝내 회복하지 못하고 장을 마감했습니다. 특히 반도체 대형주의 "
-    },
-    {
-     "title": "'AI 자금난 우려' 코스피 강타...5%대 하락",
-     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261211201617zqJ",
-     "source": "yonhapnewstv.co.kr",
-     "published": "2026-12-11T20:17:00+09:00",
-     "dup_count": 1,
-     "summary": "AI 자금난 우려로 코스피가 5% 넘게 하락하며 5,064로 마감했다."
-    },
-    {
-     "title": "\"이미 왔다\" 머스크도 경고...'자금난 공포' 한국 직격탄",
-     "url": "https://news.jtbc.co.kr/article/NB12332593?influxDiv=NAVER",
-     "source": "news.jtbc.co.kr",
-     "published": "2026-12-11T19:38:00+09:00",
-     "dup_count": 1,
-     "summary": "AI 업계의 자금난 공포가 확산되면서 코스피가 5% 넘게 급락했다."
-    },
-    {
-     "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제...",
-     "url": "https://www.newspim.com/news/view/20261211001067",
-     "source": "newspim.com",
-     "published": "2026-12-11T19:22:00+09:00",
+     "title": "하나銀 \"내년 선진국 중 한국 최상위권 성장...환율 하단 1,250원 가능\"",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449294",
+     "source": "news.einfomax.co.kr",
+     "published": "2026-12-12T10:02:00+09:00",
      "dup_count": 0,
-     "summary": "AI 자금 조달 우려와 연준 긴축 전망에 아시아 증시가 일제히 하락했다."
+     "summary": "하나은행은 내년 한국이 최상위권 성장을 기록하며 환율이 1250원까지 낮아질 수 있다고 봤다."
     },
     {
-     "title": "코스피 5% 급락 5천 선 턱걸이...미 긴축·AI 투자 불안",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736626&ref=A",
-     "source": "news.kbs.co.kr",
-     "published": "2026-12-11T19:13:00+09:00",
+     "title": "[집중분석] '페트로 달러'에서 '반도체 달러'로...환율 끌어내리는 반도...",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=331153",
+     "source": "thepublic.kr",
+     "published": "2026-12-12T09:48:00+09:00",
      "dup_count": 0,
-     "summary": "미 긴축과 AI 투자 불안으로 코스피가 5% 급락해 5천 선을 기록했다."
+     "summary": "한국씨티은행은 경상수지 흑자를 근거로 6~12개월 내 원달러 환율이 1270원까지 하락할 것으로 전망했다."
+    },
+    {
+     "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449292",
+     "source": "news.einfomax.co.kr",
+     "published": "2026-12-12T09:40:00+09:00",
+     "dup_count": 0,
+     "summary": "달러-원 틱 차트연합인포맥스 달러-원 환율이 급락한 국제유가와 기술주 반등을 소화하며 1,320원 중반대로 이번 주 거래를 마감했다. 12일 외환시장에서 달러-원"
     }
    ]
   },
   {
-   "title": "우노머티리얼즈의 TS트릴리온 경영권 인수",
+   "title": "부동산 분양 및 경매 시장 동향",
    "sources": [
-    "dealsite.co.kr",
-    "nbntv.kr"
+    "ikld.kr",
+    "sedaily.com"
    ],
    "count": 2,
    "items": [
     {
-     "title": "로아앤코그룹 우노머티리얼즈, 305억 원에 TS트릴리온 경영권 인수... 글...",
-     "url": "https://www.nbntv.kr/news/articleView.html?idxno=341280",
-     "source": "nbntv.kr",
-     "published": "2026-12-11T18:38:00+09:00",
-     "dup_count": 0,
-     "summary": "우노머티리얼즈가 TS트릴리온 경영권을 305억 원에 인수하기로 했다."
+     "title": "래대팰 시세보다 11억↓...고가 아파트 경매로 ‘갈아타기’ 기회?",
+     "url": "https://www.sedaily.com/article/20125885?ref=naver",
+     "source": "sedaily.com",
+     "published": "2026-12-12T10:45:00+09:00",
+     "dup_count": 1,
+     "summary": "래대팰 시세 하락 등 고가 아파트 경매가 갈아타기 기회로 주목받고 있다."
     },
     {
-     "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
-     "url": "https://dealsite.co.kr/articles/174559",
-     "source": "dealsite.co.kr",
-     "published": "2026-12-11T18:36:00+09:00",
+     "title": "중도금 전액 무이자 조건에 견본주택 북새통... 제일건설(주) '제일풍경채...",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=345821",
+     "source": "ikld.kr",
+     "published": "2026-12-12T11:02:00+09:00",
      "dup_count": 0,
-     "summary": "우노머티리얼즈가 TS트릴리온 인수를 추진하며 사업 다각화에 나선다."
+     "summary": "예금은행 주담대 금리가 연 4.98%로 14년 7개월 만에 최고치를 기록했다."
     }
    ]
   },
   {
-   "title": "김동철 한전 사장 대한전기학회 특별공로상 수상",
+   "title": "대출 및 금리 정책 변화",
    "sources": [
-    "daily.hankooki.com",
-    "ttlnews.com"
+    "mk.co.kr",
+    "segyebiz.com"
    ],
    "count": 2,
    "items": [
     {
-     "title": "김동철 한전 사장, 대한전기학회 특별공로상 수상...전력산업 위기 극복...",
-     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171734",
-     "source": "ttlnews.com",
-     "published": "2026-12-11T20:16:00+09:00",
+     "title": "우리은행, 연말 중도상환수수료 면제...주담대 금리는 최대 0.36%p 인하",
+     "url": "http://www.segyebiz.com/newsView/20261212502964?OutUrl=naver",
+     "source": "segyebiz.com",
+     "published": "2026-12-12T11:02:00+09:00",
      "dup_count": 0,
-     "summary": "공공기관 경영실적 평가에서도 2년 연속 우수(A) 등급을 획득하며 경영 관리 역량을 공식 입증했다. 인공지능(AI) 데이터센터와 반도체 클러스터 등 첨단산업의 폭"
+     "summary": "한국은행에 따르면 10월 예금은행 신규취급액 기준 주담대 금리는 연 4.98%로 전월보다 0.10%포인트 올라 2012년 3월(5.00%) 이후 14년 7개월 만"
     },
     {
-     "title": "김동철 한전 사장, 전기학회서 '특별공로상' 수상",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434877",
-     "source": "daily.hankooki.com",
-     "published": "2026-12-11T18:48:00+09:00",
-     "dup_count": 0,
-     "summary": "김동철 한전 사장이 전기학회 특별공로상을 받아 전력산업 공로를 인정받았다."
-    }
-   ]
-  },
-  {
-   "title": "'K-DEX 2026' 폐막...K-방산, 수출시장 넓히고 AI동맹 구축",
-   "sources": [
-    "shinailbo.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "'K-DEX 2026' 폐막...K-방산, 수출시장 넓히고 AI동맹 구축",
-     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094191",
-     "source": "shinailbo.co.kr",
-     "published": "2026-12-11T20:42:00+09:00",
-     "dup_count": 0,
-     "summary": "HD현대중공업은 수출 함정용 무인기 공동개발에도 나선다. KAI(한국항공우주산업)는 국내 반도체 전문기업... 사우디아라비아와 아랍에미리트(UAE), 이집트 등에"
-    }
-   ]
-  },
-  {
-   "title": "비트코인, 사상 첫 10주 연속 하락 위기...트럼프 “연준이 시장 죽이고...",
-   "sources": [
-    "wikitree.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "비트코인, 사상 첫 10주 연속 하락 위기...트럼프 “연준이 시장 죽이고...",
-     "url": "https://www.wikitree.co.kr/articles/1182550",
-     "source": "wikitree.co.kr",
-     "published": "2026-12-11T20:32:00+09:00",
-     "dup_count": 0,
-     "summary": "비트코인이 10주 연속 하락 위기를 맞은 가운데 AI 관련 불안도 커졌다."
-    }
-   ]
-  },
-  {
-   "title": "\"삼전닉스 절대 팔지 마라\"...3억 날려본 전문가의 조언",
-   "sources": [
-    "newsis.com"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "\"삼전닉스 절대 팔지 마라\"...3억 날려본 전문가의 조언",
-     "url": "https://www.newsis.com/view/NISX20261211_0003906114",
-     "source": "newsis.com",
-     "published": "2026-12-11T20:07:00+09:00",
-     "dup_count": 0,
-     "summary": "한 전문가가 주가 하락으로 손실을 본 투자자들에게 삼전닉스를 팔지 말라고 조언했다."
-    }
-   ]
-  },
-  {
-   "title": "코스피 5% 급락 '검은 금요일'...원·달러 환율 1327.7원으로 상승",
-   "sources": [
-    "betanews.net"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "코스피 5% 급락 '검은 금요일'...원·달러 환율 1327.7원으로 상승",
-     "url": "https://www.betanews.net/article/view/beta202612110134",
-     "source": "betanews.net",
-     "published": "2026-12-11T19:34:00+09:00",
-     "dup_count": 2,
-     "summary": "AI 자금 조달 우려 속 코스피가 5% 급락하고 원·달러 환율은 상승했다."
-    }
-   ]
-  },
-  {
-   "title": "[기획] 개인 채권투자 확대...은행채·특수채 선호",
-   "sources": [
-    "kfenews.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[기획] 개인 채권투자 확대...은행채·특수채 선호",
-     "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669877",
-     "source": "kfenews.co.kr",
-     "published": "2026-12-11T19:34:00+09:00",
-     "dup_count": 0,
-     "summary": "금리 인상 속 개인의 은행채 및 특수채 등 채권 투자가 확대됐다."
-    }
-   ]
-  },
-  {
-   "title": "“내 주식 녹아내린 이유였네”...AI 데이터센터 곳곳서 공사중단",
-   "sources": [
-    "mk.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "“내 주식 녹아내린 이유였네”...AI 데이터센터 곳곳서 공사중단",
-     "url": "https://www.mk.co.kr/article/12232318",
+     "title": "‘빚투’가 휩쓸고 간 흔적...올해 신용대출 4조7000억 늘어, 5년 만에 최...",
+     "url": "https://www.mk.co.kr/article/12232550",
      "source": "mk.co.kr",
-     "published": "2026-12-11T19:32:00+09:00",
+     "published": "2026-12-12T10:57:00+09:00",
      "dup_count": 0,
-     "summary": "AI 부채 위기론과 미국 긴축 여파로 코스피가 5%대 하락을 기록했다."
+     "summary": "기준금리 인상 여파로 올해 신용대출이 4조 7000억 원 늘어 5년 만에 최대를 기록했다."
     }
    ]
   },
   {
-   "title": "\"반도체 수출, 거침 없네\"...12월 초순 수출액, 377억 달러 '역대 최대'",
+   "title": "지역 경제 및 코스닥 생태계",
    "sources": [
-    "newsroad.co.kr"
+    "kyeonggi.com",
+    "newsian.co.kr"
    ],
-   "count": 1,
+   "count": 2,
    "items": [
     {
-     "title": "\"반도체 수출, 거침 없네\"...12월 초순 수출액, 377억 달러 '역대 최대'",
-     "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69409",
-     "source": "newsroad.co.kr",
-     "published": "2026-12-11T19:22:00+09:00",
+     "title": "\"상장 이후엔?\"...지역과 함께 크는 코스닥 생태계 [경기·인천 코스닥을...",
+     "url": "https://www.kyeonggi.com/article/20261209580390",
+     "source": "kyeonggi.com",
+     "published": "2026-12-12T10:32:00+09:00",
      "dup_count": 0,
-     "summary": "12월 초순 반도체 수출 호조로 전체 수출액이 역대 최대를 기록했다."
-    }
-   ]
-  },
-  {
-   "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 팔고 삼성에스디에스·대덕전...",
-   "sources": [
-    "pinpointnews.co.kr"
-   ],
-   "count": 1,
-   "items": [
+     "summary": "문 대표는 기술 분야에서 중국의 적극적인 정부 지원과 국내 규제를 지적했다."
+    },
     {
-     "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 팔고 삼성에스디에스·대덕전...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513549",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-11T19:18:00+09:00",
+     "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ...",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
+     "source": "newsian.co.kr",
+     "published": "2026-12-12T10:16:00+09:00",
      "dup_count": 0,
-     "summary": "기관 투자자가 삼성전자와 SK하이닉스를 매도하고 타 종목을 사들였다."
+     "summary": "전병선 화성산업진흥원장은 반도체와 바이오 등 주력산업 경쟁력 제고에 나선다."
     }
    ]
   },
   {
-   "title": "[마켓인]북클로징에도 회사채로 몰린 돈...연초효과 앞당긴 크레딧 강세",
-   "sources": [
-    "edaily.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[마켓인]북클로징에도 회사채로 몰린 돈...연초효과 앞당긴 크레딧 강세",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03991766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "source": "edaily.co.kr",
-     "published": "2026-12-11T19:14:00+09:00",
-     "dup_count": 0,
-     "summary": "기준금리 인상 종료 기대 속에서도 연초효과를 앞당긴 크레딧 강세가 나타났다."
-    }
-   ]
-  },
-  {
-   "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스...",
-   "sources": [
-    "pinpointnews.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513548",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-11T19:14:00+09:00",
-     "dup_count": 0,
-     "summary": "외국인 투자자가 SK하이닉스를 가장 많이 순매도한 것으로 나타났다."
-    }
-   ]
-  },
-  {
-   "title": "[주간 코스닥 기관] 대한광통신 큐리언트 스피어 제이에스링크 쓸어 담...",
-   "sources": [
-    "pinpointnews.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[주간 코스닥 기관] 대한광통신 큐리언트 스피어 제이에스링크 쓸어 담...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513547",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-11T19:12:00+09:00",
-     "dup_count": 0,
-     "summary": "코스닥 기관 투자자가 반도체 및 바이오 관련 주식을 집중 매수했다."
-    }
-   ]
-  },
-  {
-   "title": "올해 외국인 '셀 코리아' 1792억달러...2008년 최대치 5배 넘는 사상 최대",
-   "sources": [
-    "news.tvchosun.com"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "올해 외국인 '셀 코리아' 1792억달러...2008년 최대치 5배 넘는 사상 최대",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190270.html",
-     "source": "news.tvchosun.com",
-     "published": "2026-12-11T19:10:00+09:00",
-     "dup_count": 0,
-     "summary": "올해 외국인의 '셀 코리아' 규모가 사상 최대치를 기록했다."
-    }
-   ]
-  },
-  {
-   "title": "[주간 코스닥 외국인] 알테오젠·하나마이크론 집중 매수...대한광통신...",
-   "sources": [
-    "pinpointnews.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[주간 코스닥 외국인] 알테오젠·하나마이크론 집중 매수...대한광통신...",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513546",
-     "source": "pinpointnews.co.kr",
-     "published": "2026-12-11T19:10:00+09:00",
-     "dup_count": 0,
-     "summary": "외국인 투자자가 코스닥 시장에서 바이오와 반도체 관련 종목을 매수했다."
-    }
-   ]
-  },
-  {
-   "title": "[채권-마감] 30년 금리 9.0bp↓...AI 투자 우려에 채권 매력 부각",
-   "sources": [
-    "news.einfomax.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[채권-마감] 30년 금리 9.0bp↓...AI 투자 우려에 채권 매력 부각",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449259",
-     "source": "news.einfomax.co.kr",
-     "published": "2026-12-11T18:56:00+09:00",
-     "dup_count": 0,
-     "summary": "AI 투자 우려로 채권 매력이 부각되며 서울 채권시장이 강세를 보였다."
-    }
-   ]
-  },
-  {
-   "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소...1,320원대로 복귀",
-   "sources": [
-    "news.einfomax.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소...1,320원대로 복귀",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256",
-     "source": "news.einfomax.co.kr",
-     "published": "2026-12-11T18:42:00+09:00",
-     "dup_count": 3,
-     "summary": "코스피와 코스닥이 급락 마감한 가운데 환율은 1,320원대로 복귀했다."
-    }
-   ]
-  },
-  {
-   "title": "짐 크레이머, 연준 금리 인상에 공격적 투자 경고...\"현금 확보 중요\"",
-   "sources": [
-    "thefairnews.co.kr"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "짐 크레이머, 연준 금리 인상에 공격적 투자 경고...\"현금 확보 중요\"",
-     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97398",
-     "source": "thefairnews.co.kr",
-     "published": "2026-12-11T18:30:00+09:00",
-     "dup_count": 0,
-     "summary": "짐 크레이머가 연준의 금리 인상에 따른 공격적 투자의 위험성을 경고했다."
-    }
-   ]
-  },
-  {
-   "title": "“너도나도 입더니” 유니클로 역대급 돈방석 앉았다...한국서 올린 연매...",
+   "title": "최태원 SK 회장 AI 전략",
    "sources": [
     "sedaily.com"
    ],
    "count": 1,
    "items": [
     {
-     "title": "“너도나도 입더니” 유니클로 역대급 돈방석 앉았다...한국서 올린 연매...",
-     "url": "https://www.sedaily.com/article/20125795?ref=naver",
+     "title": "최태원, AI 산업 성장 해법으로 ‘빠른 실험’·‘AI 시티’ 제시",
+     "url": "https://www.sedaily.com/article/20125890?ref=naver",
      "source": "sedaily.com",
-     "published": "2026-12-11T18:29:00+09:00",
+     "published": "2026-12-12T10:46:00+09:00",
      "dup_count": 0,
-     "summary": "유니클로가 노재팬 운동의 타격을 딛고 한국에서 역대급 실적을 기록했다."
+     "summary": "AI發 신용위기 공포...반도체 쏠림 韓 비상 - 핵심 요약: 11일 코스피가 전 거래일보다 5.36% 급락한 5064.32에 마감했고 삼성전자와 SK하이닉스가 "
     }
    ]
   },
   {
-   "title": "한은, AI산업 반도체 편중 우려...응용 서비스 경쟁력 강화 필요",
+   "title": "삼성전자 주가 및 관련주 움직임",
    "sources": [
-    "ziksir.com"
+    "wowtv.co.kr"
    ],
    "count": 1,
    "items": [
     {
-     "title": "한은, AI산업 반도체 편중 우려...응용 서비스 경쟁력 강화 필요",
-     "url": "https://www.ziksir.com/news/articleView.html?idxno=156753",
-     "source": "ziksir.com",
-     "published": "2026-12-11T18:28:00+09:00",
+     "title": "삼성 예고만 했을 뿐인데 '상한가' 대열...벌써 들썩이는 주가",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120013&t=NN",
+     "source": "wowtv.co.kr",
+     "published": "2026-12-12T09:40:00+09:00",
+     "dup_count": 1,
+     "summary": "삼성의 예고에 관련 주가가 상한가 대열에 합류하며 들썩였다."
+    }
+   ]
+  },
+  {
+   "title": "보안주 주가 동향",
+   "sources": [
+    "cbci.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "보안주 동반 약세...인스피언 11%대 하락",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635694",
+     "source": "cbci.co.kr",
+     "published": "2026-12-12T09:36:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피와 코스닥의 급락 여파로 보안주 전반에 동반 약세가 나타났다."
+    }
+   ]
+  },
+  {
+   "title": "금값 시세 반등",
+   "sources": [
+    "cbci.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "금(금값, 금시세) 12월 12일, 18K 14K 등 반등",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635706",
+     "source": "cbci.co.kr",
+     "published": "2026-12-12T09:32:00+09:00",
      "dup_count": 0,
-     "summary": "한은이 국내 AI 산업이 반도체에 편중되어 있어 응용 서비스 경쟁력이 필요하다고 지적했다."
+     "summary": "뉴욕증시 반발 매수세에 힘입어 국내 금 시세와 18K·14K 금값이 반등했다."
+    }
+   ]
+  },
+  {
+   "title": "가상화폐(비트코인) 동향",
+   "sources": [
+    "tokenpost.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[KOL 인덱스] “비트코인 RSI, 2018년 이후 최저” 커뮤니티 주목... 블랙...",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/453675",
+     "source": "tokenpost.kr",
+     "published": "2026-12-12T09:32:00+09:00",
+     "dup_count": 0,
+     "summary": "미국 증시 전망·사이버보안 이슈도 관심 웰스파고가 S&P 500 지수가 7,400을 웃돌기 전까지 미국 증시 매도세가 이어질 수 있다고 경고했다는 게시물도 주목받"
+    }
+   ]
+  },
+  {
+   "title": "외국인 투자자 국내 증시 이탈",
+   "sources": [
+    "mediapen.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[김이코의 시장분석] 외국인 투자자, 국내 증시 엑소더스...이유는?",
+     "url": "https://www.mediapen.com/news/view/1144363",
+     "source": "mediapen.com",
+     "published": "2026-12-12T09:14:00+09:00",
+     "dup_count": 2,
+     "summary": "외국인 투자자의 이탈과 매도 사이드카 발동으로 코스피가 5064.32로 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "다음주 경제 일정 및 지표",
+   "sources": [
+    "biz.sbs.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[다음주 경제] 11월 고용 성적표 나온다...금통위 의사록도 공개",
+     "url": "https://biz.sbs.co.kr/article_hub/20000352349?division=NAVER",
+     "source": "biz.sbs.co.kr",
+     "published": "2026-12-12T09:08:00+09:00",
+     "dup_count": 1,
+     "summary": "한국은행은 11월 고용 성적표 발표와 금통위 의사록 공개를 앞두고 있다."
+    }
+   ]
+  },
+  {
+   "title": "반도체 지수 및 투자 정보",
+   "sources": [
+    "topstarnews.net"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "필라델피아 반도체 지수란? 삼성전자·SK하이닉스 투자자가 주목해야 하...",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299378",
+     "source": "topstarnews.net",
+     "published": "2026-12-12T09:02:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피가 5.36% 떨어진 가운데 외국인은 삼성전자와 SK하이닉스를 대거 순매도했다."
+    }
+   ]
+  },
+  {
+   "title": "공모주 시장 및 코스닥 거래",
+   "sources": [
+    "daily.hankooki.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "11월 공모주 수익률 '연중 최저'...코스닥 거래 회복에 투심 살아날까",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433390",
+     "source": "daily.hankooki.com",
+     "published": "2026-12-12T09:00:00+09:00",
+     "dup_count": 0,
+     "summary": "이달에도 다수 기업이 기업공개(IPO)를 준비하는 가운데 코스닥 중소형주 거래대금이 소폭 회복하면서... 옵토닉스는 상장일 51.14% 상승 마감했고, 영광와이케"
+    }
+   ]
+  },
+  {
+   "title": "프리시스 수출의 탑 수상",
+   "sources": [
+    "epnc.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "'천만불 수출의 탑' 수상한 프리시스, 글로벌 시장 경쟁력 강화",
+     "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411093",
+     "source": "epnc.co.kr",
+     "published": "2026-12-12T09:00:00+09:00",
+     "dup_count": 0,
+     "summary": "프리시스가 밸브 분야 기술력을 바탕으로 천만불 수출의 탑을 수상했다."
+    }
+   ]
+  },
+  {
+   "title": "정치 및 경제 주요 뉴스 브리핑",
+   "sources": [
+    "srtimes.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과...美 금리 인상·물가...",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=220111",
+     "source": "srtimes.kr",
+     "published": "2026-12-12T08:50:00+09:00",
+     "dup_count": 0,
+     "summary": "연준의 기준금리 인상으로 한미 금리차가 1.00%포인트로 벌어졌다."
+    }
+   ]
+  },
+  {
+   "title": "일본 방위비 증액",
+   "sources": [
+    "pointe.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[오늘 일본은] 日 5년 방위비 66조3000억엔으로 늘린다...2031년 안보 지출...",
+     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89233",
+     "source": "pointe.co.kr",
+     "published": "2026-12-12T08:46:00+09:00",
+     "dup_count": 1,
+     "summary": "S&P500 지수는 0.28% 오른 7066.17, 나스닥지수는 1.09% 상승한 2만3587.96으로 마감했다. 한국 코스피(KOSPI) 지수는 전 거래일보다 "
+    }
+   ]
+  },
+  {
+   "title": "로봇주 혼조세",
+   "sources": [
+    "cbci.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조...하이젠알앤엠 20%대 강...",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635703",
+     "source": "cbci.co.kr",
+     "published": "2026-12-12T08:44:00+09:00",
+     "dup_count": 1,
+     "summary": "코스피가 5.36% 급락한 가운데 로봇주는 종목별로 희비가 엇갈렸다."
+    }
+   ]
+  },
+  {
+   "title": "온체인 주식선물 (SK하이닉스)",
+   "sources": [
+    "tokenpost.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 4.54% 웃돈",
+     "url": "https://www.tokenpost.kr/news/insights/453639",
+     "source": "tokenpost.kr",
+     "published": "2026-12-12T08:32:00+09:00",
+     "dup_count": 0,
+     "summary": "SK하이닉스 주식선물의 괴리율은 개장 전 수급 분위기를 가늠하는 지표로 활용된다."
+    }
+   ]
+  },
+  {
+   "title": "러시아 우크라이나 전쟁 동향",
+   "sources": [
+    "topstarnews.net"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299349",
+     "source": "topstarnews.net",
+     "published": "2026-12-12T08:28:00+09:00",
+     "dup_count": 0,
+     "summary": "러시아 우크라이나 전쟁의 연말 휴전이 에너지 공급 정상화로 이어질지 주목된다."
     }
    ]
   }
  ],
  "items": [
   {
-   "title": "'K-DEX 2026' 폐막...K-방산, 수출시장 넓히고 AI동맹 구축",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094191",
-   "source": "shinailbo.co.kr",
-   "published": "2026-12-11T20:42:00+09:00",
-   "dup_count": 0,
-   "summary": "HD현대중공업은 수출 함정용 무인기 공동개발에도 나선다. KAI(한국항공우주산업)는 국내 반도체 전문기업... 사우디아라비아와 아랍에미리트(UAE), 이집트 등에"
-  },
-  {
-   "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지...",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092563",
-   "source": "jnilbo.com",
-   "published": "2026-12-11T20:41:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은 총재가 주요국의 추가 금리 인상에 유연하게 대응하겠다고 밝혔다."
-  },
-  {
-   "title": "비트코인, 사상 첫 10주 연속 하락 위기...트럼프 “연준이 시장 죽이고...",
-   "url": "https://www.wikitree.co.kr/articles/1182550",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-11T20:32:00+09:00",
-   "dup_count": 0,
-   "summary": "비트코인이 10주 연속 하락 위기를 맞은 가운데 AI 관련 불안도 커졌다."
-  },
-  {
-   "title": "'AI 자금난 우려' 코스피 강타...5%대 하락",
-   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261211201617zqJ",
-   "source": "yonhapnewstv.co.kr",
-   "published": "2026-12-11T20:17:00+09:00",
-   "dup_count": 1,
-   "summary": "AI 자금난 우려로 코스피가 5% 넘게 하락하며 5,064로 마감했다."
-  },
-  {
-   "title": "김동철 한전 사장, 대한전기학회 특별공로상 수상...전력산업 위기 극복...",
-   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171734",
-   "source": "ttlnews.com",
-   "published": "2026-12-11T20:16:00+09:00",
-   "dup_count": 0,
-   "summary": "공공기관 경영실적 평가에서도 2년 연속 우수(A) 등급을 획득하며 경영 관리 역량을 공식 입증했다. 인공지능(AI) 데이터센터와 반도체 클러스터 등 첨단산업의 폭"
-  },
-  {
-   "title": "\"삼전닉스 절대 팔지 마라\"...3억 날려본 전문가의 조언",
-   "url": "https://www.newsis.com/view/NISX20261211_0003906114",
-   "source": "newsis.com",
-   "published": "2026-12-11T20:07:00+09:00",
-   "dup_count": 0,
-   "summary": "한 전문가가 주가 하락으로 손실을 본 투자자들에게 삼전닉스를 팔지 말라고 조언했다."
-  },
-  {
-   "title": "최태원 \"주요국 금리 따라가나\" 질문에...신현송 \"기계적 대응 안 해\"",
-   "url": "http://www.joseilbo.com/news/news_read.php?uid=581652&class=1&grp=",
-   "source": "joseilbo.com",
-   "published": "2026-12-11T20:01:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은 총재가 주요국 금리 인상에 기계적으로 대응하지 않겠다고 밝혔다."
-  },
-  {
-   "title": "[더나은미래 경제브리핑] 최태원 “앞으로도 AI 반도체 수요 이상 없을...",
-   "url": "https://futurechosun.com/?p=169464",
-   "source": "futurechosun.com",
-   "published": "2026-12-11T19:42:00+09:00",
-   "dup_count": 3,
-   "summary": "AI 반도체 수요 전망이 긍정적인 가운데 코스피는 5.36% 하락 마감했다."
-  },
-  {
-   "title": "\"이미 왔다\" 머스크도 경고...'자금난 공포' 한국 직격탄",
-   "url": "https://news.jtbc.co.kr/article/NB12332593?influxDiv=NAVER",
-   "source": "news.jtbc.co.kr",
-   "published": "2026-12-11T19:38:00+09:00",
-   "dup_count": 1,
-   "summary": "AI 업계의 자금난 공포가 확산되면서 코스피가 5% 넘게 급락했다."
-  },
-  {
-   "title": "코스피 5% 급락 '검은 금요일'...원·달러 환율 1327.7원으로 상승",
-   "url": "https://www.betanews.net/article/view/beta202612110134",
-   "source": "betanews.net",
-   "published": "2026-12-11T19:34:00+09:00",
+   "title": "[심층분석] ‘코스피 1만’ 기대 꺾은 글로벌 IB... 이들이 눈높이를 낮...",
+   "url": "https://www.mediawatch.kr/news/article.html?no=262115",
+   "source": "mediawatch.kr",
+   "published": "2026-12-12T11:08:00+09:00",
    "dup_count": 2,
-   "summary": "AI 자금 조달 우려 속 코스피가 5% 급락하고 원·달러 환율은 상승했다."
+   "summary": "글로벌 IB들이 AI 인프라 조달 문제와 실적 우려로 코스피 눈높이를 낮췄다."
   },
   {
-   "title": "[기획] 개인 채권투자 확대...은행채·특수채 선호",
-   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669877",
-   "source": "kfenews.co.kr",
-   "published": "2026-12-11T19:34:00+09:00",
+   "title": "중도금 전액 무이자 조건에 견본주택 북새통... 제일건설(주) '제일풍경채...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345821",
+   "source": "ikld.kr",
+   "published": "2026-12-12T11:02:00+09:00",
    "dup_count": 0,
-   "summary": "금리 인상 속 개인의 은행채 및 특수채 등 채권 투자가 확대됐다."
+   "summary": "예금은행 주담대 금리가 연 4.98%로 14년 7개월 만에 최고치를 기록했다."
   },
   {
-   "title": "“내 주식 녹아내린 이유였네”...AI 데이터센터 곳곳서 공사중단",
-   "url": "https://www.mk.co.kr/article/12232318",
+   "title": "우리은행, 연말 중도상환수수료 면제...주담대 금리는 최대 0.36%p 인하",
+   "url": "http://www.segyebiz.com/newsView/20261212502964?OutUrl=naver",
+   "source": "segyebiz.com",
+   "published": "2026-12-12T11:02:00+09:00",
+   "dup_count": 0,
+   "summary": "한국은행에 따르면 10월 예금은행 신규취급액 기준 주담대 금리는 연 4.98%로 전월보다 0.10%포인트 올라 2012년 3월(5.00%) 이후 14년 7개월 만"
+  },
+  {
+   "title": "[주간증시] 금리 고비 넘으니 경기 걱정...코스피 반등 열쇠는 'AI 실적'",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821709",
+   "source": "startuptoday.co.kr",
+   "published": "2026-12-12T11:00:00+09:00",
+   "dup_count": 0,
+   "summary": "코스피 반등의 열쇠로 미 FOMC 소화 이후 주요 AI 기업의 실적이 꼽혔다."
+  },
+  {
+   "title": "‘빚투’가 휩쓸고 간 흔적...올해 신용대출 4조7000억 늘어, 5년 만에 최...",
+   "url": "https://www.mk.co.kr/article/12232550",
    "source": "mk.co.kr",
-   "published": "2026-12-11T19:32:00+09:00",
+   "published": "2026-12-12T10:57:00+09:00",
    "dup_count": 0,
-   "summary": "AI 부채 위기론과 미국 긴축 여파로 코스피가 5%대 하락을 기록했다."
+   "summary": "기준금리 인상 여파로 올해 신용대출이 4조 7000억 원 늘어 5년 만에 최대를 기록했다."
   },
   {
-   "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제...",
-   "url": "https://www.newspim.com/news/view/20261211001067",
-   "source": "newspim.com",
-   "published": "2026-12-11T19:22:00+09:00",
-   "dup_count": 0,
-   "summary": "AI 자금 조달 우려와 연준 긴축 전망에 아시아 증시가 일제히 하락했다."
+   "title": "美 반도체주 반등에 코스피 5000선 지킬까...마이크론·오라클 실적에 쏠...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=357275",
+   "source": "greened.kr",
+   "published": "2026-12-12T10:51:00+09:00",
+   "dup_count": 1,
+   "summary": "미국 반도체주 반등에 힘입어 코스피가 5000선을 지킬지 주목된다."
   },
   {
-   "title": "\"반도체 수출, 거침 없네\"...12월 초순 수출액, 377억 달러 '역대 최대'",
-   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69409",
-   "source": "newsroad.co.kr",
-   "published": "2026-12-11T19:22:00+09:00",
-   "dup_count": 0,
-   "summary": "12월 초순 반도체 수출 호조로 전체 수출액이 역대 최대를 기록했다."
-  },
-  {
-   "title": "최태원 “한국도 금리 올리나” 신현송 “선제적 대응했다”",
-   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/11/Z4KVPY3JKVFTHN35GI74BSAMBQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "source": "biz.chosun.com",
-   "published": "2026-12-11T19:18:00+09:00",
-   "dup_count": 0,
-   "summary": "최태원 회장과 신현송 총재가 한은·대한상의 세미나에서 금리 방향을 논의했다."
-  },
-  {
-   "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 팔고 삼성에스디에스·대덕전...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513549",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-11T19:18:00+09:00",
-   "dup_count": 0,
-   "summary": "기관 투자자가 삼성전자와 SK하이닉스를 매도하고 타 종목을 사들였다."
-  },
-  {
-   "title": "[마켓인]북클로징에도 회사채로 몰린 돈...연초효과 앞당긴 크레딧 강세",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03991766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "source": "edaily.co.kr",
-   "published": "2026-12-11T19:14:00+09:00",
-   "dup_count": 0,
-   "summary": "기준금리 인상 종료 기대 속에서도 연초효과를 앞당긴 크레딧 강세가 나타났다."
-  },
-  {
-   "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513548",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-11T19:14:00+09:00",
-   "dup_count": 0,
-   "summary": "외국인 투자자가 SK하이닉스를 가장 많이 순매도한 것으로 나타났다."
-  },
-  {
-   "title": "코스피 5% 급락 5천 선 턱걸이...미 긴축·AI 투자 불안",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736626&ref=A",
-   "source": "news.kbs.co.kr",
-   "published": "2026-12-11T19:13:00+09:00",
-   "dup_count": 0,
-   "summary": "미 긴축과 AI 투자 불안으로 코스피가 5% 급락해 5천 선을 기록했다."
-  },
-  {
-   "title": "[주간 코스닥 기관] 대한광통신 큐리언트 스피어 제이에스링크 쓸어 담...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513547",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-11T19:12:00+09:00",
-   "dup_count": 0,
-   "summary": "코스닥 기관 투자자가 반도체 및 바이오 관련 주식을 집중 매수했다."
-  },
-  {
-   "title": "올해 외국인 '셀 코리아' 1792억달러...2008년 최대치 5배 넘는 사상 최대",
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190270.html",
-   "source": "news.tvchosun.com",
-   "published": "2026-12-11T19:10:00+09:00",
-   "dup_count": 0,
-   "summary": "올해 외국인의 '셀 코리아' 규모가 사상 최대치를 기록했다."
-  },
-  {
-   "title": "[주간 코스닥 외국인] 알테오젠·하나마이크론 집중 매수...대한광통신...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513546",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-11T19:10:00+09:00",
-   "dup_count": 0,
-   "summary": "외국인 투자자가 코스닥 시장에서 바이오와 반도체 관련 종목을 매수했다."
-  },
-  {
-   "title": "[채권-마감] 30년 금리 9.0bp↓...AI 투자 우려에 채권 매력 부각",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449259",
-   "source": "news.einfomax.co.kr",
-   "published": "2026-12-11T18:56:00+09:00",
-   "dup_count": 0,
-   "summary": "AI 투자 우려로 채권 매력이 부각되며 서울 채권시장이 강세를 보였다."
-  },
-  {
-   "title": "김동철 한전 사장, 전기학회서 '특별공로상' 수상",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434877",
-   "source": "daily.hankooki.com",
-   "published": "2026-12-11T18:48:00+09:00",
-   "dup_count": 0,
-   "summary": "김동철 한전 사장이 전기학회 특별공로상을 받아 전력산업 공로를 인정받았다."
-  },
-  {
-   "title": "코스피, '검은 금요일' 또 덮쳤다...미국발 AI 자금난 우려",
-   "url": "https://magazine.hankyung.com/money/article/202612115275c",
-   "source": "magazine.hankyung.com",
-   "published": "2026-12-11T18:46:00+09:00",
-   "dup_count": 2,
-   "summary": "미국발 AI 자금난 우려로 코스피가 5% 이상 급락하며 검은 금요일을 맞았다."
-  },
-  {
-   "title": "최태원 \"금리 오르냐\" 질문에...신현송 \"호미로 여력 확보\"",
-   "url": "https://www.fnnews.com/news/202612111828211637",
-   "source": "fnnews.com",
-   "published": "2026-12-11T18:45:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은 총재가 선제 대응 덕분에 금리 인상 재량을 확보했다고 밝혔다."
-  },
-  {
-   "title": "[외환-마감] 롱스탑·네고 나오자 상승폭 축소...1,320원대로 복귀",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256",
-   "source": "news.einfomax.co.kr",
-   "published": "2026-12-11T18:42:00+09:00",
-   "dup_count": 3,
-   "summary": "코스피와 코스닥이 급락 마감한 가운데 환율은 1,320원대로 복귀했다."
-  },
-  {
-   "title": "로아앤코그룹 우노머티리얼즈, 305억 원에 TS트릴리온 경영권 인수... 글...",
-   "url": "https://www.nbntv.kr/news/articleView.html?idxno=341280",
-   "source": "nbntv.kr",
-   "published": "2026-12-11T18:38:00+09:00",
-   "dup_count": 0,
-   "summary": "우노머티리얼즈가 TS트릴리온 경영권을 305억 원에 인수하기로 했다."
-  },
-  {
-   "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
-   "url": "https://www.ytn.co.kr/_ln/0102_202612111837511658",
-   "source": "ytn.co.kr",
-   "published": "2026-12-11T18:37:00+09:00",
-   "dup_count": 2,
-   "summary": "외국인이 약 2조7천억 원, 기관이 5천4백억 원어치를 순매도하면서, 5,100선을 내준 코스피는 끝내 회복하지 못하고 장을 마감했습니다. 특히 반도체 대형주의 "
-  },
-  {
-   "title": "신현송 한은 총재 \"집무실에 호미 갖다 놔...선제 대응한 만큼 재량 확보...",
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190259.html",
-   "source": "news.tvchosun.com",
-   "published": "2026-12-11T18:36:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은 총재가 선제적 대응으로 금리 정책의 재량을 확보했다고 강조했다."
-  },
-  {
-   "title": "우노머티리얼즈, TS트릴리온 305억에 인수 추진",
-   "url": "https://dealsite.co.kr/articles/174559",
-   "source": "dealsite.co.kr",
-   "published": "2026-12-11T18:36:00+09:00",
-   "dup_count": 0,
-   "summary": "우노머티리얼즈가 TS트릴리온 인수를 추진하며 사업 다각화에 나선다."
-  },
-  {
-   "title": "짐 크레이머, 연준 금리 인상에 공격적 투자 경고...\"현금 확보 중요\"",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97398",
-   "source": "thefairnews.co.kr",
-   "published": "2026-12-11T18:30:00+09:00",
-   "dup_count": 0,
-   "summary": "짐 크레이머가 연준의 금리 인상에 따른 공격적 투자의 위험성을 경고했다."
-  },
-  {
-   "title": "“너도나도 입더니” 유니클로 역대급 돈방석 앉았다...한국서 올린 연매...",
-   "url": "https://www.sedaily.com/article/20125795?ref=naver",
+   "title": "최태원, AI 산업 성장 해법으로 ‘빠른 실험’·‘AI 시티’ 제시",
+   "url": "https://www.sedaily.com/article/20125890?ref=naver",
    "source": "sedaily.com",
-   "published": "2026-12-11T18:29:00+09:00",
+   "published": "2026-12-12T10:46:00+09:00",
    "dup_count": 0,
-   "summary": "유니클로가 노재팬 운동의 타격을 딛고 한국에서 역대급 실적을 기록했다."
+   "summary": "AI發 신용위기 공포...반도체 쏠림 韓 비상 - 핵심 요약: 11일 코스피가 전 거래일보다 5.36% 급락한 5064.32에 마감했고 삼성전자와 SK하이닉스가 "
   },
   {
-   "title": "한은 총재, 금리 인상 질문에 \"집무실에 호미 마련\"",
-   "url": "https://www.ytn.co.kr/_ln/0102_202612111828435685",
-   "source": "ytn.co.kr",
-   "published": "2026-12-11T18:28:00+09:00",
-   "dup_count": 0,
-   "summary": "신현송 한은 총재가 타국의 금리 인상에 휩쓸리지 않겠다는 뜻을 밝혔다."
+   "title": "美 AI 신용위기 우려에 코스피 5.36% 급락...매도 사이드카 발동",
+   "url": "https://www.sedaily.com/article/20125889?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-12T10:46:00+09:00",
+   "dup_count": 1,
+   "summary": "AI發 신용위기 공포에 반도체 쏠림 韓 경제 비상 - 핵심 요약: 미국 AI 기업의 자금 조달 불안이 신용위기 우려로 확산하며 코스피가 5.36% 급락해 5064"
   },
   {
-   "title": "한은, AI산업 반도체 편중 우려...응용 서비스 경쟁력 강화 필요",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=156753",
-   "source": "ziksir.com",
-   "published": "2026-12-11T18:28:00+09:00",
+   "title": "엔스케일, 690억달러 데이터센터 자금난...핵심 부지 매각 검토",
+   "url": "https://www.sedaily.com/article/20125891?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-12T10:46:00+09:00",
    "dup_count": 0,
-   "summary": "한은이 국내 AI 산업이 반도체에 편중되어 있어 응용 서비스 경쟁력이 필요하다고 지적했다."
+   "summary": "엔스케일의 690억 달러 데이터센터 자금난으로 코스피가 5064선으로 폭락했다."
+  },
+  {
+   "title": "마이크론 LPDDR6 호재에 美 반도체주 '들썩'···삼전·하닉도 온기 이...",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425752",
+   "source": "sisajournal-e.com",
+   "published": "2026-12-12T10:46:00+09:00",
+   "dup_count": 0,
+   "summary": "반도체 업종의 실적 성장 기대감이 유지되는 상황에서 주가가 큰 폭으로 하락한 만큼, 저가 매수세가... 김동원 KB증권 연구원은 \"글로벌 AI 투자는 미국의 첨단"
+  },
+  {
+   "title": "래대팰 시세보다 11억↓...고가 아파트 경매로 ‘갈아타기’ 기회?",
+   "url": "https://www.sedaily.com/article/20125885?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-12T10:45:00+09:00",
+   "dup_count": 1,
+   "summary": "래대팰 시세 하락 등 고가 아파트 경매가 갈아타기 기회로 주목받고 있다."
+  },
+  {
+   "title": "“다시 5000 지지선 시험대”...패닉셀 받아낼 자사주 매입도 끝물",
+   "url": "https://www.sedaily.com/article/20125884?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-12T10:44:00+09:00",
+   "dup_count": 0,
+   "summary": "코스피가 5.36% 급락해 5064.32로 마감하며 5000선 지지선 시험대에 올랐다."
+  },
+  {
+   "title": "\"상장 이후엔?\"...지역과 함께 크는 코스닥 생태계 [경기·인천 코스닥을...",
+   "url": "https://www.kyeonggi.com/article/20261209580390",
+   "source": "kyeonggi.com",
+   "published": "2026-12-12T10:32:00+09:00",
+   "dup_count": 0,
+   "summary": "문 대표는 기술 분야에서 중국의 적극적인 정부 지원과 국내 규제를 지적했다."
+  },
+  {
+   "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
+   "source": "newsian.co.kr",
+   "published": "2026-12-12T10:16:00+09:00",
+   "dup_count": 0,
+   "summary": "전병선 화성산업진흥원장은 반도체와 바이오 등 주력산업 경쟁력 제고에 나선다."
+  },
+  {
+   "title": "하나銀 \"내년 선진국 중 한국 최상위권 성장...환율 하단 1,250원 가능\"",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449294",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-12T10:02:00+09:00",
+   "dup_count": 0,
+   "summary": "하나은행은 내년 한국이 최상위권 성장을 기록하며 환율이 1250원까지 낮아질 수 있다고 봤다."
+  },
+  {
+   "title": "[집중분석] '페트로 달러'에서 '반도체 달러'로...환율 끌어내리는 반도...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=331153",
+   "source": "thepublic.kr",
+   "published": "2026-12-12T09:48:00+09:00",
+   "dup_count": 0,
+   "summary": "한국씨티은행은 경상수지 흑자를 근거로 6~12개월 내 원달러 환율이 1270원까지 하락할 것으로 전망했다."
+  },
+  {
+   "title": "삼성 예고만 했을 뿐인데 '상한가' 대열...벌써 들썩이는 주가",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612120013&t=NN",
+   "source": "wowtv.co.kr",
+   "published": "2026-12-12T09:40:00+09:00",
+   "dup_count": 1,
+   "summary": "삼성의 예고에 관련 주가가 상한가 대열에 합류하며 들썩였다."
+  },
+  {
+   "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449292",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-12T09:40:00+09:00",
+   "dup_count": 0,
+   "summary": "달러-원 틱 차트연합인포맥스 달러-원 환율이 급락한 국제유가와 기술주 반등을 소화하며 1,320원 중반대로 이번 주 거래를 마감했다. 12일 외환시장에서 달러-원"
+  },
+  {
+   "title": "뉴욕증시, 유가 7%대 급락·반도체 급등에 혼조",
+   "url": "https://www.globale.co.kr/news/articleView.html?idxno=42207",
+   "source": "globale.co.kr",
+   "published": "2026-12-12T09:38:00+09:00",
+   "dup_count": 2,
+   "summary": "국내 증시는 지난 금요일 코스피 5,064.32(-5.36%), 코스닥 707.88(-3.53%)로 급락 마감했으나, 미국 시장에서 텍사스 감사 결과가 사업성 있"
+  },
+  {
+   "title": "보안주 동반 약세...인스피언 11%대 하락",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635694",
+   "source": "cbci.co.kr",
+   "published": "2026-12-12T09:36:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피와 코스닥의 급락 여파로 보안주 전반에 동반 약세가 나타났다."
+  },
+  {
+   "title": "금(금값, 금시세) 12월 12일, 18K 14K 등 반등",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635706",
+   "source": "cbci.co.kr",
+   "published": "2026-12-12T09:32:00+09:00",
+   "dup_count": 0,
+   "summary": "뉴욕증시 반발 매수세에 힘입어 국내 금 시세와 18K·14K 금값이 반등했다."
+  },
+  {
+   "title": "[KOL 인덱스] “비트코인 RSI, 2018년 이후 최저” 커뮤니티 주목... 블랙...",
+   "url": "https://www.tokenpost.kr/news/cryptocurrency/453675",
+   "source": "tokenpost.kr",
+   "published": "2026-12-12T09:32:00+09:00",
+   "dup_count": 0,
+   "summary": "미국 증시 전망·사이버보안 이슈도 관심 웰스파고가 S&P 500 지수가 7,400을 웃돌기 전까지 미국 증시 매도세가 이어질 수 있다고 경고했다는 게시물도 주목받"
+  },
+  {
+   "title": "[위클리 PICK 3] 코레일 파업 극적 철회부터 美 'AI 자금난' 영향 코스피...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148214",
+   "source": "opinionnews.co.kr",
+   "published": "2026-12-12T09:20:00+09:00",
+   "dup_count": 1,
+   "summary": "고금리 장기화에 따른 AI 인프라 자금난으로 코스피가 5130선으로 밀려났다."
+  },
+  {
+   "title": "[김이코의 시장분석] 외국인 투자자, 국내 증시 엑소더스...이유는?",
+   "url": "https://www.mediapen.com/news/view/1144363",
+   "source": "mediapen.com",
+   "published": "2026-12-12T09:14:00+09:00",
+   "dup_count": 2,
+   "summary": "외국인 투자자의 이탈과 매도 사이드카 발동으로 코스피가 5064.32로 마감했다."
+  },
+  {
+   "title": "[김대호 진단] 머스크의 경고 \"데이터센터 빨간불\"",
+   "url": "https://www.g-enews.com/view.php?ud=202612120908038108906806b77b_1",
+   "source": "g-enews.com",
+   "published": "2026-12-12T09:14:00+09:00",
+   "dup_count": 0,
+   "summary": "머스크의 데이터센터 경고와 반도체 수출 비중 탓에 코스피가 5.36% 급락했다."
+  },
+  {
+   "title": "[다음주 경제] 11월 고용 성적표 나온다...금통위 의사록도 공개",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352349?division=NAVER",
+   "source": "biz.sbs.co.kr",
+   "published": "2026-12-12T09:08:00+09:00",
+   "dup_count": 1,
+   "summary": "한국은행은 11월 고용 성적표 발표와 금통위 의사록 공개를 앞두고 있다."
+  },
+  {
+   "title": "필라델피아 반도체 지수란? 삼성전자·SK하이닉스 투자자가 주목해야 하...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299378",
+   "source": "topstarnews.net",
+   "published": "2026-12-12T09:02:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피가 5.36% 떨어진 가운데 외국인은 삼성전자와 SK하이닉스를 대거 순매도했다."
+  },
+  {
+   "title": "11월 공모주 수익률 '연중 최저'...코스닥 거래 회복에 투심 살아날까",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433390",
+   "source": "daily.hankooki.com",
+   "published": "2026-12-12T09:00:00+09:00",
+   "dup_count": 0,
+   "summary": "이달에도 다수 기업이 기업공개(IPO)를 준비하는 가운데 코스닥 중소형주 거래대금이 소폭 회복하면서... 옵토닉스는 상장일 51.14% 상승 마감했고, 영광와이케"
+  },
+  {
+   "title": "'천만불 수출의 탑' 수상한 프리시스, 글로벌 시장 경쟁력 강화",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411093",
+   "source": "epnc.co.kr",
+   "published": "2026-12-12T09:00:00+09:00",
+   "dup_count": 0,
+   "summary": "프리시스가 밸브 분야 기술력을 바탕으로 천만불 수출의 탑을 수상했다."
+  },
+  {
+   "title": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과...美 금리 인상·물가...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220111",
+   "source": "srtimes.kr",
+   "published": "2026-12-12T08:50:00+09:00",
+   "dup_count": 0,
+   "summary": "연준의 기준금리 인상으로 한미 금리차가 1.00%포인트로 벌어졌다."
+  },
+  {
+   "title": "[오늘 일본은] 日 5년 방위비 66조3000억엔으로 늘린다...2031년 안보 지출...",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89233",
+   "source": "pointe.co.kr",
+   "published": "2026-12-12T08:46:00+09:00",
+   "dup_count": 1,
+   "summary": "S&P500 지수는 0.28% 오른 7066.17, 나스닥지수는 1.09% 상승한 2만3587.96으로 마감했다. 한국 코스피(KOSPI) 지수는 전 거래일보다 "
+  },
+  {
+   "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조...하이젠알앤엠 20%대 강...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635703",
+   "source": "cbci.co.kr",
+   "published": "2026-12-12T08:44:00+09:00",
+   "dup_count": 1,
+   "summary": "코스피가 5.36% 급락한 가운데 로봇주는 종목별로 희비가 엇갈렸다."
+  },
+  {
+   "title": "[서학개미 레이더] 브로드컴 주가 8.72% 뛴 날, 델은 8.85% 털렸다",
+   "url": "http://coinreaders.com/278142",
+   "source": "coinreaders.com",
+   "published": "2026-12-12T08:44:00+09:00",
+   "dup_count": 0,
+   "summary": "나스닥이 상승 마감한 가운데 미국 10년물 국채 금리와 원달러 환율이 안정세를 보였다."
+  },
+  {
+   "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 4.54% 웃돈",
+   "url": "https://www.tokenpost.kr/news/insights/453639",
+   "source": "tokenpost.kr",
+   "published": "2026-12-12T08:32:00+09:00",
+   "dup_count": 0,
+   "summary": "SK하이닉스 주식선물의 괴리율은 개장 전 수급 분위기를 가늠하는 지표로 활용된다."
+  },
+  {
+   "title": "러시아 우크라이나 전쟁, 연말 휴전이 종전으로 이어질까",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299349",
+   "source": "topstarnews.net",
+   "published": "2026-12-12T08:28:00+09:00",
+   "dup_count": 0,
+   "summary": "러시아 우크라이나 전쟁의 연말 휴전이 에너지 공급 정상화로 이어질지 주목된다."
   }
  ]
 }
