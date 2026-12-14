@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T12:01:25.847958+09:00",
+ "updated_at": "2026-12-14T19:42:23.390249+09:00",
  "breakout": [
   {
    "code": "SWIM",
@@ -250,7 +250,7 @@
    "below200": 189,
    "earn_yld": 46902.9,
    "triggered": true,
-   "why": "임상 실패 리스크와 현금 소진 우려가 반영된 탓."
+   "why": "임상 및 파이프라인 불확실성 반영"
   },
   {
    "code": "DAKT",
@@ -265,22 +265,37 @@
    "below200": 153,
    "earn_yld": 6.4,
    "triggered": true,
-   "why": "상업용 디스플레이 수주 지연과 실적 변동성 확대."
+   "why": "LED 디스플레이 수요 변동성 영향"
   },
   {
    "code": "APTV",
    "name": "Aptiv PLC",
    "universe": "SPX",
    "sector": "Consumer Cyclical",
-   "score": 0.78,
-   "value": 0.874,
-   "turn": 0.665,
+   "score": 0.761,
+   "value": 0.851,
+   "turn": 0.651,
    "fscore": 8,
    "drawdown": 59.8,
    "below200": 200,
    "earn_yld": 11.3,
    "triggered": true,
-   "why": "글로벌 전기차 수요 둔화 및 완성차 생산 감소 영향."
+   "why": "전방 산업 부진과 비용 증가 영향"
+  },
+  {
+   "code": "FSLR",
+   "name": "First Solar, Inc.",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.735,
+   "value": 0.666,
+   "turn": 0.819,
+   "fscore": 8,
+   "drawdown": 54.6,
+   "below200": 163,
+   "earn_yld": 11.4,
+   "triggered": true,
+   "why": "태양광 정책 변화 및 경쟁 심화 영향"
   },
   {
    "code": "KKR",
@@ -295,22 +310,7 @@
    "below200": 199,
    "earn_yld": 352.2,
    "triggered": true,
-   "why": "고금리 지속에 따른 자산 매각 지연과 실적 불확실성."
-  },
-  {
-   "code": "FSLR",
-   "name": "First Solar, Inc.",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.7,
-   "value": 0.62,
-   "turn": 0.797,
-   "fscore": 8,
-   "drawdown": 54.6,
-   "below200": 163,
-   "earn_yld": 11.0,
-   "triggered": true,
-   "why": "재생에너지 공급 과잉 및 정책 불확실성 우려."
+   "why": "금리 변동성 및 대체투자 업황 둔화"
   },
   {
    "code": "WDAY",
@@ -325,7 +325,7 @@
    "below200": 159,
    "earn_yld": 1.9,
    "triggered": true,
-   "why": "기업들의 IT 지출 긴축으로 인한 소프트웨어 성장 둔화."
+   "why": "기업용 소프트웨어 지출 둔화 우려"
   },
   {
    "code": "HUBG",
@@ -340,7 +340,7 @@
    "below200": 112,
    "earn_yld": 12.9,
    "triggered": true,
-   "why": "화물 운송 운임 하락과 물류 다운사이클 장기화."
+   "why": "화물 운송 수요 감소 및 마진 압박"
   },
   {
    "code": "INTU",
@@ -355,22 +355,7 @@
    "below200": 250,
    "earn_yld": 7.2,
    "triggered": true,
-   "why": "중소기업 IT 지출 축소와 세무 소프트웨어 성장 둔화."
-  },
-  {
-   "code": "FISV",
-   "name": "Fiserv, Inc.",
-   "universe": "SPX",
-   "sector": "Unknown",
-   "score": 0.622,
-   "value": 0.756,
-   "turn": 0.458,
-   "fscore": 6,
-   "drawdown": 79.5,
-   "below200": 229,
-   "earn_yld": 10.3,
-   "triggered": true,
-   "why": "핀테크 경쟁 심화와 레거시 결제 사업 성장 둔화."
+   "why": "중소기업 IT 예산 축소 우려 영향"
   },
   {
    "code": "FRSH",
@@ -385,7 +370,7 @@
    "below200": 136,
    "earn_yld": 8.1,
    "triggered": true,
-   "why": "중소기업 IT 예산 축소에 따른 SaaS 매출 성장 둔화."
+   "why": "SaaS 부문 성장 둔화 우려 반영"
   },
   {
    "code": "ZTS",
@@ -400,7 +385,22 @@
    "below200": 252,
    "earn_yld": 8.6,
    "triggered": true,
-   "why": "주요 약물 부작용 우려와 반려동물 헬스케어 지출 둔화."
+   "why": "반려동물 헬스케어 수요 성장 둔화"
+  },
+  {
+   "code": "FISV",
+   "name": "Fiserv, Inc.",
+   "universe": "SPX",
+   "sector": "Unknown",
+   "score": 0.607,
+   "value": 0.729,
+   "turn": 0.458,
+   "fscore": 6,
+   "drawdown": 79.5,
+   "below200": 229,
+   "earn_yld": 10.3,
+   "triggered": true,
+   "why": "핀테크 경쟁 심화 및 실적 우려"
   },
   {
    "code": "WLDN",
@@ -415,7 +415,7 @@
    "below200": 198,
    "earn_yld": 3.3,
    "triggered": true,
-   "why": "공공 인프라 프로젝트 발주 지연 및 예산 집행 불확실성."
+   "why": "에너지 효율화 프로젝트 지연 영향"
   },
   {
    "code": "APOG",
@@ -430,7 +430,7 @@
    "below200": 118,
    "earn_yld": 10.2,
    "triggered": true,
-   "why": "상업용 부동산 착공 감소와 건축 자재 수요 둔화."
+   "why": "상업용 건설 시장 수요 둔화 영향"
   },
   {
    "code": "NKE",
@@ -445,7 +445,7 @@
    "below200": 246,
    "earn_yld": 8.7,
    "triggered": true,
-   "why": "신규 브랜드와의 경쟁 심화 및 중국 시장 매출 부진."
+   "why": "중국 시장 부진 및 브랜드 경쟁 심화"
   },
   {
    "code": "ARM",
@@ -460,7 +460,7 @@
    "below200": 106,
    "earn_yld": 0.6,
    "triggered": true,
-   "why": "높은 밸류에이션 부담과 스마트폰 시장 성장 둔화."
+   "why": "높은 밸류에이션 부담과 성장 둔화"
   },
   {
    "code": "NFLX",
@@ -475,7 +475,7 @@
    "below200": 250,
    "earn_yld": 4.3,
    "triggered": true,
-   "why": "스트리밍 경쟁 심화와 높은 기저로 인한 성장률 둔화."
+   "why": "가입자 성장"
   },
   {
    "code": "WDAY",
@@ -490,7 +490,7 @@
    "below200": 159,
    "earn_yld": 1.9,
    "triggered": true,
-   "why": "기업용 클라우드 지출 둔화 및 거시경제 불확실성."
+   "why": ""
   },
   {
    "code": "INTU",
@@ -505,7 +505,7 @@
    "below200": 250,
    "earn_yld": 7.2,
    "triggered": true,
-   "why": "소비자 및 중소기업 경기 둔화로 인한 제품 수요 감소."
+   "why": ""
   },
   {
    "code": "PODD",
@@ -520,7 +520,7 @@
    "below200": 252,
    "earn_yld": 4.2,
    "triggered": true,
-   "why": "비만치료제 확산에 따른 인슐린 기기 수요 감소 우려."
+   "why": ""
   },
   {
    "code": "ROAD",
@@ -535,7 +535,7 @@
    "below200": 144,
    "earn_yld": 2.7,
    "triggered": true,
-   "why": "도로 포장 원자재가 상승 및 인프라 프로젝트 지연 리스크."
+   "why": ""
   }
  ],
  "funnel": {
@@ -546,9 +546,9 @@
    "오늘 52주 신고가": 0
   },
   "R2K": {
-   "Russell2000 전체": 1948,
-   "가격 데이터 확보": 1938,
-   "히스토리 900일 이상": 1747,
+   "Russell2000 전체": 2007,
+   "가격 데이터 확보": 1997,
+   "히스토리 900일 이상": 1768,
    "오늘 52주 신고가": 21,
    "거래정지/저유동성 제외": -5,
    "유효 신고가": 16,
@@ -589,39 +589,39 @@
  "rejects": [
   [
    "not_drawn_down_enough",
-   1481
+   1488
   ],
   [
    "price_too_low",
-   211
-  ],
-  [
-   "not_neglected_long_enough",
-   185
+   200
   ],
   [
    "illiquid",
-   181
+   196
+  ],
+  [
+   "not_neglected_long_enough",
+   189
   ],
   [
    "fundamentals_unavailable",
-   143
+   141
   ],
   [
    "no_price_history",
-   73
+   104
   ],
   [
    "dilution",
-   44
+   46
   ],
   [
    "already_recovered",
-   21
+   25
   ],
   [
    "mcap_too_small",
-   13
+   15
   ],
   [
    "liquidity",
@@ -636,6 +636,10 @@
    12
   ],
   [
+   "interest_coverage",
+   10
+  ],
+  [
    "interest_coverage|dilution",
    9
   ],
@@ -644,12 +648,8 @@
    8
   ],
   [
-   "interest_coverage",
-   8
-  ],
-  [
    "interest_coverage|leverage|structural_decline",
-   8
+   7
   ],
   [
    "interest_coverage|leverage|dilution",
@@ -657,7 +657,7 @@
   ],
   [
    "interest_coverage|structural_decline",
-   4
+   5
   ],
   [
    "leverage|liquidity",
@@ -684,11 +684,19 @@
    2
   ],
   [
-   "leverage|dilution",
+   "leverage|structural_decline",
+   2
+  ],
+  [
+   "interest_coverage|liquidity|negative_equity|dilution|structural_decline",
    2
   ],
   [
    "interest_coverage|negative_equity",
+   2
+  ],
+  [
+   "leverage|dilution",
    2
   ],
   [
@@ -700,7 +708,11 @@
    2
   ],
   [
-   "interest_coverage|liquidity|dilution",
+   "interest_coverage|leverage|liquidity|negative_equity",
+   1
+  ],
+  [
+   "interest_coverage|leverage|liquidity|structural_decline",
    1
   ],
   [
@@ -708,19 +720,7 @@
    1
   ],
   [
-   "interest_coverage|leverage|liquidity|negative_equity",
-   1
-  ],
-  [
-   "interest_coverage|liquidity|negative_equity|dilution|structural_decline",
-   1
-  ],
-  [
    "interest_coverage|negative_equity|structural_decline",
-   1
-  ],
-  [
-   "leverage|structural_decline",
    1
   ],
   [
@@ -741,14 +741,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-11-21",
-   "highs": 15,
-   "gate3": 0,
-   "buyable": 0,
-   "dv_candidates": 20,
-   "dv_triggered": 20
-  },
   {
    "date": "2026-11-22",
    "highs": 9,
@@ -895,6 +887,14 @@
   },
   {
    "date": "2026-12-12",
+   "highs": 18,
+   "gate3": 0,
+   "buyable": 0,
+   "dv_candidates": 20,
+   "dv_triggered": 20
+  },
+  {
+   "date": "2026-12-14",
    "highs": 18,
    "gate3": 0,
    "buyable": 0,
