@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "accession": "0001628280-26-079107",
+   "ticker": "NEWT",
+   "company": "NewtekOne, Inc.",
+   "cik": "0001587987",
+   "accepted_et": "2026-12-15 11:08",
+   "date_et": "2026-12-15",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+   "react_status": "대기",
+   "sic": "6021",
+   "industry": "National Commercial Banks",
+   "sector": "금융",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001193125-26-496716",
+   "ticker": "VNCE",
+   "company": "VINCE HOLDING CORP.",
+   "cik": "0001579157",
+   "accepted_et": "2026-12-15 07:01",
+   "date_et": "2026-12-15",
+   "session": "장전",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/0001193125-26-496716-index.htm",
+   "react_status": "대기",
+   "sic": "5600",
+   "industry": "Retail-Apparel & Accessory Stores",
+   "sector": "경기소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 98.153,
+    "revenue_prior": 85.126,
+    "eps_gaap": 0.3,
+    "eps_gaap_prior": 0.21,
+    "eps_adj": 0.48,
+    "eps_adj_prior": null,
+    "period": "Q3 FY2026",
+    "guidance": "상향",
+    "summary": "OVO 인수 효과와 매출 증가로 순이익이 늘고 연간 가이던스를 상향했습니다.",
+    "revenue_yoy": 15.3
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1579157/000119312526496716/vnce-ex99_1.htm"
+  },
+  {
+   "accession": "0001628280-26-079042",
+   "ticker": "CSBR",
+   "company": "CHAMPIONS ONCOLOGY, INC.",
+   "cik": "0000771856",
+   "accepted_et": "2026-12-14 18:49",
+   "date_et": "2026-12-14",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/0001628280-26-079042-index.htm",
+   "react_status": "대기",
+   "sic": "2836",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "sector": "헬스케어",
+   "num_tries": 1
+  },
+  {
    "accession": "0001683168-26-009512",
    "ticker": "CIIT",
    "company": "Tianci International, Inc.",
@@ -41,7 +99,7 @@
    "sic": "6021",
    "industry": "National Commercial Banks",
    "sector": "금융",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0001104659-26-136967",
@@ -224,7 +282,20 @@
    "sic": "3841",
    "industry": "Surgical & Medical Instruments & Apparatus",
    "sector": "헬스케어",
-   "num_tries": 1
+   "num_tries": 2,
+   "numbers": {
+    "revenue": 33.841,
+    "revenue_prior": 22.565,
+    "eps_gaap": -0.6,
+    "eps_gaap_prior": -0.64,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q2 FY2027",
+    "guidance": "상향",
+    "summary": "매출이 50% 증가하고 총이익률이 개선되었으나 순손실은 확대되었다.",
+    "revenue_yoy": 50.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm"
   },
   {
    "accession": "0001493152-26-056663",
@@ -267,7 +338,7 @@
    "sic": "2221",
    "industry": "Broadwoven Fabric Mills, Man Made Fiber & Silk",
    "sector": "경기소비재",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0001206774-26-000636",
@@ -287,7 +358,7 @@
    "sic": "6512",
    "industry": "Opeators of  Nonresidential Buildings",
    "sector": "부동산",
-   "num_tries": 1
+   "num_tries": 2
   },
   {
    "accession": "0001193125-26-495297",
@@ -95226,5 +95297,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-15T15:14:03.657816+09:00"
+ "updated_at": "2026-12-16T01:16:01.539656+09:00"
 }
