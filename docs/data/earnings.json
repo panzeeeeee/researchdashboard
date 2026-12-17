@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "accession": "0001628280-26-079770",
+   "ticker": "LEN",
+   "company": "LENNAR CORP /NEW/",
+   "cik": "0000920760",
+   "accepted_et": "2026-12-16 16:34",
+   "date_et": "2026-12-16",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/0001628280-26-079770-index.htm",
+   "react_status": "대기",
+   "sic": "1520",
+   "industry": "General Bldg Contractors - Residential Bldgs",
+   "sector": "산업재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 7646.0,
+    "revenue_prior": 9368.0,
+    "eps_gaap": 0.06,
+    "eps_gaap_prior": 1.93,
+    "eps_adj": 0.79,
+    "eps_adj_prior": 2.03,
+    "period": "Q4 FY2026",
+    "guidance": "첫 제시",
+    "summary": "주택 수요 약화와 인도 비용 증가로 실적이 부진했으나, 원가 절감과 견조한 재무구조를 유지했다.",
+    "revenue_yoy": -18.4
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+  },
+  {
+   "accession": "0001493152-26-057038",
+   "ticker": "OPXS",
+   "company": "Optex Systems Holdings Inc",
+   "cik": "0001397016",
+   "accepted_et": "2026-12-16 16:28",
+   "date_et": "2026-12-16",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/0001493152-26-057038-index.htm",
+   "react_status": "대기",
+   "sic": "3827",
+   "industry": "Optical Instruments & Lenses",
+   "sector": "산업재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 44486.0,
+    "revenue_prior": 41337.0,
+    "eps_gaap": 0.82,
+    "eps_gaap_prior": 0.74,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "FY2026",
+    "guidance": "없음",
+    "summary": "매출과 순이익이 증가했으나 수주잔고 감소로 향후 매출 감소가 예상됨.",
+    "revenue_yoy": 7.6
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm"
+  },
+  {
+   "accession": "0000066382-26-000180",
+   "ticker": "MLKN",
+   "company": "MILLERKNOLL, INC.",
+   "cik": "0000066382",
+   "accepted_et": "2026-12-16 16:06",
+   "date_et": "2026-12-16",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/0000066382-26-000180-index.htm",
+   "react_status": "대기",
+   "sic": "2520",
+   "industry": "Office Furniture",
+   "sector": "경기소비재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 940.1,
+    "revenue_prior": 955.2,
+    "eps_gaap": 0.3,
+    "eps_gaap_prior": 0.35,
+    "eps_adj": 0.43,
+    "eps_adj_prior": 0.43,
+    "period": "Q2 FY2027",
+    "guidance": "하향",
+    "summary": "비용 통제로 조정 EPS는 선방했으나, 거시경제 불확실성으로 매출은 감소했다.",
+    "revenue_yoy": -1.6
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+  },
+  {
    "accession": "0000737758-26-000064",
    "ticker": "TTC",
    "company": "TORO CO",
@@ -9,7 +93,7 @@
    "date_et": "2026-12-16",
    "session": "장전",
    "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3524",
    "industry": "Lawn & Garden Tractors & Home Lawn & Gardens Equip",
    "sector": "산업재",
@@ -26,7 +110,12 @@
     "summary": "생산성 개선과 판가 인상으로 매출과 이익이 성장했으나 원자재 및 운송비 부담은 지속됐다.",
     "revenue_yoy": 9.1
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
+   "react_pct": -3.4,
+   "spy_pct": 1.1,
+   "rel_pct": -4.5,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001628280-26-079456",
@@ -37,7 +126,7 @@
    "date_et": "2026-12-16",
    "session": "장전",
    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3672",
    "industry": "Printed Circuit Boards",
    "sector": "IT",
@@ -54,7 +143,12 @@
     "summary": "AI 수요 확대와 전반적 성장세로 매출과 순익이 급증했고 연간 가이던스를 상향함.",
     "revenue_yoy": 51.1
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+   "react_pct": 21.0,
+   "spy_pct": 1.1,
+   "rel_pct": 19.9,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001493152-26-056957",
@@ -65,7 +159,7 @@
    "date_et": "2026-12-16",
    "session": "장전",
    "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/0001493152-26-056957-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "7374",
    "industry": "Services-Computer Processing & Data Preparation",
    "sector": "IT",
@@ -82,7 +176,12 @@
     "summary": "총이익과 프로젝트 매출은 증가했으나 매출 감소와 순손실 확대가 발생했다.",
     "revenue_yoy": -10.1
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
+   "react_pct": 0.0,
+   "spy_pct": 1.1,
+   "rel_pct": -1.1,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001193125-26-498453",
@@ -93,7 +192,7 @@
    "date_et": "2026-12-16",
    "session": "장전",
    "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "7340",
    "industry": "Services-To Dwellings & Other Buildings",
    "sector": "산업재",
@@ -110,7 +209,12 @@
     "summary": "매출과 조정 순이익이 증가했으나 일부 부문은 감소했다.",
     "revenue_yoy": 5.8
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
+   "react_pct": -2.5,
+   "spy_pct": 1.1,
+   "rel_pct": -3.6,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0000046619-26-000023",
@@ -121,7 +225,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3724",
    "industry": "Aircraft Engines & Engine Parts",
    "sector": "산업재",
@@ -138,7 +242,12 @@
     "summary": "모든 사업부의 강력한 유기적 성장에 힘입어 매출과 순이익이 사상 최고치를 기록했습니다.",
     "revenue_yoy": 20.6
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+   "react_pct": -5.9,
+   "spy_pct": 1.1,
+   "rel_pct": -7.0,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001171843-26-008070",
@@ -149,7 +258,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
    "sector": "헬스케어",
@@ -166,7 +275,12 @@
     "summary": "연구개발 및 일반관리비 증가로 순손실이 확대되었습니다.",
     "revenue_yoy": null
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
+   "react_pct": -0.5,
+   "spy_pct": 1.1,
+   "rel_pct": -1.6,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0000072331-26-000085",
@@ -177,7 +291,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3569",
    "industry": "General Industrial Machinery & Equipment, NEC",
    "sector": "산업재",
@@ -194,7 +308,12 @@
     "summary": "매출과 조정 EPS 모두 전년 동기 대비 증가하며 역대 최고 분기 실적을 기록했다.",
     "revenue_yoy": 12.8
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+   "react_pct": 2.0,
+   "spy_pct": 1.1,
+   "rel_pct": 0.9,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001193125-26-497549",
@@ -205,7 +324,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3310",
    "industry": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
    "sector": "소재",
@@ -222,7 +341,12 @@
     "summary": "인수합병과 유기적 성장에 힘입어 매출과 이익이 모두 증가했으나 영업현금흐름은 감소함.",
     "revenue_yoy": 16.4
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+   "react_pct": 19.6,
+   "spy_pct": 1.1,
+   "rel_pct": 18.5,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001482541-26-000098",
@@ -233,7 +357,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "6199",
    "industry": "Finance Services",
    "sector": "금융",
@@ -250,7 +374,12 @@
     "summary": "디지털 자산 미실현 이익으로 순이익이 증가했으나 소폭의 매출 감소가 있었다.",
     "revenue_yoy": -1.4
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+   "react_pct": 9.8,
+   "spy_pct": 1.1,
+   "rel_pct": 8.7,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001193125-26-497524",
@@ -261,7 +390,7 @@
    "date_et": "2026-12-15",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "3651",
    "industry": "Household Audio & Video Equipment",
    "sector": "경기소비재",
@@ -278,7 +407,12 @@
     "summary": "매출과 마진이 증가하여 순이익과 영업이익이 흑자 전환했습니다.",
     "revenue_yoy": 25.6
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+   "react_pct": -9.6,
+   "spy_pct": 1.1,
+   "rel_pct": -10.7,
+   "react_from": "2026-12-15",
+   "react_to": "2026-12-16"
   },
   {
    "accession": "0001628280-26-079107",
@@ -95655,5 +95789,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-17T04:18:13.534362+09:00"
+ "updated_at": "2026-12-17T11:44:20.097404+09:00"
 }
