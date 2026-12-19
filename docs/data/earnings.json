@@ -1,6 +1,124 @@
 {
  "items": [
   {
+   "accession": "0001193125-26-503413",
+   "ticker": "SLTE",
+   "company": "Fulcrum Therapeutics, Inc.",
+   "cik": "0001680581",
+   "accepted_et": "2026-12-18 17:08",
+   "date_et": "2026-12-18",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm",
+   "react_status": "대기",
+   "sic": "2834",
+   "industry": "Pharmaceutical Preparations",
+   "sector": "헬스케어",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001104659-26-139197",
+   "ticker": "CSPI",
+   "company": "CSP INC /MA/",
+   "cik": "0000356037",
+   "accepted_et": "2026-12-18 17:06",
+   "date_et": "2026-12-18",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
+   "react_status": "대기",
+   "sic": "7373",
+   "industry": "Services-Computer Integrated Systems Design",
+   "sector": "IT",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 14.8,
+    "revenue_prior": 14.5,
+    "eps_gaap": -0.75,
+    "eps_gaap_prior": -0.02,
+    "eps_adj": -0.02,
+    "eps_adj_prior": null,
+    "period": "Q4 FY2026",
+    "guidance": "없음",
+    "summary": "기술 솔루션 수주와 AZT PROTECT는 성장했으나 하드웨어 지연과 비현금 비용으로 순손실이 확대됨.",
+    "revenue_yoy": 2.1
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm"
+  },
+  {
+   "accession": "0001104659-26-139116",
+   "ticker": "PVL",
+   "company": "Permianville Royalty Trust",
+   "cik": "0001520048",
+   "accepted_et": "2026-12-18 16:05",
+   "date_et": "2026-12-18",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520048/000110465926139116/0001104659-26-139116-index.htm",
+   "react_status": "대기",
+   "sic": "1311",
+   "industry": "Crude Petroleum & Natural Gas",
+   "sector": "에너지",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001104659-26-139113",
+   "ticker": "MTR",
+   "company": "MESA ROYALTY TRUST/TX",
+   "cik": "0000313364",
+   "accepted_et": "2026-12-18 16:05",
+   "date_et": "2026-12-18",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/0001104659-26-139113-index.htm",
+   "react_status": "대기",
+   "sic": "6792",
+   "industry": "Oil Royalty Traders",
+   "sector": "금융",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001193125-26-502649",
+   "ticker": "CRT",
+   "company": "CROSS TIMBERS ROYALTY TRUST",
+   "cik": "0000881787",
+   "accepted_et": "2026-12-18 11:41",
+   "date_et": "2026-12-18",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+   "react_status": "대기",
+   "sic": "6792",
+   "industry": "Oil Royalty Traders",
+   "sector": "금융",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001193125-26-502578",
+   "ticker": "PRT",
+   "company": "PermRock Royalty Trust",
+   "cik": "0001724009",
+   "accepted_et": "2026-12-18 11:12",
+   "date_et": "2026-12-18",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+   "react_status": "대기",
+   "sic": "1311",
+   "industry": "Crude Petroleum & Natural Gas",
+   "sector": "에너지",
+   "num_tries": 1
+  },
+  {
+   "accession": "0001193125-26-502461",
+   "ticker": "SJT",
+   "company": "SAN JUAN BASIN ROYALTY TRUST",
+   "cik": "0000319655",
+   "accepted_et": "2026-12-18 10:56",
+   "date_et": "2026-12-18",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+   "react_status": "대기",
+   "sic": "6792",
+   "industry": "Oil Royalty Traders",
+   "sector": "금융",
+   "num_tries": 1
+  },
+  {
    "accession": "0000815097-26-000121",
    "ticker": "CCL",
    "company": "Carnival Corp Ltd.",
@@ -41,7 +159,20 @@
    "sic": "3716",
    "industry": "Motor Homes",
    "sector": "경기소비재",
-   "num_tries": 1
+   "num_tries": 2,
+   "numbers": {
+    "revenue": 633.1,
+    "revenue_prior": 702.7,
+    "eps_gaap": -0.22,
+    "eps_gaap_prior": 0.19,
+    "eps_adj": 0.22,
+    "eps_adj_prior": 0.38,
+    "period": "Q1 FY2027",
+    "guidance": "유지",
+    "summary": "해양 부문이 성장했으나 소매 수요 약화로 매출이 감소하고 순손실을 기록했다.",
+    "revenue_yoy": -9.9
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026080245/exh991earningsrelease-q120.htm"
   },
   {
    "accession": "0000940944-26-000079",
@@ -96467,5 +96598,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-19T00:41:30.832741+09:00"
+ "updated_at": "2026-12-19T10:34:08.019668+09:00"
 }
