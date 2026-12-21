@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T11:40:31.694676+09:00",
+ "updated_at": "2026-12-21T10:54:35.050029+09:00",
  "stocks": [
   {
    "ticker": "GOOGL",
@@ -82,14 +82,6 @@
    "short_chg": 31.6,
    "insider_recent": [
     {
-     "insider": "STANTON JOHN W.",
-     "position": "Director",
-     "text": "Stock Award(Grant) at price 0.00 per share.",
-     "shares": 137,
-     "value": 0,
-     "date": "2026-12-07 00:00:00"
-    },
-    {
      "insider": "LIST-STOLL TERI L.",
      "position": "Director",
      "text": "Stock Award(Grant) at price 0.00 per share.",
@@ -99,6 +91,14 @@
     },
     {
      "insider": "SCHARF CHARLES W",
+     "position": "Director",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 137,
+     "value": 0,
+     "date": "2026-12-07 00:00:00"
+    },
+    {
+     "insider": "STANTON JOHN W.",
      "position": "Director",
      "text": "Stock Award(Grant) at price 0.00 per share.",
      "shares": 137,
@@ -244,22 +244,6 @@
      "date": "2026-11-24 00:00:00"
     },
     {
-     "insider": "OLSAVSKY BRIAN T.",
-     "position": "Chief Financial Officer",
-     "text": "Sale at price 260.00 per share.",
-     "shares": 6172,
-     "value": 1604720.0,
-     "date": "2026-11-23 00:00:00"
-    },
-    {
-     "insider": "GARMAN MATTHEW S",
-     "position": "Officer",
-     "text": "Sale at price 252.72 - 260.68 per share.",
-     "shares": 14541,
-     "value": 3729332.0,
-     "date": "2026-11-23 00:00:00"
-    },
-    {
      "insider": "HERRINGTON DOUGLAS J",
      "position": "Officer",
      "text": "Sale at price 252.04 - 260.47 per share.",
@@ -268,11 +252,11 @@
      "date": "2026-11-23 00:00:00"
     },
     {
-     "insider": "JASSY ANDREW R.",
-     "position": "Chief Executive Officer",
-     "text": "Sale at price 251.54 - 260.03 per share.",
-     "shares": 20000,
-     "value": 5126831.0,
+     "insider": "GARMAN MATTHEW S",
+     "position": "Officer",
+     "text": "Sale at price 252.72 - 260.68 per share.",
+     "shares": 14541,
+     "value": 3729332.0,
      "date": "2026-11-23 00:00:00"
     },
     {
@@ -286,8 +270,24 @@
     {
      "insider": "OLSAVSKY BRIAN T.",
      "position": "Chief Financial Officer",
+     "text": "Sale at price 260.00 per share.",
+     "shares": 6172,
+     "value": 1604720.0,
+     "date": "2026-11-23 00:00:00"
+    },
+    {
+     "insider": "JASSY ANDREW R.",
+     "position": "Chief Executive Officer",
+     "text": "Sale at price 251.54 - 260.03 per share.",
+     "shares": 20000,
+     "value": 5126831.0,
+     "date": "2026-11-23 00:00:00"
+    },
+    {
+     "insider": "HERRINGTON DOUGLAS J",
+     "position": "Officer",
      "text": "",
-     "shares": 15430,
+     "shares": 15905,
      "value": null,
      "date": "2026-11-20 00:00:00"
     }
@@ -295,7 +295,7 @@
   },
   {
    "ticker": "CRM",
-   "inst_pct": 86.8,
+   "inst_pct": 86.9,
    "shares_short": 22535240,
    "short_pct_float": 3.29,
    "short_chg": -14.1,
@@ -311,18 +311,26 @@
     {
      "insider": "HARRIS G PARKER",
      "position": "Officer and Director",
+     "text": "Sale at price 181.33 - 186.00 per share.",
+     "shares": 138725,
+     "value": 25377259.0,
+     "date": "2026-12-08 00:00:00"
+    },
+    {
+     "insider": "HARRIS G PARKER",
+     "position": "Officer and Director",
      "text": "Conversion of Exercise of derivative security at price 154.14 per share.",
      "shares": 138725,
      "value": 21383072.0,
      "date": "2026-12-08 00:00:00"
     },
     {
-     "insider": "HARRIS G PARKER",
-     "position": "Officer and Director",
-     "text": "Sale at price 181.33 - 186.00 per share.",
-     "shares": 138725,
-     "value": 25377259.0,
-     "date": "2026-12-08 00:00:00"
+     "insider": "NILES SABASTIAN",
+     "position": "President",
+     "text": "",
+     "shares": 1663,
+     "value": null,
+     "date": "2026-11-20 00:00:00"
     },
     {
      "insider": "MILANO MIGUEL",
@@ -341,15 +349,7 @@
      "date": "2026-11-20 00:00:00"
     },
     {
-     "insider": "NILES SABASTIAN",
-     "position": "President",
-     "text": "",
-     "shares": 1663,
-     "value": null,
-     "date": "2026-11-20 00:00:00"
-    },
-    {
-     "insider": "CONWAY CRAIG",
+     "insider": "CHANG AMY L",
      "position": "Director",
      "text": "",
      "shares": 441,
@@ -357,7 +357,7 @@
      "date": "2026-11-20 00:00:00"
     },
     {
-     "insider": "KROES NEELIE",
+     "insider": "SACHIN J. MEHRA",
      "position": "Director",
      "text": "",
      "shares": 441,
@@ -422,23 +422,23 @@
      "date": "2026-09-09 00:00:00"
     },
     {
+     "insider": "HENRY MARIA G",
+     "position": "Director",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 5047,
+     "value": 0.0,
+     "date": "2026-09-08 00:00:00"
+    },
+    {
+     "insider": "PELUSO MICHELLE A",
+     "position": "Director",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 5047,
+     "value": 0.0,
+     "date": "2026-09-08 00:00:00"
+    },
+    {
      "insider": "COOK TIMOTHY D",
-     "position": "Director",
-     "text": "Stock Award(Grant) at price 0.00 per share.",
-     "shares": 5047,
-     "value": 0.0,
-     "date": "2026-09-08 00:00:00"
-    },
-    {
-     "insider": "HENRY PETER B",
-     "position": "Director",
-     "text": "Stock Award(Grant) at price 0.00 per share.",
-     "shares": 5047,
-     "value": 0.0,
-     "date": "2026-09-08 00:00:00"
-    },
-    {
-     "insider": "SWAN ROBERT HOLMES",
      "position": "Director",
      "text": "Stock Award(Grant) at price 0.00 per share.",
      "shares": 5047,
@@ -526,7 +526,72 @@
    "shares_short": 162031793,
    "short_pct_float": 2.84,
    "short_chg": 20.5,
-   "insider_recent": []
+   "insider_recent": [
+    {
+     "insider": "BOURLA ALBERT",
+     "position": "Chief Executive Officer",
+     "text": "Purchase at price 26.34 per share.",
+     "shares": 38000,
+     "value": 1000920,
+     "date": "2026-08-12 00:00:00"
+    },
+    {
+     "insider": "DAMICO JENNIFER B.",
+     "position": "Officer",
+     "text": "Sale at price 25.40 per share.",
+     "shares": 3278,
+     "value": 83261,
+     "date": "2026-08-05 00:00:00"
+    },
+    {
+     "insider": "BUCKLEY MORTIMER J.",
+     "position": "Director",
+     "text": "Purchase at price 25.52 per share.",
+     "shares": 37632,
+     "value": 960369,
+     "date": "2026-08-05 00:00:00"
+    },
+    {
+     "insider": "BLAYLOCK RONALD E",
+     "position": "Director",
+     "text": "Purchase at price 25.46 per share.",
+     "shares": 39231,
+     "value": 998821,
+     "date": "2026-08-05 00:00:00"
+    },
+    {
+     "insider": "DAMICO JENNIFER B.",
+     "position": "Officer",
+     "text": "Sale at price 25.70 per share.",
+     "shares": 2000,
+     "value": 51400,
+     "date": "2026-06-09 00:00:00"
+    },
+    {
+     "insider": "DAMICO JENNIFER B.",
+     "position": "Officer",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 21719,
+     "value": 0,
+     "date": "2026-03-03 00:00:00"
+    },
+    {
+     "insider": "DAMICO JENNIFER B.",
+     "position": "Officer",
+     "text": "Conversion of Exercise of derivative security at price 33.82 per share.",
+     "shares": 17558,
+     "value": 593812,
+     "date": "2026-02-25 00:00:00"
+    },
+    {
+     "insider": "SAHNI PAYAL",
+     "position": "Officer",
+     "text": "Conversion of Exercise of derivative security at price 33.82 per share.",
+     "shares": 56888,
+     "value": 1923952,
+     "date": "2026-02-25 00:00:00"
+    }
+   ]
   },
   {
    "ticker": "CPNG",
@@ -576,23 +641,23 @@
      "date": "2026-06-11 00:00:00"
     },
     {
-     "insider": "MEHTA NEIL",
-     "position": "Director",
-     "text": "Stock Award(Grant) at price 0.00 per share.",
-     "shares": 17391,
-     "value": 0,
-     "date": "2026-06-11 00:00:00"
-    },
-    {
-     "insider": "TOUBASSY AMBEREEN",
-     "position": "Director",
-     "text": "Stock Award(Grant) at price 0.00 per share.",
-     "shares": 19565,
-     "value": 0,
-     "date": "2026-06-11 00:00:00"
-    },
-    {
      "insider": "SHARMA ASHA RANI",
+     "position": "Director",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 17971,
+     "value": 0,
+     "date": "2026-06-11 00:00:00"
+    },
+    {
+     "insider": "SUN BENJAMIN",
+     "position": "Director",
+     "text": "Stock Award(Grant) at price 0.00 per share.",
+     "shares": 19275,
+     "value": 0,
+     "date": "2026-06-11 00:00:00"
+    },
+    {
+     "insider": "FRANCESCHI PEDRO",
      "position": "Director",
      "text": "Stock Award(Grant) at price 0.00 per share.",
      "shares": 17971,
