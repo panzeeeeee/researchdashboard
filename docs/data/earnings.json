@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "accession": "0001437749-26-040490",
+   "ticker": "OCC",
+   "company": "OPTICAL CABLE CORP",
+   "cik": "0001000230",
+   "accepted_et": "2026-12-21 17:17",
+   "date_et": "2026-12-21",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm",
+   "react_status": "대기",
+   "sic": "3357",
+   "industry": "Drawing & Insulating of  Nonferrous Wire",
+   "sector": "소재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 27.1,
+    "revenue_prior": 19.8,
+    "eps_gaap": 0.35,
+    "eps_gaap_prior": 0.01,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q4 FY2026",
+    "guidance": "없음",
+    "summary": "데이터센터 등 전방 수요 호조로 매출과 순익이 급증했으나 판관비가 증가했다.",
+    "revenue_yoy": 36.9
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/ex_1060514.htm"
+  },
+  {
+   "accession": "0001730463-26-000156",
+   "ticker": "AUTL",
+   "company": "Autolus Therapeutics plc",
+   "cik": "0001730463",
+   "accepted_et": "2026-12-21 16:09",
+   "date_et": "2026-12-21",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000156/0001730463-26-000156-index.htm",
+   "react_status": "대기",
+   "sic": "2836",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "sector": "헬스케어",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 160.0,
+    "revenue_prior": null,
+    "eps_gaap": null,
+    "eps_gaap_prior": null,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "FY2026",
+    "guidance": "상향",
+    "summary": "연간 오카칠 잠정 매출이 기존 전망치를 웃돌았으나 세부 손익은 공개되지 않았다.",
+    "revenue_yoy": null
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000156/autl-20261221.htm"
+  },
+  {
+   "accession": "0001437749-26-040448",
+   "ticker": "RFIL",
+   "company": "R F INDUSTRIES LTD",
+   "cik": "0000740664",
+   "accepted_et": "2026-12-21 16:08",
+   "date_et": "2026-12-21",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm",
+   "react_status": "대기",
+   "sic": "3678",
+   "industry": "Electronic Connectors",
+   "sector": "IT",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 24.896,
+    "revenue_prior": 22.686,
+    "eps_gaap": 0.46,
+    "eps_gaap_prior": 0.02,
+    "eps_adj": 0.2,
+    "eps_adj_prior": 0.2,
+    "period": "Q4 FY2026",
+    "guidance": "없음",
+    "summary": "역대 최고 분기 매출과 영업이익이 증가했으나 매출총이익률은 하락했다.",
+    "revenue_yoy": 9.7
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
+  },
+  {
    "accession": "0001193125-26-504523",
    "ticker": "EBF",
    "company": "ENNIS, INC.",
@@ -9,7 +93,7 @@
    "date_et": "2026-12-21",
    "session": "장중",
    "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "2761",
    "industry": "Manifold Business Forms",
    "sector": "커뮤니케이션",
@@ -26,7 +110,12 @@
     "summary": "매출은 소폭 감소하고 비용 증가로 순이익이 줄었으나 현금흐름과 재무구조는 건실하다.",
     "revenue_yoy": -0.1
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm",
+   "react_pct": 0.0,
+   "spy_pct": 0.6,
+   "rel_pct": -0.6,
+   "react_from": "2026-12-18",
+   "react_to": "2026-12-21"
   },
   {
    "accession": "0001193125-26-503413",
@@ -37,11 +126,16 @@
    "date_et": "2026-12-18",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "2834",
    "industry": "Pharmaceutical Preparations",
    "sector": "헬스케어",
-   "num_tries": 2
+   "num_tries": 2,
+   "react_pct": -16.9,
+   "spy_pct": 0.6,
+   "rel_pct": -17.5,
+   "react_from": "2026-12-18",
+   "react_to": "2026-12-21"
   },
   {
    "accession": "0001104659-26-139197",
@@ -52,7 +146,7 @@
    "date_et": "2026-12-18",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "7373",
    "industry": "Services-Computer Integrated Systems Design",
    "sector": "IT",
@@ -69,7 +163,12 @@
     "summary": "기술 솔루션 수주와 AZT PROTECT는 성장했으나 하드웨어 지연과 비현금 비용으로 순손실이 확대됨.",
     "revenue_yoy": 2.1
    },
-   "pr_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm"
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm",
+   "react_pct": -5.1,
+   "spy_pct": 0.6,
+   "rel_pct": -5.6,
+   "react_from": "2026-12-18",
+   "react_to": "2026-12-21"
   },
   {
    "accession": "0001104659-26-139116",
@@ -80,11 +179,16 @@
    "date_et": "2026-12-18",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/1520048/000110465926139116/0001104659-26-139116-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "1311",
    "industry": "Crude Petroleum & Natural Gas",
    "sector": "에너지",
-   "num_tries": 2
+   "num_tries": 2,
+   "react_pct": -5.8,
+   "spy_pct": 0.6,
+   "rel_pct": -6.4,
+   "react_from": "2026-12-18",
+   "react_to": "2026-12-21"
   },
   {
    "accession": "0001104659-26-139113",
@@ -95,11 +199,16 @@
    "date_et": "2026-12-18",
    "session": "장후",
    "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/0001104659-26-139113-index.htm",
-   "react_status": "대기",
+   "react_status": "확정",
    "sic": "6792",
    "industry": "Oil Royalty Traders",
    "sector": "금융",
-   "num_tries": 2
+   "num_tries": 2,
+   "react_pct": -2.7,
+   "spy_pct": 0.6,
+   "rel_pct": -3.3,
+   "react_from": "2026-12-18",
+   "react_to": "2026-12-21"
   },
   {
    "accession": "0001193125-26-502649",
@@ -96711,5 +96820,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-22T03:36:51.006590+09:00"
+ "updated_at": "2026-12-22T12:30:29.415142+09:00"
 }
