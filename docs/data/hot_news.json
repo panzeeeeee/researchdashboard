@@ -1,231 +1,190 @@
 {
- "updated_at": "2026-12-23T12:12:24.961711+09:00",
+ "updated_at": "2026-12-24T02:10:22.878184+09:00",
  "event_notes": {
-  "why": "미국 의회의 강화된 대중국 반도체 수출 규제 통과와 엔비디아 하향 조정 여파로 기술주 전반이 부진했으며, 중동 지역의 선박 공격으로 공급 차질 우려가 커지면서 에너지 섹터는 상승세를 보인 것으로 보인다. 다만 기술 섹터 내에서도 일부 종목의 등락이 엇갈리며 전체 기술 지수는 소폭 상승 마감했고, 홀리데이 시즌 소비 호조 소식에도 불구하고 필수소비재 등 일부 소비 관련 주는 하락 압력을 받았다.",
-  "watch": "인공지능 칩 수출 규제의 구체적인 파장과 중동 지역의 지정학적 리스크가 원유 공급과 글로벌 증시에 미치는 영향을 계속 모니터링해야 한다."
+  "why": "예상보다 높은 PCE 물가 지표로 연준의 추가 금리 인상 가능성이 유지되면서 칩 관련주와 대형 기술주에 대한 투자 심리가 위축되어 기술 섹터가 큰 폭으로 하락한 것으로 보인다. 반면 금리 인상 우려 속에서도 시장 자금이 필수소비재, 유틸리티, 헬스케어 등 방어주 섹터와 에너지로 이동하며 이들 업종은 상승세를 나타냈다. 물가 상승 압력과 경제 지표 발표가 달러 강세를 유발함과 동시에 증시에서는 성장주에서 방어주로 자금이 이동하는 흐름이 형성된 것으로 해석된다.",
+  "watch": "향후 연준의 금리 정책 향방을 가늠할 추가 물가 지표와 고용 관련 데이터의 변화 추이를 지켜볼 필요가 있다. 또한 급락한 반도체 및 인공지능 관련 기업들의 실적 전망과 주요 계약 소식이 기술 섹터의 투자 심리를 회복시킬 수 있을지 주시해야 한다."
  },
  "clusters": [
   {
-   "title": "미국 AI 반도체 규제 및 증시 하락",
+   "title": "미국 11월 PCE 물가상승률 지표 발표",
+   "sources": [
+    "Barron's",
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "count": 5,
+   "items": [
+    {
+     "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-24T01:30:46+09:00",
+     "dup_count": 0,
+     "summary": "11월 미국 PCE 물가 상승세는 둔화됐으나 여전히 압박은 높다."
+    },
+    {
+     "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+     "source": "Barron's",
+     "published": "2026-12-24T00:44:00+09:00",
+     "dup_count": 0,
+     "summary": "새로운 PCE 데이터로 연준의 추가 금리 인상 가능성이 커졌다."
+    },
+    {
+     "title": "US Fed's preferred inflation gauge remains near three-year high",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNDk4djRReVE2cGtHRHFYdUM0eGU2U3d1V3VfQU1YQ24xTXd1TU5pZGFxbUo0TGVsYk5ZeTVNdDRJdV82c2VaYWJDWkNBa3dXVkZMY2JoQkJGODhIQzRSR0l0ajJ5clJGMDU2T2c3UDViWWd5eHp3N3BlaC1od2tNYmdtcDJBTmRLQWdJSzBJV0JSUWxfWkhMNTlKcGwxeFk?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:13:52+09:00",
+     "dup_count": 0,
+     "summary": ""
+    },
+    {
+     "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T22:50:02+09:00",
+     "dup_count": 0,
+     "summary": ""
+    },
+    {
+     "title": "Monthly US inflation slows as expected in November",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T22:45:19+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "미국 PCE 물가 지표 발표를 앞두고 보합세를 보이는 시장",
    "sources": [
     "Bloomberg.com",
-    "Investing.com",
-    "Reuters",
-    "WSJ",
-    "Yahoo Finance"
+    "Reuters"
    ],
-   "count": 11,
+   "count": 4,
    "items": [
     {
-     "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-23T06:55:07+09:00",
-     "dup_count": 3,
-     "summary": "AI 우려와 중동 공격으로 월가 하락 및 유가 상승"
-    },
-    {
-     "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-23T09:22:05+09:00",
-     "dup_count": 2,
-     "summary": "칩 수출 규제와 Nvidia 등급 강하로 S&P 500과 Nasdaq 하락"
-    },
-    {
-     "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFRzclh3WjV6TTZTREhQU3ZWcHZLd3pEb05XMnA3eHNORUxTMDBGWVktaWhuR0gxYkNvS1JvZzhqZ01xZVRQVlJjUVRsc0lGcEhLTVlHSnAzdWVyNmFtZnI2VDhBb01xUlkwS2MyYm9JZlpoRDNZYWlEdU90bUQ5MVVKUTU3a2l1WEI1bGZqVWdTUUQwUWVSSlBvcnVoVUpxc0pmUkZFSExKYzFxTF9sUml4WWRzSHEwQVJ6c1MxQmlTUDRjc3c?oc=5",
-     "source": "Investing.com",
-     "published": "2026-12-23T09:32:08+09:00",
-     "dup_count": 1,
-     "summary": "AI 칩 수출 규제로 월가 하락 후 미 주가지수 선물 보합"
-    },
-    {
-     "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T07:40:02+09:00",
-     "dup_count": 1,
-     "summary": "의회의 강화된 칩 수출 규제로 12월 22일 Nvidia 하락"
-    },
-    {
-     "title": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T06:24:07+09:00",
-     "dup_count": 1,
-     "summary": "의회의 AI 수출 통제법 타격으로 칩메이커 주가 하락 마감"
-    },
-    {
-     "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+     "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
      "source": "Bloomberg.com",
-     "published": "2026-12-23T11:36:00+09:00",
-     "dup_count": 0,
-     "summary": "미국 반도체 규제로 아시아 증시 하락세 전망"
-    },
-    {
-     "title": "U.S. Stocks Fall as AI, War Worries Return",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-23T06:39:00+09:00",
-     "dup_count": 0,
-     "summary": "AI와 전쟁 우려 재발로 미국 증시 하락"
-    },
-    {
-     "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-23T06:25:43+09:00",
-     "dup_count": 0,
-     "summary": "엄격한 반도체 규제로 미국 증시 4일간의 상승세 꺾여"
-    },
-    {
-     "title": "Wall Street weighs the fallout from new AI chip restrictions",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T06:19:34+09:00",
-     "dup_count": 0,
-     "summary": "월가, 새로운 AI 칩 규제의 여파 저울질"
-    },
-    {
-     "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
-     "source": "WSJ",
-     "published": "2026-12-23T04:45:00+09:00",
-     "dup_count": 0,
-     "summary": "Nvidia 등급 강하와 칩 규제가 기술주에 하방 압력"
-    },
-    {
-     "title": "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWG94cHhiMm5LR2FKUlFUbmFROHlPN1pJdVhadDNrTmF4SnFnb29OalRmVmcwSGhNN0RNNWFCZVJnUmluZXFhU2VRdGcwMmZHM3pUODZKRTFUY252MTJXX0JfVkt6ZVBfdzNnQXNfajhsbGliQlQxYTRFc0t2Q2VnYkZoRnBJcTJGb3p1Zi1VaW42MlNjWE43M0dR?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T04:03:25+09:00",
-     "dup_count": 0,
-     "summary": "강력한 수출 통제로 Micron 3% 하락"
-    }
-   ]
-  },
-  {
-   "title": "마이클 버리의 엔비디아 및 주식 투자",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 2,
-   "items": [
-    {
-     "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T09:39:00+09:00",
-     "dup_count": 0,
-     "summary": "마이클 버리의 Nvidia 반등 베팅과 2027년 AI주"
-    },
-    {
-     "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPam5RaGJJQy1DSXA5RW9lQWlBUHFYM2JKajg5QWE5ZDcwYXg3WDFWemF2dVlIalpXbXRNTk9Na0ZsYldUcENSZVJlTmJZNXkyLXNOSzVfSnhuRUtUMlZSQzVlclFKU1BpZFo0WktjbW5ncmNFdVdKYUFEVlZ5VDlLOUttUHdSTkxPX01LcnFoUDJSTERwa3NuSzRhVQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T08:24:41+09:00",
-     "dup_count": 0,
-     "summary": "마이클 버리의 소매·핀테크주 매수와 호조 보인 연휴 매출"
-    }
-   ]
-  },
-  {
-   "title": "앤스로픽 양자 연구 및 크립토/관련주",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 2,
-   "items": [
-    {
-     "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVoa1hiS1ZBQ3B5T014djhlOG1GTzQ0N0FMOXRjVzgzQjk5bEh2eXVJX3kwNUQwTkRFQ1gzT0ZuQ2pUOW13SGluMDRJMzI5aEFPdzVjX3N5UllPWG1WRjFIaXQ5clcwaFktRXFwR0dJRjh6WGc2UEJtN05US0NnNDMzX3B1Y1dhbHJRdTRpVkw1LVNLSU1BUTEyY2I3RmM?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T08:04:22+09:00",
-     "dup_count": 2,
-     "summary": "비트코인 상승과 앤트로픽 양자 연구로 암호화폐주 급등"
-    },
-    {
-     "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T04:47:42+09:00",
+     "published": "2026-12-24T00:34:45+09:00",
      "dup_count": 1,
-     "summary": "앤트로픽 주가, 제품 발표에도 나스닥 100 데뷔 후 하락세"
-    }
-   ]
-  },
-  {
-   "title": "아메리칸 익스프레스 CEO 소송",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
+     "summary": "물가 지표 발표를 앞두고 미국 주가지수 선물은 안정세를 보였다."
+    },
     {
-     "title": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0w1WDRfdHVhcXVrX2stRkhqUTJvZ0N6VXBjM2k5cW04V3lKaU9RQ2RDYzlQXzdROHkwZXpkeVVrNUN4X2JXeW8ySkEtTGRETnd1U2tsVEVTOTVMcmFnMDFsTEZuYUR3VjU5Mm1UVFAzSW1zcXF0M19MTE9tZkZDTzJGMGFWY3hTUUJjTk51UjVjQVdZWTJaZDhnOERKUGs?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T08:30:00+09:00",
+     "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-24T00:25:56+09:00",
      "dup_count": 0,
-     "summary": "American Express CEO 스티브 스퀘리, 경호원에게 피소"
-    }
-   ]
-  },
-  {
-   "title": "중동 공격에 따른 유가 상승",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
+     "summary": "핵심 PCE 물가 발표를 대기하며 미국 주가지수 선물은 보합세를 보였다."
+    },
     {
-     "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOXzg1WjRhQzVzRGU2RGZtTGU1U21sSWU4YlJOTjUxSkM5QzRRb3R2Wk5Md180Si1HdzlEczk4VzVFbmpHZExGSlpsYktRNV9iV2FHNnA1aEhVQWZkaVhFbDVFSEZkMzRHSGtsS2prYzg3VEY4LUdDdmtmYTg3MnVNUU92bC1uU09oeGtwZg?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T08:02:40+09:00",
+     "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-23T22:48:27+09:00",
      "dup_count": 0,
-     "summary": "선박 피습으로 공급 차질 우려 속 유가 상승세 유지"
+     "summary": ""
+    },
+    {
+     "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-23T21:40:06+09:00",
+     "dup_count": 0,
+     "summary": ""
     }
    ]
   },
   {
-   "title": "KB홈 주택 판매 감소",
+   "title": "미국 인플레이션 지표 발표 후 달러화 강세",
    "sources": [
+    "Reuters",
     "WSJ"
    ],
-   "count": 1,
+   "count": 2,
    "items": [
     {
-     "title": "KB Home Sales Fall as Housing Market Worsens",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHpNMlR1dldaYWtLRk40eFdYa096RVJGeWNUc0RJa2NfaGhJTzJiN2gzT3hneTVveU1jbzBLTkI4eUtRNml3UnZWdm40cVNMeHVySzVsUVJybHB0R3R5N3FHLTB6RF9ic3pOTFpVMFZZbUZoUUN6QWJ1a3ZqeVA5eE93Tkl3M0xWWXJNVTRBZG1BbURVcWc?oc=5",
+     "title": "Dollar Rises After U.S. Inflation Data",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2NGRkpIY012bzBsWHN2R2NkVlZmZU1DcGlwbGtmdnpxenAzQXJJR2taOVdpcEdhM2RlSlVwSXJnQ1Y4UzA3X2I1cDJpUElGRmlsRXl6UXNjMFljdWl4OGt3TXhCVTRPcDRNRDRoLXB3QUtzSWszcWtxUmRRZDJkdGpZWW5mVVVxVVdkbW1sbUYtRHNYaUphNEZRdnJ1dVpMbkE?oc=5",
      "source": "WSJ",
-     "published": "2026-12-23T07:00:00+09:00",
+     "published": "2026-12-23T23:34:00+09:00",
+     "dup_count": 1,
+     "summary": ""
+    },
+    {
+     "title": "Dollar gains as inflation, growth data back Fed hike bets",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-24T00:18:46+09:00",
      "dup_count": 0,
-     "summary": "주택시장 악화로 KB Home 매출 감소"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "PJM 전력 경매 목표 미달",
+   "title": "댄 아이브스의 앤스로픽 목표주가 200달러 제시",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "Dan Ives Just Set a $200 Bull Case for Anthropic. Today ANT Stock Is Climbing 7% as He Says It Keeps Shipping Product ‘Without Cutting Price’",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbE11YzJveXhoT0ZqV3BXQ0liU0JncUdnYXIxUzFpODFnMHJMeEdRVERoamJ6QUw3R192Q1puS2x1V3ZPdk1ZeW85aC1yU1NONG1ORVhxTDU3YVl5cHB3RWw2enV6SmZQSjZCTGtpYjB1X3dycDZtNzV3aDlBYVdlRXpyYmVhYmM2N3lDQ0R6aw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:51:20+09:00",
+     "dup_count": 0,
+     "summary": ""
+    },
+    {
+     "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T22:09:48+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "대형주 약세 속 방어주 상승으로 혼조세를 보인 뉴욕 증시",
+   "sources": [
+    "Reuters"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-24T00:54:10+09:00",
+     "dup_count": 1,
+     "summary": "월가는 대형주 하락과 방어주 상승으로 혼조세를 보였다."
+    }
+   ]
+  },
+  {
+   "title": "웨스턴디지털과 샌디스크의 데이터 수요 및 주가 정체 비교 분석",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkhUdEwwNXFLU3BVS1FUVnk0U2kwSk9FcjR1Yk9RSlRSdzBPVWZoQXdERVY3b3Jpekl1UHMzN25KUzF2QlM4a2tpdzNzd19lc3BDQzJ1ZGtHWjcxWklTVnNuV29uSlhfZkdiaHc2TXNPOHlXUVpwbjN2UG9BM2NSRlVtU2JVRzBzelE?oc=5",
+     "title": "Western Digital vs. SanDisk: Inference Data Is Booming, So Why Are Both Still Trapped in the Penalty Box?",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0kwcThqNWo2SmdNeU1QVERWcURNRldvTGdMN3l5VGtFUlExQlRlOFZ4VFZSS0dUWk9EWXgzSHhHREE0cXVTTGI1THdQWGdDSEVEdFhIT2Q2cWlkNnN6cUdDT2NFbk84RVFRaXNPM2gxZmM2amlpTW5WWE9RSWNUWTU0TlhuLXVFUm5YeVNSaFZBdEdkWWVIUDQ1RFZheWQ0anFB?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T06:34:52+09:00",
+     "published": "2026-12-24T00:27:18+09:00",
      "dup_count": 0,
-     "summary": "미국 최대 전력망 PJM의 전력 경매 목표 미달"
+     "summary": "추론 데이터 호황에도 웨스턴디지털과 샌디스크는 부진하다."
     }
    ]
   },
   {
-   "title": "스페이스X 스타십 회수 성공",
+   "title": "스페이스X의 스타십 및 슈퍼헤비 부스터 회수 성공",
    "sources": [
     "Yahoo Finance"
    ],
@@ -235,133 +194,235 @@
      "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T05:44:59+09:00",
+     "published": "2026-12-24T00:25:09+09:00",
      "dup_count": 0,
-     "summary": "SpaceX, 스타십과 슈퍼 헤비 부스터 회수에 성공"
+     "summary": "스페이스X가 스타십과 슈퍼 헤비 부스터를 모두 회수했다."
     }
    ]
   },
   {
-   "title": "칼 아이칸의 재산 손실",
+   "title": "엔비디아 1만 달러 투자 시 2030년 예상 자산 규모 전망",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3Mta3A2OEtUMUh5dFRYRTNNeVVRd0V3TUtUOWN6LUhvQjFVdGgtb29ESlRvaVg1WDE1Z3pTMGdjWkRWWExGc3dySHN2UXB1NGw5czkzU282UWUxOGxFcjUxOEZWM3dyNmJlZ2hxUWJJVURna295ZE04VXFZcEZZcjJmQlZkVEVtSTBacGJ5Wnp4ZjVIell2NnJn?oc=5",
+     "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXUxTEEwSk9UMWF2ZUVfdXRESjg3Y0RQX2JzOVlZZ2JBSXNVVVMteWlBb3BEQVhMV0htY3JDVExTNFdmZDJIVmUyWWFVUG9VcXc0SFQycDFIM0lqVHRrTll1c3A1MVVteU8xR241VWl0VVEyc18tRmZwWnZwNUE5RXgxRHRKRy1LU1FHYk9KMFBvd3FSVGhYd3pQUlNMVlo3OXc?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T05:21:17+09:00",
-     "dup_count": 0,
-     "summary": "월가 전설 칼 아이칸이 250억 달러 자산을 잃은 이유"
-    }
-   ]
-  },
-  {
-   "title": "마이크론 주가 목표가 하향",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Argus Cuts Micron Stock Target by $300 and Still Says Buy",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUVGLXdERzdMRHdkX3p1ZjlsVUlSYXVRNTBPQjNZdlZSR2MwU0dhWHU1a0FLNUZScjVoUGVlRm1Wd2NSdEE1MkMwS1VxWVlaRXlBUGFrd3l0TTZsTFN3THZ2OE12Wnp0Q1NENzNaVWtvQVRiejNUTXpNLTVvRTR2eTFkOXRmTnA4M0VlX1QtNEROek1lbHVXdzBsZw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T05:17:07+09:00",
-     "dup_count": 0,
-     "summary": "Argus, Micron 주가 목표치 300달러 낮추며 매수 유지"
-    }
-   ]
-  },
-  {
-   "title": "오라클 데이터센터 리스 누락",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Oracle's $263 Billion in Data Center Leases Aren't on Its Balance Sheet",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUm5tODVnaWJwOXFGUnQ3UzNMSWllMnk4NGdNZmM4cHRXWW5LX0gweThHeVVQUFRMWnBjdEtKYXB2bGtpSTJVZDhqWVNzX2hZZHJQT1liUzJLcUtvWGNoTG9sbXdMd1ZqWmlXWGp6N3Ntbl92Y2RTM05MUEUycEdBR0xTakRncjNSXzd5alA1TEZGODk3THdZQ0pydnE?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T05:12:41+09:00",
-     "dup_count": 0,
-     "summary": "대차대조표에 반영되지 않은 Oracle의 2,630억 달러 리스"
-    }
-   ]
-  },
-  {
-   "title": "미중 AI 패권 경쟁",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "2026 laid bare the race between the US and China for AI dominance",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTVfY3JLUndLVGptTGdwRGk2eDRwUEdlODBPLUltejB3dktmV0hFSmpsbWRvWkR6cG5GRnM0REFvSzhDcEdmODZ3YmxNU2o2TElEblc5Z2NVeUhJWlBXWXpaQWc4bF9Jb1JFaE41b3dVTU9PdFpaN3ZMNTdRRjBNUnZaZlhYN293Um5OV2doX0QwVmVycWJDcF9fWXJ4MWtmUzVROTdLMWlUNF8yTWNSV0JTdVE2OG13VEp1eUl1Zw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T04:37:31+09:00",
-     "dup_count": 0,
-     "summary": "2026년 미·중 간의 치열했던 AI 패권 경쟁 양상"
-    }
-   ]
-  },
-  {
-   "title": "우주 주식 하락 및 로켓랩",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM01OZzl3NENHdmR5N1ItUDFQSHhKcG8wYkFfTFYtSjA0Y1VaUQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T03:56:41+09:00",
+     "published": "2026-12-24T00:20:02+09:00",
      "dup_count": 1,
-     "summary": "우주주 하락 속 로켓랩 주가 하락 및 전망"
+     "summary": "2030년 말까지 엔비디아에 1만 달러 투자 시 가치를 전망"
     }
    ]
   },
   {
-   "title": "제록스 주가 급등",
+   "title": "비트코인 양자컴퓨터 위협 우려와 주식 시장 이동 권유",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Xerox Stock Surges On Unexpected Twist",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjhhcnhuUzdTaXJlcWJWS0JjeG8zelZkOXRJa3p5VkJ3Z0J0UkNxbTNMWElvdEs0NlJEOGg4TVctZmw3NWRKWGtUZzhMaEdObHhzRmxGSXVycnRYN2tsd2xWMWIzMGJLZ2duNlJIMkhBQlRYWDZDaDhNMEc2c3dsYnB1MXhVMUFtcWpCM2lFLWFSaTlrOUcwN1AyTVlWbC0tY3c?oc=5",
+     "title": "Bitcoin quantum scare: Sell the rallies and look to stocks",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUhSTjVuTnhLMXVGNzRBVVN6dzhiaHlrQnBEbHZUd3Z5cUFJVHhENG9saGg2MlRidXk4TGh4eFdOalRRdlI4WG9PdWxoSExWZ2VfdjYxWHFBN0VDQm5yQU11VVVNYlJSYXQ1c3Y5Z3lLVFJDRXU4ZzVoa0pwTjEtd2FCVFVQWXBKeGloVVgyeTl6NnhBaVp1N0MzWkczSDNxaXJ5V2xuNA?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T03:01:43+09:00",
+     "published": "2026-12-24T00:12:33+09:00",
      "dup_count": 0,
-     "summary": "예상치 못한 반전으로 급등한 Xerox 주가"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "엔비디아 CEO 젠슨 황 발언",
+   "title": "미국 청산제도 개편 및 금리 인상 기대로 인한 증거금 비용 감소",
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTcyelBIWGxLZGRnX2VLVnNWMUpIWmFPOG9SNVNFSERnWGFZTlZhUzdycmxtdXRFU2FQUnJseG05aFA3WDRRYWlIeDZ0Yl9YQlR4dXRWZFhuaUhYLVQzZWZLUldWUC1lVzVCeFdCa3dYSTdQellpWkNXV0RxTEdHVk5jc0U1aW9yTjR4ckRuazhJS3piX3BCNnk0NW1Ud3J0eVRBQXM3aVRPQjB3Zjg3Z0Fn?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-24T00:00:00+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "인플레이션 우려와 반도체주 약세에 따른 투자 심리 위축",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5",
+     "title": "Hot inflation and chips dent investor appetite for stocks",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHlOM1J4UVBKRFMyUlpRbjJRVl9kSnc3bnc0SnZFYWtsQ2NBVGpVWnI1TGdVSFZsZzlhYklpWGFGV1N4NDI3OS1HNld2bmRiQzdfcmM0djVuaWhPeWxfdlVWcDhwUzlsRFlKRHBMakgyMkZ6OVFlLTgwTEdIazJfdkFBTnY0YXY3U2ZKN0l1Tm5sVTZXUS1Od2xkZDBKLXhvZ2JwY3FYNA?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T02:52:34+09:00",
+     "published": "2026-12-23T23:53:49+09:00",
      "dup_count": 0,
-     "summary": "Nvidia CEO 젠슨 황, 세계 최대 구독 사업 구축 공언"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "MarketWatch: Stock Market News - Financial News",
+   "title": "미국 경제지표 발표 및 금리 인상 가능성에 따른 금값 하락",
+   "sources": [
+    "Reuters"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Gold drops as US data bolsters case for Fed rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-23T23:43:08+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "샌디스크 주가 70% 하락 및 계약 규모 발표",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Sandisk’s Contracts Nearly Match Its Market Cap as SNDK Stock Is Down 70%",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGdIbGdOaFFPMVV3YU5LbjVFMEdXNzV3S2VsV2JFYVB5S3FUU1JheGRvS0p3WHBic041LWhicU9wMDlCMGNPTktQMzJpQkJhdTdJek9STDZBcnBMbEp2bXJHajlOTC03WExnZEFwbEVxcU5wbnlNR1FPYzl6aXBhSGVLTnZkOWpxUHhYMTZjMlJ4azI3U1pjS2VDcXB0ckNHSTFKNA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:37:30+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "2027년 가장 높은 상승 여력을 가진 매그니피센트 7 주식 분석",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Which Magnificent 7 stock offers the most upside for 2027?",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXJ2cHNZTTJBd0NSYXlaaGVIS1k3dG02V3ZxZXVqc3F2VTZsSjN3SWlBa21CX3VOYktRN3VQMnpleFFLd0JBakFhNGR3eWVENUc0eTlSYmtGM0c5UDVmbnNLM29GMjIxLTJOLVlob19BS0lZd0gwNEtVZ3JPUzR6TkI0VmVoeEZMdnVBaEdBR0FJbHZXTU5jNHdCd2E?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:36:08+09:00",
+     "dup_count": 1,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "유가 상승에 따른 인플레이션 우려로 금값 하락세 지속",
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-23T23:25:31+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "미국 인플레이션 우려 지속에 따른 2027년 금리 인상 전망",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:24:56+09:00",
+     "dup_count": 1,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "금 투자자가 맞닥뜨린 인플레이션 관련 변수",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Gold Investors Face an Unexpected Inflation Twist",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2wxeUVzX25XYjAwNk5LU01tWE90bWRldGpzNnEyOTE1ODVwcFZTOUNKLU9Vd2lVNF9kMUUxbUxzYldEMl9CZldQWi1PbDM4QUxGMzllWENNYWNaZzdHb05uaWVBUUkwZXFJX09VX2lLendFenVhOXBDMmtja2ZEd1hhcnIyR0Q1bDZEZXd6dXdwNHdabkM1WWxXNTNuM01vVEZsQnJjLXZTSmQzNkxJ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:21:34+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "나이키 CEO 앨리엇 힐의 2027년 실적 관련 악재 발표",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "CEO Elliott Hill Just Delivered Bad News for Nike Shareholders Heading Into 2027",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFVRQ3A2ZmtINDdqVkxERGczdVlZdmVla2E3ZEJhUXBxcms1eG84SllYc2pBR1QzaWlfNnUyeTg4RXZQbFg4dkMyeXVzYzgzZDhwREJBRWQzbndUY2NrT1R0RWFkMXZDa2luelRWaU4wc1pmM3pqOE02R1FYSEJBRGVTZkc3R244WTQ2OGhNbmNNNlVubW16X19vQ3I?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T23:20:02+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "트렌드포스의 AI 서버 성장률 전망 하향 및 오라클 리스크 경고",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "TrendForce Cuts AI Server Growth Forecast, Warns of Risks to Oracle",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmhtam5HWV93Ri0zbnlSb3V0ZVhrNnFKcDJzV21XaFktUXNndlBhRFc0Ykxib0dfNGZHaHBBR3VzT2ZPSTN0TWZFcW1WMGJLWnVtd0hCV0d2bTh1dE5fV2tIQVJxSDZ3c3g3QzZ2Uk8wcVlDd0xHTWIyMVlKMHpXS05hTkxrb1B0VFRaMHhBclljM04zQnFvWGczbFc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T22:30:10+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "야후 파이낸스 실시간 주식 및 금융 뉴스",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T22:30:07+09:00",
+     "dup_count": 1,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "title": "마켓워치 주식 시장 및 금융 뉴스",
    "sources": [
     "MarketWatch"
    ],
@@ -371,412 +432,378 @@
      "title": "MarketWatch: Stock Market News - Financial News",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
      "source": "MarketWatch",
-     "published": "2026-12-23T07:19:43+09:00",
+     "published": "2026-12-23T22:23:05+09:00",
      "dup_count": 1,
-     "summary": "MarketWatch 증권 및 금융 시장 뉴스 속보"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
+   "title": "연간 2,500달러 배당 수익을 위한 4개 고배당주 투자 전략",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0lSREgySGJkWDVkSExoRlR5TGVDc3lNRWtlaktRNFZLYV9WTFQwLUNqdUJaSGZMdm1VcU5OdjdycEdicHVFOUxUOHNyWE9nejludG5DY3czanJHQXJ1ZnR1a0JqOU1ZUzlTdXBfS3kxQ2ppUDVBMElSaG96OEZQWm9xTEo1MUdtRWtwdHU5Szg3Y2oyal85a2o4ZzlZbEYwS2U4?oc=5",
+     "title": "Just $8,000 In Each of These 4 Dividend Stocks Could Generate Over $2,500 a Year",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXVy1xMllZSV9hWnV4WmtjTXpoTnAxdU41bHhONWtLQ19XR2wwV1BsM1NEVFhFX0ZXZlZZRHBMWXpkT0plcllFVUV6NmwwQkxOVDAwLUJyc3lEMnBMeG5Gal9GOFRrSjNPeGtKb0pibHhEajFjbkE?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T06:37:02+09:00",
+     "published": "2026-12-23T22:14:12+09:00",
      "dup_count": 0,
-     "summary": "2027년 말 예상되는 Corning 주가 전망"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
-   "sources": [
-    "Barron's"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
-     "source": "Barron's",
-     "published": "2026-12-23T06:36:00+09:00",
-     "dup_count": 0,
-     "summary": "Nvidia, 마벨, 마이크론 등 주요 시장 설명 주식들"
-    }
-   ]
-  },
-  {
-   "title": "Sell These 2 GE Stocks, Analysts Say. There Is a Common Theme.",
-   "sources": [
-    "Barron's"
-   ],
-   "count": 1,
-   "items": [
-    {
-     "title": "Sell These 2 GE Stocks, Analysts Say. There Is a Common Theme.",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclFTbnl0RkZMa0k4OFg2d1YyOW9iZ3RPTWVsMXE4VjB2RGlER0l2T1NFcWZIS0pqSGVMYlVOUTVqTUZwRzhVaGQxOVpndGpWMzZRS0JXZjFtdGxKSmExZ1E5Z25DSGwzdVNIVEg0TnRZemZ4SmVOdEEzek91WFpHUlZheXlvQQ?oc=5",
-     "source": "Barron's",
-     "published": "2026-12-23T06:25:00+09:00",
-     "dup_count": 0,
-     "summary": "분석가들이 공통된 이유로 매도를 권고한 2개의 GE 주식"
-    }
-   ]
-  },
-  {
-   "title": "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
+   "title": "마크 큐반의 미국 건강보험 및 병원 시스템 비판",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUxZZjNGNndqTWVfWVlUV25HMHpmdmQwR01yalJNX0xlekNMMk1UcThndjRLWW12b1YtME1TMHFlZFhMMjlGTkl3YTRWVmJacE9CYW4zR0NVTjNTcFFHcU8wQ21lbjBQc2xGOGE5RmZ1M2xYakZQUll3cGZXcU5fbG1DZ2lfa3BqTHp3VXJtOFZuZERQRHZVV0tKMDFDSm8?oc=5",
+     "title": "Mark Cuban blasts health insurance system, says hospitals forced to become 'sub prime lenders' for patients",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnBSNDdMSlJzU3N0R3JVVEVURHJJUWFXQ2NWUTV6ZW1lZTJfMHZPUll2dF9MbjhuVmZ6TjhYOXQ4YXhNenJwZWY0d3VzQkVZT3lGZ3ROMVQ4bTFETVVYYjlqRVNoTU1kM0FMWVB2Qnk0bzh1YzNxMFN5bWFzdVk2dnR4b01tRlpvWmdoa3BibWdqY3ZhSGdSdm0wOA?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T06:12:54+09:00",
-     "dup_count": 1,
-     "summary": "Costco Wholesale의 가격 인하와 웰니스 사업 확장"
+     "published": "2026-12-23T22:00:00+09:00",
+     "dup_count": 0,
+     "summary": ""
     }
    ]
   },
   {
-   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+   "title": "S&P의 엔비디아 신용등급 하향 및 젠슨 황 비상 승계 계획 발표",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+     "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblJkWkpHRUhkc0Zfb05uNmFkZTAyaks4Vmc1R3ctVDhRdlJ4b2dSMFNMS05Jc3NGbmVLOVAxcTJ6X0NVMEZlVFl3LUpyWUowZTVaSlRabG9QZEppbUFVQk16UE4wZloySVZlUFhtaDlHQXV5YWwzX0xOMEdBUzlwTUkwUjRiV3NPbjVLcVctMGxBcnlxMGhyeXhzQnZ6ZXM?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T06:07:46+09:00",
+     "published": "2026-12-23T21:23:40+09:00",
      "dup_count": 0,
-     "summary": "S&P의 신용등급 인하로 Nvidia 주가 4% 하락"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
+   "title": "60% 하락한 인텔 주식의 3단계 분할 매수 전략",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFRHbk04eUxpM2hXZTM3eEVKbjlmZERTU1hyNVBBckpDd1p4QklqS3E0bkFoMXFTVmNxaWpLOThCYjQtQWJ3Y09sT0JKakFyR0U0ZEtTU09YZFl5dlBNTFhkeEoyeE56c1JUM3c5TmNIdWpyRUE5SDRTWUV5RHJrMXpPbnA4cVBuVE80ZWpJSkZmZTJoWU5MYWtKMzg?oc=5",
+     "title": "Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDB4ZFV3RHgzLVZTUXgwc0dtbmtVS1B2d3FwWHZqZUE0TWhhMFU1eFpSZHNoTkxFeWRuUkNRYmFSSElMaFNUbkJvNnJQSExrc0ZBZkdUbWZScVdBeFZ3V3JaTzZWTXkzUHM1cExiUmhaS0p6eV9QUlExZ01qeVJQa3lBU1ROYjhWRUQ0WmFIWHE?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T03:50:43+09:00",
+     "published": "2026-12-23T21:11:09+09:00",
      "dup_count": 0,
-     "summary": "행동주의 투자자의 Flowers Foods 대량 지분 인수"
+     "summary": ""
     }
    ]
   },
   {
-   "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
+   "title": "2027년 스페이스X 주가 전망 및 100달러 하락 가능성 분석",
    "sources": [
     "Yahoo Finance"
    ],
    "count": 1,
    "items": [
     {
-     "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGp4bHVHRmx5NHM3R1Yzd0FVT3A5dDV5ODF0dDVwUTRPMUdlbWFQT0ZiOUQwZUNHLWVpTWhzLVhLMWtfQVMzaFAzSkJzblpYd3I3T2lfTjQ2S2djZmZVQUE2MW9veHJVNHhjTHdRcWdNNGk2Q29FcWgzOE9CNHJXandnSDZnU3NlejZjVnpwTWV2Nnh2LV9wb2x3NA?oc=5",
+     "title": "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027.",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalFfUFJGaFJMMi1jTDVTUkpDZnl3WjZsaGlSUWhfaS0zZUxIdjllNTREMnVzbTJ6NEhpSjdSZ3FRN200MkNxYy0tWnZucmJkZ09rUlJPajN6S01PZ3hMR0swaEtyd1FCUTNyaVY4MGZqcXQyaXlnNHlPTmdoeG5oQ2ttNkVlNmZoU1dNQzRQTFVJVGFxVzFr?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-23T03:27:02+09:00",
+     "published": "2026-12-23T21:05:02+09:00",
      "dup_count": 0,
-     "summary": "기록적 고점 근접한 Shopify 주가에 대한 평가"
+     "summary": ""
     }
    ]
   }
  ],
  "items": [
   {
-   "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+   "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-24T01:30:46+09:00",
+   "dup_count": 0,
+   "summary": "11월 미국 PCE 물가 상승세는 둔화됐으나 여전히 압박은 높다."
+  },
+  {
+   "title": "Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-24T00:54:10+09:00",
+   "dup_count": 1,
+   "summary": "월가는 대형주 하락과 방어주 상승으로 혼조세를 보였다."
+  },
+  {
+   "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-24T00:44:00+09:00",
+   "dup_count": 0,
+   "summary": "새로운 PCE 데이터로 연준의 추가 금리 인상 가능성이 커졌다."
+  },
+  {
+   "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
    "source": "Bloomberg.com",
-   "published": "2026-12-23T11:36:00+09:00",
-   "dup_count": 0,
-   "summary": "미국 반도체 규제로 아시아 증시 하락세 전망"
-  },
-  {
-   "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T09:39:00+09:00",
-   "dup_count": 0,
-   "summary": "마이클 버리의 Nvidia 반등 베팅과 2027년 AI주"
-  },
-  {
-   "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFRzclh3WjV6TTZTREhQU3ZWcHZLd3pEb05XMnA3eHNORUxTMDBGWVktaWhuR0gxYkNvS1JvZzhqZ01xZVRQVlJjUVRsc0lGcEhLTVlHSnAzdWVyNmFtZnI2VDhBb01xUlkwS2MyYm9JZlpoRDNZYWlEdU90bUQ5MVVKUTU3a2l1WEI1bGZqVWdTUUQwUWVSSlBvcnVoVUpxc0pmUkZFSExKYzFxTF9sUml4WWRzSHEwQVJ6c1MxQmlTUDRjc3c?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-23T09:32:08+09:00",
+   "published": "2026-12-24T00:34:45+09:00",
    "dup_count": 1,
-   "summary": "AI 칩 수출 규제로 월가 하락 후 미 주가지수 선물 보합"
+   "summary": "물가 지표 발표를 앞두고 미국 주가지수 선물은 안정세를 보였다."
   },
   {
-   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-23T09:22:05+09:00",
-   "dup_count": 2,
-   "summary": "칩 수출 규제와 Nvidia 등급 강하로 S&P 500과 Nasdaq 하락"
-  },
-  {
-   "title": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0w1WDRfdHVhcXVrX2stRkhqUTJvZ0N6VXBjM2k5cW04V3lKaU9RQ2RDYzlQXzdROHkwZXpkeVVrNUN4X2JXeW8ySkEtTGRETnd1U2tsVEVTOTVMcmFnMDFsTEZuYUR3VjU5Mm1UVFAzSW1zcXF0M19MTE9tZkZDTzJGMGFWY3hTUUJjTk51UjVjQVdZWTJaZDhnOERKUGs?oc=5",
+   "title": "Western Digital vs. SanDisk: Inference Data Is Booming, So Why Are Both Still Trapped in the Penalty Box?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0kwcThqNWo2SmdNeU1QVERWcURNRldvTGdMN3l5VGtFUlExQlRlOFZ4VFZSS0dUWk9EWXgzSHhHREE0cXVTTGI1THdQWGdDSEVEdFhIT2Q2cWlkNnN6cUdDT2NFbk84RVFRaXNPM2gxZmM2amlpTW5WWE9RSWNUWTU0TlhuLXVFUm5YeVNSaFZBdEdkWWVIUDQ1RFZheWQ0anFB?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T08:30:00+09:00",
+   "published": "2026-12-24T00:27:18+09:00",
    "dup_count": 0,
-   "summary": "American Express CEO 스티브 스퀘리, 경호원에게 피소"
+   "summary": "추론 데이터 호황에도 웨스턴디지털과 샌디스크는 부진하다."
   },
   {
-   "title": "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPam5RaGJJQy1DSXA5RW9lQWlBUHFYM2JKajg5QWE5ZDcwYXg3WDFWemF2dVlIalpXbXRNTk9Na0ZsYldUcENSZVJlTmJZNXkyLXNOSzVfSnhuRUtUMlZSQzVlclFKU1BpZFo0WktjbW5ncmNFdVdKYUFEVlZ5VDlLOUttUHdSTkxPX01LcnFoUDJSTERwa3NuSzRhVQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T08:24:41+09:00",
-   "dup_count": 0,
-   "summary": "마이클 버리의 소매·핀테크주 매수와 호조 보인 연휴 매출"
-  },
-  {
-   "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVoa1hiS1ZBQ3B5T014djhlOG1GTzQ0N0FMOXRjVzgzQjk5bEh2eXVJX3kwNUQwTkRFQ1gzT0ZuQ2pUOW13SGluMDRJMzI5aEFPdzVjX3N5UllPWG1WRjFIaXQ5clcwaFktRXFwR0dJRjh6WGc2UEJtN05US0NnNDMzX3B1Y1dhbHJRdTRpVkw1LVNLSU1BUTEyY2I3RmM?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T08:04:22+09:00",
-   "dup_count": 2,
-   "summary": "비트코인 상승과 앤트로픽 양자 연구로 암호화폐주 급등"
-  },
-  {
-   "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOXzg1WjRhQzVzRGU2RGZtTGU1U21sSWU4YlJOTjUxSkM5QzRRb3R2Wk5Md180Si1HdzlEczk4VzVFbmpHZExGSlpsYktRNV9iV2FHNnA1aEhVQWZkaVhFbDVFSEZkMzRHSGtsS2prYzg3VEY4LUdDdmtmYTg3MnVNUU92bC1uU09oeGtwZg?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T08:02:40+09:00",
-   "dup_count": 0,
-   "summary": "선박 피습으로 공급 차질 우려 속 유가 상승세 유지"
-  },
-  {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T07:40:02+09:00",
-   "dup_count": 1,
-   "summary": "의회의 강화된 칩 수출 규제로 12월 22일 Nvidia 하락"
-  },
-  {
-   "title": "MarketWatch: Stock Market News - Financial News",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
-   "source": "MarketWatch",
-   "published": "2026-12-23T07:19:43+09:00",
-   "dup_count": 1,
-   "summary": "MarketWatch 증권 및 금융 시장 뉴스 속보"
-  },
-  {
-   "title": "KB Home Sales Fall as Housing Market Worsens",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHpNMlR1dldaYWtLRk40eFdYa096RVJGeWNUc0RJa2NfaGhJTzJiN2gzT3hneTVveU1jbzBLTkI4eUtRNml3UnZWdm40cVNMeHVySzVsUVJybHB0R3R5N3FHLTB6RF9ic3pOTFpVMFZZbUZoUUN6QWJ1a3ZqeVA5eE93Tkl3M0xWWXJNVTRBZG1BbURVcWc?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-23T07:00:00+09:00",
-   "dup_count": 0,
-   "summary": "주택시장 악화로 KB Home 매출 감소"
-  },
-  {
-   "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-23T06:55:07+09:00",
-   "dup_count": 3,
-   "summary": "AI 우려와 중동 공격으로 월가 하락 및 유가 상승"
-  },
-  {
-   "title": "U.S. Stocks Fall as AI, War Worries Return",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-23T06:39:00+09:00",
-   "dup_count": 0,
-   "summary": "AI와 전쟁 우려 재발로 미국 증시 하락"
-  },
-  {
-   "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0lSREgySGJkWDVkSExoRlR5TGVDc3lNRWtlaktRNFZLYV9WTFQwLUNqdUJaSGZMdm1VcU5OdjdycEdicHVFOUxUOHNyWE9nejludG5DY3czanJHQXJ1ZnR1a0JqOU1ZUzlTdXBfS3kxQ2ppUDVBMElSaG96OEZQWm9xTEo1MUdtRWtwdHU5Szg3Y2oyal85a2o4ZzlZbEYwS2U4?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:37:02+09:00",
-   "dup_count": 0,
-   "summary": "2027년 말 예상되는 Corning 주가 전망"
-  },
-  {
-   "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
-   "source": "Barron's",
-   "published": "2026-12-23T06:36:00+09:00",
-   "dup_count": 0,
-   "summary": "Nvidia, 마벨, 마이크론 등 주요 시장 설명 주식들"
-  },
-  {
-   "title": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkhUdEwwNXFLU3BVS1FUVnk0U2kwSk9FcjR1Yk9RSlRSdzBPVWZoQXdERVY3b3Jpekl1UHMzN25KUzF2QlM4a2tpdzNzd19lc3BDQzJ1ZGtHWjcxWklTVnNuV29uSlhfZkdiaHc2TXNPOHlXUVpwbjN2UG9BM2NSRlVtU2JVRzBzelE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:34:52+09:00",
-   "dup_count": 0,
-   "summary": "미국 최대 전력망 PJM의 전력 경매 목표 미달"
-  },
-  {
-   "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
+   "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
    "source": "Bloomberg.com",
-   "published": "2026-12-23T06:25:43+09:00",
+   "published": "2026-12-24T00:25:56+09:00",
    "dup_count": 0,
-   "summary": "엄격한 반도체 규제로 미국 증시 4일간의 상승세 꺾여"
-  },
-  {
-   "title": "Sell These 2 GE Stocks, Analysts Say. There Is a Common Theme.",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclFTbnl0RkZMa0k4OFg2d1YyOW9iZ3RPTWVsMXE4VjB2RGlER0l2T1NFcWZIS0pqSGVMYlVOUTVqTUZwRzhVaGQxOVpndGpWMzZRS0JXZjFtdGxKSmExZ1E5Z25DSGwzdVNIVEg0TnRZemZ4SmVOdEEzek91WFpHUlZheXlvQQ?oc=5",
-   "source": "Barron's",
-   "published": "2026-12-23T06:25:00+09:00",
-   "dup_count": 0,
-   "summary": "분석가들이 공통된 이유로 매도를 권고한 2개의 GE 주식"
-  },
-  {
-   "title": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:24:07+09:00",
-   "dup_count": 1,
-   "summary": "의회의 AI 수출 통제법 타격으로 칩메이커 주가 하락 마감"
-  },
-  {
-   "title": "Wall Street weighs the fallout from new AI chip restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:19:34+09:00",
-   "dup_count": 0,
-   "summary": "월가, 새로운 AI 칩 규제의 여파 저울질"
-  },
-  {
-   "title": "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUxZZjNGNndqTWVfWVlUV25HMHpmdmQwR01yalJNX0xlekNMMk1UcThndjRLWW12b1YtME1TMHFlZFhMMjlGTkl3YTRWVmJacE9CYW4zR0NVTjNTcFFHcU8wQ21lbjBQc2xGOGE5RmZ1M2xYakZQUll3cGZXcU5fbG1DZ2lfa3BqTHp3VXJtOFZuZERQRHZVV0tKMDFDSm8?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:12:54+09:00",
-   "dup_count": 1,
-   "summary": "Costco Wholesale의 가격 인하와 웰니스 사업 확장"
-  },
-  {
-   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T06:07:46+09:00",
-   "dup_count": 0,
-   "summary": "S&P의 신용등급 인하로 Nvidia 주가 4% 하락"
+   "summary": "핵심 PCE 물가 발표를 대기하며 미국 주가지수 선물은 보합세를 보였다."
   },
   {
    "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T05:44:59+09:00",
+   "published": "2026-12-24T00:25:09+09:00",
    "dup_count": 0,
-   "summary": "SpaceX, 스타십과 슈퍼 헤비 부스터 회수에 성공"
+   "summary": "스페이스X가 스타십과 슈퍼 헤비 부스터를 모두 회수했다."
   },
   {
-   "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3Mta3A2OEtUMUh5dFRYRTNNeVVRd0V3TUtUOWN6LUhvQjFVdGgtb29ESlRvaVg1WDE1Z3pTMGdjWkRWWExGc3dySHN2UXB1NGw5czkzU282UWUxOGxFcjUxOEZWM3dyNmJlZ2hxUWJJVURna295ZE04VXFZcEZZcjJmQlZkVEVtSTBacGJ5Wnp4ZjVIell2NnJn?oc=5",
+   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXUxTEEwSk9UMWF2ZUVfdXRESjg3Y0RQX2JzOVlZZ2JBSXNVVVMteWlBb3BEQVhMV0htY3JDVExTNFdmZDJIVmUyWWFVUG9VcXc0SFQycDFIM0lqVHRrTll1c3A1MVVteU8xR241VWl0VVEyc18tRmZwWnZwNUE5RXgxRHRKRy1LU1FHYk9KMFBvd3FSVGhYd3pQUlNMVlo3OXc?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T05:21:17+09:00",
-   "dup_count": 0,
-   "summary": "월가 전설 칼 아이칸이 250억 달러 자산을 잃은 이유"
-  },
-  {
-   "title": "Argus Cuts Micron Stock Target by $300 and Still Says Buy",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUVGLXdERzdMRHdkX3p1ZjlsVUlSYXVRNTBPQjNZdlZSR2MwU0dhWHU1a0FLNUZScjVoUGVlRm1Wd2NSdEE1MkMwS1VxWVlaRXlBUGFrd3l0TTZsTFN3THZ2OE12Wnp0Q1NENzNaVWtvQVRiejNUTXpNLTVvRTR2eTFkOXRmTnA4M0VlX1QtNEROek1lbHVXdzBsZw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T05:17:07+09:00",
-   "dup_count": 0,
-   "summary": "Argus, Micron 주가 목표치 300달러 낮추며 매수 유지"
-  },
-  {
-   "title": "Oracle's $263 Billion in Data Center Leases Aren't on Its Balance Sheet",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUm5tODVnaWJwOXFGUnQ3UzNMSWllMnk4NGdNZmM4cHRXWW5LX0gweThHeVVQUFRMWnBjdEtKYXB2bGtpSTJVZDhqWVNzX2hZZHJQT1liUzJLcUtvWGNoTG9sbXdMd1ZqWmlXWGp6N3Ntbl92Y2RTM05MUEUycEdBR0xTakRncjNSXzd5alA1TEZGODk3THdZQ0pydnE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T05:12:41+09:00",
-   "dup_count": 0,
-   "summary": "대차대조표에 반영되지 않은 Oracle의 2,630억 달러 리스"
-  },
-  {
-   "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T04:47:42+09:00",
+   "published": "2026-12-24T00:20:02+09:00",
    "dup_count": 1,
-   "summary": "앤트로픽 주가, 제품 발표에도 나스닥 100 데뷔 후 하락세"
+   "summary": "2030년 말까지 엔비디아에 1만 달러 투자 시 가치를 전망"
   },
   {
-   "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+   "title": "Dollar gains as inflation, growth data back Fed hike bets",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-24T00:18:46+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Bitcoin quantum scare: Sell the rallies and look to stocks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUhSTjVuTnhLMXVGNzRBVVN6dzhiaHlrQnBEbHZUd3Z5cUFJVHhENG9saGg2MlRidXk4TGh4eFdOalRRdlI4WG9PdWxoSExWZ2VfdjYxWHFBN0VDQm5yQU11VVVNYlJSYXQ1c3Y5Z3lLVFJDRXU4ZzVoa0pwTjEtd2FCVFVQWXBKeGloVVgyeTl6NnhBaVp1N0MzWkczSDNxaXJ5V2xuNA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T00:12:33+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTcyelBIWGxLZGRnX2VLVnNWMUpIWmFPOG9SNVNFSERnWGFZTlZhUzdycmxtdXRFU2FQUnJseG05aFA3WDRRYWlIeDZ0Yl9YQlR4dXRWZFhuaUhYLVQzZWZLUldWUC1lVzVCeFdCa3dYSTdQellpWkNXV0RxTEdHVk5jc0U1aW9yTjR4ckRuazhJS3piX3BCNnk0NW1Ud3J0eVRBQXM3aVRPQjB3Zjg3Z0Fn?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-24T00:00:00+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Hot inflation and chips dent investor appetite for stocks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHlOM1J4UVBKRFMyUlpRbjJRVl9kSnc3bnc0SnZFYWtsQ2NBVGpVWnI1TGdVSFZsZzlhYklpWGFGV1N4NDI3OS1HNld2bmRiQzdfcmM0djVuaWhPeWxfdlVWcDhwUzlsRFlKRHBMakgyMkZ6OVFlLTgwTEdIazJfdkFBTnY0YXY3U2ZKN0l1Tm5sVTZXUS1Od2xkZDBKLXhvZ2JwY3FYNA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T23:53:49+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Dan Ives Just Set a $200 Bull Case for Anthropic. Today ANT Stock Is Climbing 7% as He Says It Keeps Shipping Product ‘Without Cutting Price’",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbE11YzJveXhoT0ZqV3BXQ0liU0JncUdnYXIxUzFpODFnMHJMeEdRVERoamJ6QUw3R192Q1puS2x1V3ZPdk1ZeW85aC1yU1NONG1ORVhxTDU3YVl5cHB3RWw2enV6SmZQSjZCTGtpYjB1X3dycDZtNzV3aDlBYVdlRXpyYmVhYmM2N3lDQ0R6aw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T23:51:20+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Gold drops as US data bolsters case for Fed rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-23T23:43:08+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Sandisk’s Contracts Nearly Match Its Market Cap as SNDK Stock Is Down 70%",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGdIbGdOaFFPMVV3YU5LbjVFMEdXNzV3S2VsV2JFYVB5S3FUU1JheGRvS0p3WHBic041LWhicU9wMDlCMGNPTktQMzJpQkJhdTdJek9STDZBcnBMbEp2bXJHajlOTC03WExnZEFwbEVxcU5wbnlNR1FPYzl6aXBhSGVLTnZkOWpxUHhYMTZjMlJ4azI3U1pjS2VDcXB0ckNHSTFKNA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T23:37:30+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Which Magnificent 7 stock offers the most upside for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXJ2cHNZTTJBd0NSYXlaaGVIS1k3dG02V3ZxZXVqc3F2VTZsSjN3SWlBa21CX3VOYktRN3VQMnpleFFLd0JBakFhNGR3eWVENUc0eTlSYmtGM0c5UDVmbnNLM29GMjIxLTJOLVlob19BS0lZd0gwNEtVZ3JPUzR6TkI0VmVoeEZMdnVBaEdBR0FJbHZXTU5jNHdCd2E?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T23:36:08+09:00",
+   "dup_count": 1,
+   "summary": ""
+  },
+  {
+   "title": "Dollar Rises After U.S. Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2NGRkpIY012bzBsWHN2R2NkVlZmZU1DcGlwbGtmdnpxenAzQXJJR2taOVdpcEdhM2RlSlVwSXJnQ1Y4UzA3X2I1cDJpUElGRmlsRXl6UXNjMFljdWl4OGt3TXhCVTRPcDRNRDRoLXB3QUtzSWszcWtxUmRRZDJkdGpZWW5mVVVxVVdkbW1sbUYtRHNYaUphNEZRdnJ1dVpMbkE?oc=5",
    "source": "WSJ",
-   "published": "2026-12-23T04:45:00+09:00",
-   "dup_count": 0,
-   "summary": "Nvidia 등급 강하와 칩 규제가 기술주에 하방 압력"
-  },
-  {
-   "title": "2026 laid bare the race between the US and China for AI dominance",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTVfY3JLUndLVGptTGdwRGk2eDRwUEdlODBPLUltejB3dktmV0hFSmpsbWRvWkR6cG5GRnM0REFvSzhDcEdmODZ3YmxNU2o2TElEblc5Z2NVeUhJWlBXWXpaQWc4bF9Jb1JFaE41b3dVTU9PdFpaN3ZMNTdRRjBNUnZaZlhYN293Um5OV2doX0QwVmVycWJDcF9fWXJ4MWtmUzVROTdLMWlUNF8yTWNSV0JTdVE2OG13VEp1eUl1Zw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T04:37:31+09:00",
-   "dup_count": 0,
-   "summary": "2026년 미·중 간의 치열했던 AI 패권 경쟁 양상"
-  },
-  {
-   "title": "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWG94cHhiMm5LR2FKUlFUbmFROHlPN1pJdVhadDNrTmF4SnFnb29OalRmVmcwSGhNN0RNNWFCZVJnUmluZXFhU2VRdGcwMmZHM3pUODZKRTFUY252MTJXX0JfVkt6ZVBfdzNnQXNfajhsbGliQlQxYTRFc0t2Q2VnYkZoRnBJcTJGb3p1Zi1VaW42MlNjWE43M0dR?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T04:03:25+09:00",
-   "dup_count": 0,
-   "summary": "강력한 수출 통제로 Micron 3% 하락"
-  },
-  {
-   "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM01OZzl3NENHdmR5N1ItUDFQSHhKcG8wYkFfTFYtSjA0Y1VaUQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T03:56:41+09:00",
+   "published": "2026-12-23T23:34:00+09:00",
    "dup_count": 1,
-   "summary": "우주주 하락 속 로켓랩 주가 하락 및 전망"
+   "summary": ""
   },
   {
-   "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFRHbk04eUxpM2hXZTM3eEVKbjlmZERTU1hyNVBBckpDd1p4QklqS3E0bkFoMXFTVmNxaWpLOThCYjQtQWJ3Y09sT0JKakFyR0U0ZEtTU09YZFl5dlBNTFhkeEoyeE56c1JUM3c5TmNIdWpyRUE5SDRTWUV5RHJrMXpPbnA4cVBuVE80ZWpJSkZmZTJoWU5MYWtKMzg?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T03:50:43+09:00",
+   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-23T23:25:31+09:00",
    "dup_count": 0,
-   "summary": "행동주의 투자자의 Flowers Foods 대량 지분 인수"
+   "summary": ""
   },
   {
-   "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGp4bHVHRmx5NHM3R1Yzd0FVT3A5dDV5ODF0dDVwUTRPMUdlbWFQT0ZiOUQwZUNHLWVpTWhzLVhLMWtfQVMzaFAzSkJzblpYd3I3T2lfTjQ2S2djZmZVQUE2MW9veHJVNHhjTHdRcWdNNGk2Q29FcWgzOE9CNHJXandnSDZnU3NlejZjVnpwTWV2Nnh2LV9wb2x3NA?oc=5",
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T03:27:02+09:00",
-   "dup_count": 0,
-   "summary": "기록적 고점 근접한 Shopify 주가에 대한 평가"
+   "published": "2026-12-23T23:24:56+09:00",
+   "dup_count": 1,
+   "summary": ""
   },
   {
-   "title": "Xerox Stock Surges On Unexpected Twist",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjhhcnhuUzdTaXJlcWJWS0JjeG8zelZkOXRJa3p5VkJ3Z0J0UkNxbTNMWElvdEs0NlJEOGg4TVctZmw3NWRKWGtUZzhMaEdObHhzRmxGSXVycnRYN2tsd2xWMWIzMGJLZ2duNlJIMkhBQlRYWDZDaDhNMEc2c3dsYnB1MXhVMUFtcWpCM2lFLWFSaTlrOUcwN1AyTVlWbC0tY3c?oc=5",
+   "title": "Gold Investors Face an Unexpected Inflation Twist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2wxeUVzX25XYjAwNk5LU01tWE90bWRldGpzNnEyOTE1ODVwcFZTOUNKLU9Vd2lVNF9kMUUxbUxzYldEMl9CZldQWi1PbDM4QUxGMzllWENNYWNaZzdHb05uaWVBUUkwZXFJX09VX2lLendFenVhOXBDMmtja2ZEd1hhcnIyR0Q1bDZEZXd6dXdwNHdabkM1WWxXNTNuM01vVEZsQnJjLXZTSmQzNkxJ?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T03:01:43+09:00",
+   "published": "2026-12-23T23:21:34+09:00",
    "dup_count": 0,
-   "summary": "예상치 못한 반전으로 급등한 Xerox 주가"
+   "summary": ""
   },
   {
-   "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5",
+   "title": "CEO Elliott Hill Just Delivered Bad News for Nike Shareholders Heading Into 2027",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFVRQ3A2ZmtINDdqVkxERGczdVlZdmVla2E3ZEJhUXBxcms1eG84SllYc2pBR1QzaWlfNnUyeTg4RXZQbFg4dkMyeXVzYzgzZDhwREJBRWQzbndUY2NrT1R0RWFkMXZDa2luelRWaU4wc1pmM3pqOE02R1FYSEJBRGVTZkc3R244WTQ2OGhNbmNNNlVubW16X19vQ3I?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-23T02:52:34+09:00",
+   "published": "2026-12-23T23:20:02+09:00",
    "dup_count": 0,
-   "summary": "Nvidia CEO 젠슨 황, 세계 최대 구독 사업 구축 공언"
+   "summary": ""
+  },
+  {
+   "title": "US Fed's preferred inflation gauge remains near three-year high",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNDk4djRReVE2cGtHRHFYdUM0eGU2U3d1V3VfQU1YQ24xTXd1TU5pZGFxbUo0TGVsYk5ZeTVNdDRJdV82c2VaYWJDWkNBa3dXVkZMY2JoQkJGODhIQzRSR0l0ajJ5clJGMDU2T2c3UDViWWd5eHp3N3BlaC1od2tNYmdtcDJBTmRLQWdJSzBJV0JSUWxfWkhMNTlKcGwxeFk?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T23:13:52+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:50:02+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-23T22:48:27+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Monthly US inflation slows as expected in November",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:45:19+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "TrendForce Cuts AI Server Growth Forecast, Warns of Risks to Oracle",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmhtam5HWV93Ri0zbnlSb3V0ZVhrNnFKcDJzV21XaFktUXNndlBhRFc0Ykxib0dfNGZHaHBBR3VzT2ZPSTN0TWZFcW1WMGJLWnVtd0hCV0d2bTh1dE5fV2tIQVJxSDZ3c3g3QzZ2Uk8wcVlDd0xHTWIyMVlKMHpXS05hTkxrb1B0VFRaMHhBclljM04zQnFvWGczbFc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:30:10+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:30:07+09:00",
+   "dup_count": 1,
+   "summary": ""
+  },
+  {
+   "title": "MarketWatch: Stock Market News - Financial News",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-23T22:23:05+09:00",
+   "dup_count": 1,
+   "summary": ""
+  },
+  {
+   "title": "Just $8,000 In Each of These 4 Dividend Stocks Could Generate Over $2,500 a Year",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXVy1xMllZSV9hWnV4WmtjTXpoTnAxdU41bHhONWtLQ19XR2wwV1BsM1NEVFhFX0ZXZlZZRHBMWXpkT0plcllFVUV6NmwwQkxOVDAwLUJyc3lEMnBMeG5Gal9GOFRrSjNPeGtKb0pibHhEajFjbkE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:14:12+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:09:48+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Mark Cuban blasts health insurance system, says hospitals forced to become 'sub prime lenders' for patients",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnBSNDdMSlJzU3N0R3JVVEVURHJJUWFXQ2NWUTV6ZW1lZTJfMHZPUll2dF9MbjhuVmZ6TjhYOXQ4YXhNenJwZWY0d3VzQkVZT3lGZ3ROMVQ4bTFETVVYYjlqRVNoTU1kM0FMWVB2Qnk0bzh1YzNxMFN5bWFzdVk2dnR4b01tRlpvWmdoa3BibWdqY3ZhSGdSdm0wOA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T22:00:00+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-23T21:40:06+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblJkWkpHRUhkc0Zfb05uNmFkZTAyaks4Vmc1R3ctVDhRdlJ4b2dSMFNMS05Jc3NGbmVLOVAxcTJ6X0NVMEZlVFl3LUpyWUowZTVaSlRabG9QZEppbUFVQk16UE4wZloySVZlUFhtaDlHQXV5YWwzX0xOMEdBUzlwTUkwUjRiV3NPbjVLcVctMGxBcnlxMGhyeXhzQnZ6ZXM?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T21:23:40+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDB4ZFV3RHgzLVZTUXgwc0dtbmtVS1B2d3FwWHZqZUE0TWhhMFU1eFpSZHNoTkxFeWRuUkNRYmFSSElMaFNUbkJvNnJQSExrc0ZBZkdUbWZScVdBeFZ3V3JaTzZWTXkzUHM1cExiUmhaS0p6eV9QUlExZ01qeVJQa3lBU1ROYjhWRUQ0WmFIWHE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T21:11:09+09:00",
+   "dup_count": 0,
+   "summary": ""
+  },
+  {
+   "title": "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalFfUFJGaFJMMi1jTDVTUkpDZnl3WjZsaGlSUWhfaS0zZUxIdjllNTREMnVzbTJ6NEhpSjdSZ3FRN200MkNxYy0tWnZucmJkZ09rUlJPajN6S01PZ3hMR0swaEtyd1FCUTNyaVY4MGZqcXQyaXlnNHlPTmdoeG5oQ2ttNkVlNmZoU1dNQzRQTFVJVGFxVzFr?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-23T21:05:02+09:00",
+   "dup_count": 0,
+   "summary": ""
   }
  ]
 }
