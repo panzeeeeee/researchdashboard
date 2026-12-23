@@ -1,6 +1,105 @@
 {
  "items": [
   {
+   "accession": "0001193125-26-507016",
+   "ticker": "BOLD",
+   "company": "Serapha Bio, Inc.",
+   "cik": "0001782303",
+   "accepted_et": "2026-12-22 17:17",
+   "date_et": "2026-12-22",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm",
+   "react_status": "대기",
+   "sic": "2834",
+   "industry": "Pharmaceutical Preparations",
+   "sector": "헬스케어",
+   "num_tries": 1
+  },
+  {
+   "accession": "0000795266-26-000085",
+   "ticker": "KBH",
+   "company": "KB HOME",
+   "cik": "0000795266",
+   "accepted_et": "2026-12-22 16:15",
+   "date_et": "2026-12-22",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.htm",
+   "react_status": "대기",
+   "sic": "1531",
+   "industry": "Operative Builders",
+   "sector": "산업재",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 1542.512,
+    "revenue_prior": 1694.378,
+    "eps_gaap": 1.07,
+    "eps_gaap_prior": 1.55,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "Q4 FY2026",
+    "guidance": "첫 제시",
+    "summary": "주택 시장 환경 악화로 매출과 순이익이 감소했으나 1분기 가이던스를 새롭게 제시했다.",
+    "revenue_yoy": -9.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+  },
+  {
+   "accession": "0001628280-26-080871",
+   "ticker": "AFL",
+   "company": "AFLAC INC",
+   "cik": "0000004977",
+   "accepted_et": "2026-12-22 16:10",
+   "date_et": "2026-12-22",
+   "session": "장후",
+   "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm",
+   "react_status": "대기",
+   "sic": "6321",
+   "industry": "Accident & Health Insurance",
+   "sector": "금융",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 3271.0,
+    "revenue_prior": 4740.0,
+    "eps_gaap": 0.61,
+    "eps_gaap_prior": 3.08,
+    "eps_adj": 2.43,
+    "eps_adj_prior": 2.49,
+    "period": "Q3 FY2026",
+    "guidance": "없음",
+    "summary": "아플락 재팬의 실적 감소로 순이익은 줄었으나 미국 부문과 아플락 레이는 성장했다.",
+    "revenue_yoy": -31.0
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm"
+  },
+  {
+   "accession": "0001437749-26-040554",
+   "ticker": "TRCK",
+   "company": "Track Group, Inc.",
+   "cik": "0001045942",
+   "accepted_et": "2026-12-22 12:07",
+   "date_et": "2026-12-22",
+   "session": "장중",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+   "react_status": "대기",
+   "sic": "3669",
+   "industry": "Communications Equipment, NEC",
+   "sector": "IT",
+   "num_tries": 1,
+   "numbers": {
+    "revenue": 36.932171,
+    "revenue_prior": 35.215454,
+    "eps_gaap": 0.89,
+    "eps_gaap_prior": -0.16,
+    "eps_adj": null,
+    "eps_adj_prior": null,
+    "period": "FY2026",
+    "guidance": "첫 제시",
+    "summary": "계약 호조로 매출이 증가하고 구조조정 이익으로 순이익이 흑자 전환됨.",
+    "revenue_yoy": 4.9
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm"
+  },
+  {
    "accession": "0000723531-26-000011",
    "ticker": "PAYX",
    "company": "PAYCHEX INC",
@@ -13,7 +112,20 @@
    "sic": "8700",
    "industry": "Services-Engineering, Accounting, Research, Management",
    "sector": "산업재",
-   "num_tries": 1
+   "num_tries": 2,
+   "numbers": {
+    "revenue": 1626.0,
+    "revenue_prior": 1557.6,
+    "eps_gaap": 1.13,
+    "eps_gaap_prior": 1.1,
+    "eps_adj": 1.3,
+    "eps_adj_prior": 1.26,
+    "period": "Q2 FY2027",
+    "guidance": "상향",
+    "summary": "자문 솔루션 수요로 매출이 증가했고 PEO 부문 전망을 상향했다.",
+    "revenue_yoy": 4.4
+   },
+   "pr_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm"
   },
   {
    "accession": "0001437749-26-040490",
@@ -96835,5 +96947,5 @@
    "sector": "커뮤니케이션"
   }
  ],
- "updated_at": "2026-12-23T01:33:14.821417+09:00"
+ "updated_at": "2026-12-23T11:49:23.096160+09:00"
 }
