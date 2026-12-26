@@ -1,290 +1,789 @@
 {
- "updated_at": "2026-12-26T01:16:30.428271+09:00",
+ "updated_at": "2026-12-26T11:39:08.618943+09:00",
  "event_notes": {
-  "why": "코스피는 산타랠리 기대감과 반도체 대형주 중심의 관심 속에 0.44퍼센트 상승 마감했으나 5300선 문턱에서 밀렸고, 코스닥은 외국인 연속 매도를 부른 살인적 변동성 등의 영향으로 0.45퍼센트 하락했다. 업종별로는 증권사 코스피 전망이나 금리 및 AI 반도체 관련 뉴스가 전해진 가운데 자동차와 증권, 은행 업종 등이 상승한 반면 바이오와 이차전지는 약세를 보였다.",
-  "watch": "연말 산타랠리 기대감 속에서 뉴욕증시의 연준 의사록 공개와 AI 기술주 흐름을 주시해야 하며, 국내로는 반도체 소부장의 중국 규제 우려와 용인 클러스터 모멘텀 등을 지켜봐야 한다."
+  "why": "삼전닉스가 주춤하는 사이 로봇 기대감이 부각된 현대차가 오르면서 자동차 업종이 1.78퍼센트 상승했고, 코스피는 외국인 비중이 8개월 만에 최저를 기록한 가운데서도 0.44퍼센트 소폭 올랐다. 반면 바이오 마이너스 2.08퍼센트와 2차전지 마이너스 1.48퍼센트는 하락세를 보였다.",
+  "watch": "새해에 메모리반도체가 무역흑자를 이끈 것처럼 반도체 수급이 회복될지와 연준의 1월 금리 인상 가능성에 따른 한은의 셈법을 지켜봐야 한다."
  },
- "clusters": [],
+ "clusters": [
+  {
+   "title": "환율 동향 및 NDF 마감",
+   "sources": [
+    "news.einfomax.co.kr",
+    "newsway.co.kr",
+    "ntoday.co.kr"
+   ],
+   "count": 4,
+   "items": [
+    {
+     "title": "[美 의존 보고서4] 반도체가 끌어내린 환율...내년엔 美 금리·해외투자...",
+     "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131979",
+     "source": "ntoday.co.kr",
+     "published": "2026-12-26T09:50:00+09:00",
+     "dup_count": 1,
+     "summary": "미국의 경제 정책 변화와 한미 금리차가 내년 한국 경제와 환율의 핵심 변수로 작용한다."
+    },
+    {
+     "title": "[외환] 성탄절 휴일에 거래 '절벽'...1,340원 턱밑",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451350",
+     "source": "news.einfomax.co.kr",
+     "published": "2026-12-26T10:02:00+09:00",
+     "dup_count": 0,
+     "summary": "성탄절 연휴로 거래가 줄어든 달러-원 환율이 1,340원 턱밑에서 장을 마감했다."
+    },
+    {
+     "title": "NDF, 1,333.50/ 1,333.90원...0.90원↑",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451349",
+     "source": "news.einfomax.co.kr",
+     "published": "2026-12-26T10:00:00+09:00",
+     "dup_count": 0,
+     "summary": "뉴욕 NDF 시장에서 달러-원 1개월물이 소폭 상승하며 1,330원대 후반에서 거래됐다."
+    },
+    {
+     "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026122314481801976",
+     "source": "newsway.co.kr",
+     "published": "2026-12-26T09:24:00+09:00",
+     "dup_count": 0,
+     "summary": "내년 환율 전망을 두고 국내 대형은행들 사이에서 1,280원과 1,460원으로 의견이 엇갈렸다."
+    }
+   ]
+  },
+  {
+   "title": "반도체 수출 및 무역 구조 분석",
+   "sources": [
+    "4th.kr",
+    "news-s.kr",
+    "sentv.co.kr"
+   ],
+   "count": 3,
+   "items": [
+    {
+     "title": "늘어난 무역흑자 96.3%가 메모리반도체...빼면 5년 연속 적자",
+     "url": "https://news-s.kr/view.html?id=L26122611171537e4",
+     "source": "news-s.kr",
+     "published": "2026-12-26T11:28:00+09:00",
+     "dup_count": 0,
+     "summary": "올해 무역흑자의 96.3%가 메모리반도체에서 나와 특정 품목 의존도가 심화됐다."
+    },
+    {
+     "title": "일자리 창출 효과 반도체 6배...정부, 15년 표류 ‘서발법’ 재추진",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612260012",
+     "source": "sentv.co.kr",
+     "published": "2026-12-26T10:24:00+09:00",
+     "dup_count": 0,
+     "summary": "정부가 고용 창출 효과가 큰 서비스산업 육성을 위해 '서발법' 재추진에 나섰다."
+    },
+    {
+     "title": "美 수출통제 고삐...中 반도체 굴기 가능할까",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124958",
+     "source": "4th.kr",
+     "published": "2026-12-26T09:46:00+09:00",
+     "dup_count": 0,
+     "summary": "미국 의회의 수출통제 강화 법안에도 불구하고 중국의 AI 반도체 굴기 지속 여부가 주목된다."
+    }
+   ]
+  },
+  {
+   "title": "미국 금리 정책과 한국은행의 딜레마",
+   "sources": [
+    "edaily.co.kr",
+    "enewstoday.co.kr"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "성장 꺾여도 금리 올린다...1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01279206645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "source": "edaily.co.kr",
+     "published": "2026-12-26T11:20:00+09:00",
+     "dup_count": 0,
+     "summary": "연준의 1월 금리 인상 전망 속에서 물가 부담으로 한은의 셈법이 복잡해졌다."
+    },
+    {
+     "title": "[금쪽상식] 중앙은행의 독립성, 왜 중요할까",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508579",
+     "source": "enewstoday.co.kr",
+     "published": "2026-12-26T10:00:00+09:00",
+     "dup_count": 0,
+     "summary": "중앙은행의 독립성이 통화정책 집행과 금융시장 신뢰를 위한 핵심 화두로 떠올랐다."
+    }
+   ]
+  },
+  {
+   "title": "중국 경제 및 금융 동향",
+   "sources": [
+    "g-enews.com",
+    "magazine.hankyung.com"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계...기업 자금조달...",
+     "url": "https://www.g-enews.com/view.php?ud=2026122611051339912bd56fbc3c_1",
+     "source": "g-enews.com",
+     "published": "2026-12-26T11:10:00+09:00",
+     "dup_count": 1,
+     "summary": "인민은행이 채권시장 과열을 경계한 가운데 1년물과 5년물 LPR이 19개월째 동결됐다."
+    },
+    {
+     "title": "“미·중 관계, 그 어느 때보다 강해졌다”[이주의 한마디]",
+     "url": "https://magazine.hankyung.com/business/article/202612240925b",
+     "source": "magazine.hankyung.com",
+     "published": "2026-12-26T09:39:00+09:00",
+     "dup_count": 0,
+     "summary": "12월 초순 반도체 수출이 급증하며 전체 수출 실적을 견인한 것으로 나타났다."
+    }
+   ]
+  },
+  {
+   "title": "외국인 수급과 반도체 증시 영향",
+   "sources": [
+    "mediapen.com",
+    "moneystorm.kr"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다...2027년 반등 ...",
+     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10045",
+     "source": "moneystorm.kr",
+     "published": "2026-12-26T10:18:00+09:00",
+     "dup_count": 1,
+     "summary": "올해 외국인 순매도 물량을 개인과 기관이 받아낸 가운데 향후 외국인 순매수 전환이 주목된다."
+    },
+    {
+     "title": "코스피 외국인 비중 8개월 만에 최저...새해, 반도체가 수급 회복 이끌까",
+     "url": "https://www.mediapen.com/news/view/1147244",
+     "source": "mediapen.com",
+     "published": "2026-12-26T10:24:00+09:00",
+     "dup_count": 0,
+     "summary": "반도체 눈높이 하락과 함께 코스피 외국인 비중이 8개월 만에 최저치를 기록했다."
+    }
+   ]
+  },
+  {
+   "title": "증시 업종별 희비 교차 (반도체와 타 업종)",
+   "sources": [
+    "kjdaily.com",
+    "mt.co.kr"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "삼성전자 거래대금 1위 탈환...SK하이닉스 49.2%↓",
+     "url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
+     "source": "kjdaily.com",
+     "published": "2026-12-26T08:58:00+09:00",
+     "dup_count": 3,
+     "summary": "삼성전자가 거래대금 1위를 탈환한 가운데 코스피200지수는 상승하고 코스닥은 하락했다."
+    },
+    {
+     "title": "\"20% 뛰었다\" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시...",
+     "url": "https://www.mt.co.kr/stock/2026/12/26/2026122416554450661",
+     "source": "mt.co.kr",
+     "published": "2026-12-26T09:30:00+09:00",
+     "dup_count": 0,
+     "summary": "반도체주는 약세를 보였으나 코스피는 주간 기준 상승 마감하며 5200선을 회복했다."
+    }
+   ]
+  },
+  {
+   "title": "가상화폐(비트코인) ETF 및 시장 전망",
+   "sources": [
+    "coinreaders.com",
+    "tokenpost.kr"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "[시세] 비트코인(BTC) ETF에 2억 8,200만 달러 유입...5만 651달러 넘을까",
+     "url": "http://coinreaders.com/281282",
+     "source": "coinreaders.com",
+     "published": "2026-12-26T09:28:00+09:00",
+     "dup_count": 0,
+     "summary": "비트코인 ETF에 대규모 자금이 유입된 가운데 5만 651달러 돌파 여부와 지지선 방어가 주목된다."
+    },
+    {
+     "title": "비트코인 1만 달러 하락 전망 유지...미국 증시도 장기 침체 경고",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/460516",
+     "source": "tokenpost.kr",
+     "published": "2026-12-26T09:18:00+09:00",
+     "dup_count": 0,
+     "summary": "블룸버그 전략가가 비트코인 1만 달러 하락 및 미국 증시의 20% 조정 전망을 유지했다."
+    }
+   ]
+  },
+  {
+   "title": "가상화폐 처분 관련 DAT 기업 이슈",
+   "sources": [
+    "kbmaeil.com",
+    "yna.co.kr"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "비트코인 처분에 연이틀 상한가...DAT 기업의 역설",
+     "url": "https://www.kbmaeil.com/article/20261226500028",
+     "source": "kbmaeil.com",
+     "published": "2026-12-26T09:16:00+09:00",
+     "dup_count": 0,
+     "summary": "비트맥스가 비트코인 전량 처분 계획을 밝힌 후 연이틀 상한가를 기록하는 역설적 흐름을 보였다."
+    },
+    {
+     "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가...DAT 기업의 딜레마",
+     "url": "https://www.yna.co.kr/view/AKR20261225000500002?input=1195m",
+     "source": "yna.co.kr",
+     "published": "2026-12-26T09:00:00+09:00",
+     "dup_count": 0,
+     "summary": "비트맥스가 비트코인 매각 공시 이후 연이틀 상한가를 기록하는 등 이상 급등 현상을 보였다."
+    }
+   ]
+  },
+  {
+   "title": "증시 결산 및 내년 전망",
+   "sources": [
+    "news.bizwatch.co.kr",
+    "seoulfn.com"
+   ],
+   "count": 2,
+   "items": [
+    {
+     "title": "[데스크칼럼] 사상 최대의 해, 웃지 못한 사람들",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=646609",
+     "source": "seoulfn.com",
+     "published": "2026-12-26T09:00:00+09:00",
+     "dup_count": 0,
+     "summary": "사상 최대 수출 실적에도 불구하고 반도체 편중과 수출 품목 의존도에 대한 우려가 제기됐다."
+    },
+    {
+     "title": "내년 코스피 7000?...\"연초 보릿고개 넘기면 기회\"",
+     "url": "https://news.bizwatch.co.kr/article/market/2026/12/23/0028",
+     "source": "news.bizwatch.co.kr",
+     "published": "2026-12-26T09:00:00+09:00",
+     "dup_count": 0,
+     "summary": "전문가들은 연초 보릿고개를 넘기면 2027년 한국 증시에 기회가 올 수 있다고 전망했다."
+    }
+   ]
+  },
+  {
+   "title": "삼성전자 배당 관련 정보",
+   "sources": [
+    "startuptoday.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[기획] 28일 삼성전자 배당 막차 놓치면 끝?...배당락 이후 주목할 종목",
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823058",
+     "source": "startuptoday.co.kr",
+     "published": "2026-12-26T10:50:00+09:00",
+     "dup_count": 0,
+     "summary": "코스피 연말 배당수익률이 2.0%로 전망되는 가운데 배당락 이후 자금 이동에 관심이 쏠린다."
+    }
+   ]
+  },
+  {
+   "title": "글로벌 산업 보조금 및 지원 체계",
+   "sources": [
+    "4th.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "글로벌 보조금 전쟁...韓 산업지원 체계 대전환 시급",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124959",
+     "source": "4th.kr",
+     "published": "2026-12-26T10:16:00+09:00",
+     "dup_count": 0,
+     "summary": "글로벌 보조금 경쟁 속에서 한국의 산업지원 금융 규모가 주요국 평균의 절반에 그쳤다."
+    }
+   ]
+  },
+  {
+   "title": "현대차 및 로봇 관련 주가 동향",
+   "sources": [
+    "thescoop.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "삼전닉스 주춤하자 현대차 펄펄...자동차 아닌 로봇이 띄운 주가 [주간 ...",
+     "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773",
+     "source": "thescoop.co.kr",
+     "published": "2026-12-26T10:06:00+09:00",
+     "dup_count": 4,
+     "summary": "반도체가 주춤한 사이 현대차는 로봇 기대감 등에 힘입어 주가가 크게 상승했다."
+    }
+   ]
+  },
+  {
+   "title": "포항 부동산 시장 하락세",
+   "sources": [
+    "kbmaeil.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "포항 아파트값 106주째 하락...전셋값 하락률도 전국 1·2위",
+     "url": "https://www.kbmaeil.com/article/20261226500031",
+     "source": "kbmaeil.com",
+     "published": "2026-12-26T10:06:00+09:00",
+     "dup_count": 0,
+     "summary": "포항 아파트값과 전셋값이 하락세를 지속하며 미분양 주택 적체와 금리 인상 여파를 겪고 있다."
+    }
+   ]
+  },
+  {
+   "title": "개인투자자의 ETF 투자 동향 (S&P500)",
+   "sources": [
+    "sisajournal-e.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 'S&P500' 최다 순매수",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426010",
+     "source": "sisajournal-e.com",
+     "published": "2026-12-26T09:56:00+09:00",
+     "dup_count": 0,
+     "summary": "개인 투자자들이 코스피 고점 이후 S&P500 등 ETF 시장에서 레버리지 상품을 적극 매수했다."
+    }
+   ]
+  },
+  {
+   "title": "가계대출 및 이자 부담",
+   "sources": [
+    "sedaily.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "“월급 들어오면 뭐하나, 이자만 67만원인데”...급할 때 요긴하던 ‘마...",
+     "url": "https://www.sedaily.com/article/20131136?ref=naver",
+     "source": "sedaily.com",
+     "published": "2026-12-26T09:45:00+09:00",
+     "dup_count": 0,
+     "summary": "기준금리 인상 여파로 대출금리가 오르면서 마이너스통장 이용자들의 이자 부담이 커지고 있다."
+    }
+   ]
+  },
+  {
+   "title": "한컴위드 주가 변동",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "최근 5거래일 한컴위드 주가 변동 현황",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573582",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:30:00+09:00",
+     "dup_count": 0,
+     "summary": "한컴위드의 24일 KRX 마감 주가는 직전 거래일 대비 730원 하락한 7,160원을 기록했다."
+    }
+   ]
+  },
+  {
+   "title": "에이비엘바이오 주가 하락",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "12월 4주차 에이비엘바이오 주가 하락세 지속 5만원대 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573579",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:26:00+09:00",
+     "dup_count": 0,
+     "summary": "에이비엘바이오 주가가 하락세를 보이며 24일 50,200원으로 거래를 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "아이씨티케이 주가 하락",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "12월 4주차 아이씨티케이 주가 3만원대 하락 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573575",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:10:00+09:00",
+     "dup_count": 0,
+     "summary": "아이씨티케이의 24일 주가는 전일 대비 2,800원 하락한 32,100원에 장을 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "에코프로비엠 주가 하락",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "12월 4주차 에코프로비엠 주가 9만4300원 하락 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573576",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:10:00+09:00",
+     "dup_count": 0,
+     "summary": "에코프로비엠 주가가 최근 약세 흐름을 보이며 9만4300원으로 장을 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "엑스게이트 주가 변동",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "12월 4주차 엑스게이트 최고가 기록 후 약세 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573574",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:08:00+09:00",
+     "dup_count": 0,
+     "summary": "엑스게이트 주가가 최고가 기록 후 하락세를 보이며 장을 마감했다."
+    }
+   ]
+  },
+  {
+   "title": "현대바이오 주가 등락",
+   "sources": [
+    "joongangenews.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "12월 4주차 현대바이오 주가 6천원대 등락 마감",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=573570",
+     "source": "joongangenews.com",
+     "published": "2026-12-26T09:04:00+09:00",
+     "dup_count": 0,
+     "summary": "현대바이오 주가가 24일 소폭 하락하며 6,740원에 거래를 마쳤다."
+    }
+   ]
+  },
+  {
+   "title": "글로벌 유동성과 AI·반도체 증시 전망",
+   "sources": [
+    "dealsite.co.kr"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심...글로벌 유동성이 관건",
+     "url": "https://dealsite.co.kr/articles/175244",
+     "source": "dealsite.co.kr",
+     "published": "2026-12-26T09:02:00+09:00",
+     "dup_count": 0,
+     "summary": "전문가들은 AI와 반도체가 여전히 증시 핵심이며 글로벌 유동성이 내년 시장의 관건이라고 진단했다."
+    }
+   ]
+  },
+  {
+   "title": "방산 및 현대차 관련 ETF 강세",
+   "sources": [
+    "kjdaily.com"
+   ],
+   "count": 1,
+   "items": [
+    {
+     "title": "방산 레버리지 22.8% 누적 상승...현대차 ETF 강세",
+     "url": "http://www.kjdaily.com/article.php?aid=1798242971696354276",
+     "source": "kjdaily.com",
+     "published": "2026-12-26T08:58:00+09:00",
+     "dup_count": 1,
+     "summary": "미국의 대중국 반도체 수출통제 여파로 외국인이 대거 순매도한 가운데 방산 및 현대차 관련 ETF는 강세를 보였다."
+    }
+   ]
+  }
+ ],
  "items": [
   {
-   "title": "앤트로픽 상장 후 최고가...스페이스X 시총 추격",
-   "url": "http://www.kjdaily.com/article.php?aid=1798212254696358276",
-   "source": "kjdaily.com",
-   "published": "2026-12-26T00:26:00+09:00",
-   "dup_count": 1,
-   "summary": "앤트로픽이 상장 후 최고가를 기록했으나 규제와 차익실현으로 하락했다."
-  },
-  {
-   "title": "증권사 코스피 전망의 오차...5,500 예상했지만 9,300 돌파",
-   "url": "http://www.kjdaily.com/article.php?aid=1798211604696356276",
-   "source": "kjdaily.com",
-   "published": "2026-12-26T00:16:00+09:00",
+   "title": "늘어난 무역흑자 96.3%가 메모리반도체...빼면 5년 연속 적자",
+   "url": "https://news-s.kr/view.html?id=L26122611171537e4",
+   "source": "news-s.kr",
+   "published": "2026-12-26T11:28:00+09:00",
    "dup_count": 0,
-   "summary": "증권사는 코스피가 5,500선일 것으로 예상했으나 실제는 9,300을 넘었다."
+   "summary": "올해 무역흑자의 96.3%가 메모리반도체에서 나와 특정 품목 의존도가 심화됐다."
   },
   {
-   "title": "“금리 2~3회 인상 전망...최고 4% 갈 수도”",
-   "url": "https://www.joongang.co.kr/article/25490874",
-   "source": "joongang.co.kr",
-   "published": "2026-12-26T00:11:00+09:00",
+   "title": "성장 꺾여도 금리 올린다...1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01279206645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "edaily.co.kr",
+   "published": "2026-12-26T11:20:00+09:00",
    "dup_count": 0,
-   "summary": "한은은 내년 연말 기준금리가 현재보다 0.75%p 높은 4%에 이를 수 있다."
+   "summary": "연준의 1월 금리 인상 전망 속에서 물가 부담으로 한은의 셈법이 복잡해졌다."
   },
   {
-   "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선'",
-   "url": "https://www.theguru.co.kr/news/article.html?no=111455",
-   "source": "theguru.co.kr",
-   "published": "2026-12-26T00:02:00+09:00",
-   "dup_count": 0,
-   "summary": "국내 증권사는 코스피 내년 전망을 9000으로, 월가는 7000선으로 보았다."
-  },
-  {
-   "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\"",
-   "url": "https://www.g-enews.com/view.php?ud=202612251420142912906806b77b_1",
+   "title": "[중국경제 인사이드] 中 인민은행, 채권시장 과열 경계...기업 자금조달...",
+   "url": "https://www.g-enews.com/view.php?ud=2026122611051339912bd56fbc3c_1",
    "source": "g-enews.com",
-   "published": "2026-12-26T00:00:00+09:00",
-   "dup_count": 0,
-   "summary": "삼성전자의 12월 28일 배당 마감일은 코스피 지수 전체 배당락에 영향을 준다."
-  },
-  {
-   "title": "금(금값, 금시세) 18K 14K 얼마?...연휴 이후 흐름은",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639190",
-   "source": "cbci.co.kr",
-   "published": "2026-12-26T00:00:00+09:00",
-   "dup_count": 0,
-   "summary": "뉴욕증시 상승과 연말 원·달러 환율 흐름이 국내 금 시세에 영향을 미친다."
-  },
-  {
-   "title": "[심층분석] 반도체 대형주 이익과 주가의 역설...수급 공백 해소 시 적정...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98700",
-   "source": "thefairnews.co.kr",
-   "published": "2026-12-26T00:00:00+09:00",
-   "dup_count": 0,
-   "summary": "반도체 대형주의 이익 회복은 글로벌 수출과 대외 물가·금리 안정이 좌우한다."
-  },
-  {
-   "title": "[뉴욕증시 전망] 연말 산타랠리 기대감...연준 의사록·AI 기술주 촉각",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98884",
-   "source": "thefairnews.co.kr",
-   "published": "2026-12-26T00:00:00+09:00",
+   "published": "2026-12-26T11:10:00+09:00",
    "dup_count": 1,
-   "summary": "뉴욕증시는 연말 산타랠리 기대감과 함께 연준 의사록과 AI 규제에 주목한다."
+   "summary": "인민은행이 채권시장 과열을 경계한 가운데 1년물과 5년물 LPR이 19개월째 동결됐다."
   },
   {
-   "title": "\"외국인도 한국 싼 건 안다\"...연속 매도 부른 원인은 '살인적 변동성'",
-   "url": "https://www.newsis.com/view/NISX20261221_0003918013",
-   "source": "newsis.com",
-   "published": "2026-12-26T00:00:00+09:00",
-   "dup_count": 1,
-   "summary": "마이크론 호실적에도 미 상원의 대중 수출통제 우려로 외국인 매도가 이어졌다."
-  },
-  {
-   "title": "반도체 소부장, 中 규제 우려↑...용인 클러스터가 새 모멘텀 될까",
-   "url": "https://www.newsis.com/view/NISX20261223_0003921461",
-   "source": "newsis.com",
-   "published": "2026-12-26T00:00:00+09:00",
+   "title": "[기획] 28일 삼성전자 배당 막차 놓치면 끝?...배당락 이후 주목할 종목",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823058",
+   "source": "startuptoday.co.kr",
+   "published": "2026-12-26T10:50:00+09:00",
    "dup_count": 0,
-   "summary": "미국의 대중국 규제로 반도체 소부장의 불확실성이 커진 가운데 용인 클러스터가 주목받는다."
+   "summary": "코스피 연말 배당수익률이 2.0%로 전망되는 가운데 배당락 이후 자금 이동에 관심이 쏠린다."
   },
   {
-   "title": "2027년 美 증시 전망 극과 극...S&P500 월가 엇갈린 시선",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98902",
-   "source": "thefairnews.co.kr",
-   "published": "2026-12-26T00:00:00+09:00",
-   "dup_count": 1,
-   "summary": "2027년 美 증시는 AI 성장 기대감과 고금리 부담 속에서 엇갈린 전망을 보이고 있다."
-  },
-  {
-   "title": "12월 25일 모닝뉴스 헤드라인",
-   "url": "https://www.radiokorea.com/news/article.php?uid=513844",
-   "source": "radiokorea.com",
-   "published": "2026-12-25T23:50:00+09:00",
+   "title": "일자리 창출 효과 반도체 6배...정부, 15년 표류 ‘서발법’ 재추진",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612260012",
+   "source": "sentv.co.kr",
+   "published": "2026-12-26T10:24:00+09:00",
    "dup_count": 0,
-   "summary": "올해 극심한 변동성을 겪은 주식시장을 두고 전문가들의 내년 전망이 엇갈리고 있다."
+   "summary": "정부가 고용 창출 효과가 큰 서비스산업 육성을 위해 '서발법' 재추진에 나섰다."
   },
   {
-   "title": "한강벨트 집값 하락 확산...강남3구 이어 목동·여의도 소재 자치구도 약...",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309499",
-   "source": "topstarnews.net",
-   "published": "2026-12-25T23:42:00+09:00",
+   "title": "코스피 외국인 비중 8개월 만에 최저...새해, 반도체가 수급 회복 이끌까",
+   "url": "https://www.mediapen.com/news/view/1147244",
+   "source": "mediapen.com",
+   "published": "2026-12-26T10:24:00+09:00",
    "dup_count": 0,
-   "summary": "내년 서울 부동산시장의 주요 변수는 한은의 기준금리와 주택담보대출 금리 등이다."
+   "summary": "반도체 눈높이 하락과 함께 코스피 외국인 비중이 8개월 만에 최저치를 기록했다."
   },
   {
-   "title": "[이브닝컷] 산타랠리 오다 말았나···5300선 문턱서 밀린 코스피",
-   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262766",
-   "source": "womaneconomy.co.kr",
-   "published": "2026-12-25T23:00:00+09:00",
-   "dup_count": 3,
-   "summary": "24일 코스피는 상승 출발했으나 장중 상승 폭을 줄이며 5246.43으로 마감했다."
-  },
-  {
-   "title": "[경제톡톡] 새해 코스피 9000시대 다시 열릴까?...AI·반도체 증시 관심...",
-   "url": "http://www.sisacast.kr/news/articleView.html?idxno=103659",
-   "source": "sisacast.kr",
-   "published": "2026-12-25T22:58:00+09:00",
-   "dup_count": 0,
-   "summary": "AI 산업 성장과 반도체 슈퍼사이클이 새해 코스피 9000시대를 이끌지 관심이다."
-  },
-  {
-   "title": "\"내년 코스피 5000~7000선 전망\"...연초 증시 주요 변수는",
-   "url": "https://www.newsis.com/view/NISX20261225_0003923889",
-   "source": "newsis.com",
-   "published": "2026-12-25T21:23:00+09:00",
-   "dup_count": 0,
-   "summary": "전문가들은 1분기 피벗 가능성에 따라 코스피가 6500~7000선까지 오를 수 있다고 본다."
-  },
-  {
-   "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 ...",
-   "url": "https://www.sedaily.com/article/20131112?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-25T21:16:00+09:00",
-   "dup_count": 0,
-   "summary": "내년 美 증시 전망에 대한 월가의 시차가 글로벌 금융위기 이후 두 번째로 크게 벌어졌다."
-  },
-  {
-   "title": "[정원석의 매크로 리뷰 <50> 2027년 한국 경제 3대 변수] 메모리 정점론...",
-   "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800026.html",
-   "source": "economychosun.com",
-   "published": "2026-12-25T21:14:00+09:00",
-   "dup_count": 0,
-   "summary": "한국은행은 2027년 두 차례 추가 기준금리 인상 가능성이 크다고 전망했다."
-  },
-  {
-   "title": "2027년 글로벌 유로화의 해가 되기 위한 조건",
-   "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800031.html",
-   "source": "economychosun.com",
-   "published": "2026-12-25T21:14:00+09:00",
-   "dup_count": 0,
-   "summary": "연준이 기준금리를 인상한 가운데 한은은 과거 미국과의 통화스와프 협정을 맺었다."
-  },
-  {
-   "title": "[주식 클래스 <11>] 역대 최대 실적에도 반 토막 난 엔터주, 2027년은 ‘...",
-   "url": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800048.html",
-   "source": "economychosun.com",
-   "published": "2026-12-25T21:14:00+09:00",
-   "dup_count": 0,
-   "summary": "엔터주는 역대 최대 실적에도 AI 반도체 선호 현상 등으로 주가가 부진했다."
-  },
-  {
-   "title": "“먹고살기 너무 힘들다” 버텼지만 결국...이자 폭탄 맞은 자영업자들",
-   "url": "https://www.sedaily.com/article/20131108?ref=naver",
-   "source": "sedaily.com",
-   "published": "2026-12-25T20:34:00+09:00",
-   "dup_count": 0,
-   "summary": "올해 3분기 말 자영업자 1인당 연간 이자비용이 지난해보다 150만 원 늘어났다."
-  },
-  {
-   "title": "민주당, 지방 싫다는 한국은행에 \"뭘 위해 죽창 드나\"",
-   "url": "https://www.wikitree.co.kr/articles/1186423",
-   "source": "wikitree.co.kr",
-   "published": "2026-12-25T19:02:00+09:00",
-   "dup_count": 0,
-   "summary": "민주당은 지방 이전에 반대하는 한국은행 내부 논리를 비판하며 근거를 요구했다."
-  },
-  {
-   "title": "\"미국 주식 20% 올라도 본전 못 찾는다?\"...서학개미들에 날아온 1230원의...",
-   "url": "https://www.fnnews.com/news/202612251810321608",
-   "source": "fnnews.com",
-   "published": "2026-12-25T18:13:00+09:00",
-   "dup_count": 0,
-   "summary": "바클레이즈는 국내 반도체 수출 호황을 배경으로 원화 강세를 전망했다."
-  },
-  {
-   "title": "美 서버업체 슈퍼마이크로, 반도체 中 밀수 통로됐다",
-   "url": "https://www.hankyung.com/article/2026122524391",
-   "source": "hankyung.com",
-   "published": "2026-12-25T18:07:00+09:00",
-   "dup_count": 0,
-   "summary": "슈퍼마이크로가 동남아 위장 기업을 활용해 미국의 대중국 반도체 수출 규제를 우회했다."
-  },
-  {
-   "title": "[사설] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 활력 살릴 대...",
-   "url": "https://www.hani.co.kr/arti/opinion/editorial/1293721.html",
-   "source": "hani.co.kr",
-   "published": "2026-12-25T18:02:00+09:00",
-   "dup_count": 0,
-   "summary": "고금리와 내수 부진을 겪는 영세 자영업자를 위한 실효성 있는 대책이 시급하다."
-  },
-  {
-   "title": "[2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는......",
-   "url": "https://www.venturesquare.net/1140006/",
-   "source": "venturesquare.net",
-   "published": "2026-12-25T18:00:00+09:00",
-   "dup_count": 0,
-   "summary": "정부는 2026년 AI 인프라 투자와 반도체 호황에 힘입어 사상 최대 수출을 전망했다."
-  },
-  {
-   "title": "[외환-마감] 성탄절 환시는 개점휴업...거래 '제로'",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451333",
-   "source": "news.einfomax.co.kr",
-   "published": "2026-12-25T17:56:00+09:00",
-   "dup_count": 0,
-   "summary": "성탄절 휴장으로 달러-원 환율 시세가 형성되지 않은 채 1,330원대 호가가 제시됐다."
-  },
-  {
-   "title": "희토류부터 AI 칩까지...미·중 기술 패권 전쟁 다시 불붙었다",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517934",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-25T17:42:00+09:00",
-   "dup_count": 0,
-   "summary": "미국과 중국이 희토류와 AI 칩을 둘러싼 기술 패권 전쟁을 다시 벌이고 있다."
-  },
-  {
-   "title": "[글로벌 마켓 뷰] AI가 끌고 정치가 흔든다...2027년 美증시, '실적의 해...",
-   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10040",
+   "title": "[마켓 뷰] 외국인 232조 던지고 월가도 코스피 1만 접었다...2027년 반등 ...",
+   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10045",
    "source": "moneystorm.kr",
-   "published": "2026-12-25T17:40:00+09:00",
+   "published": "2026-12-26T10:18:00+09:00",
    "dup_count": 1,
-   "summary": "미 의회의 대중국 반도체 수출 제한 등 정치적 변수가 美 증시에 영향을 미치고 있다."
+   "summary": "올해 외국인 순매도 물량을 개인과 기관이 받아낸 가운데 향후 외국인 순매수 전환이 주목된다."
   },
   {
-   "title": "307조원 몰린 미국 IPO 시장...한미반도체·HD현대일렉트릭 주목",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
-   "source": "pinpointnews.co.kr",
-   "published": "2026-12-25T17:14:00+09:00",
+   "title": "글로벌 보조금 전쟁...韓 산업지원 체계 대전환 시급",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124959",
+   "source": "4th.kr",
+   "published": "2026-12-26T10:16:00+09:00",
    "dup_count": 0,
-   "summary": "미국 IPO 시장의 변화는 AI와 반도체 등 대규모 설비투자를 하는 국내 증시에 시사점을 준다."
+   "summary": "글로벌 보조금 경쟁 속에서 한국의 산업지원 금융 규모가 주요국 평균의 절반에 그쳤다."
   },
   {
-   "title": "“방어주가 26% 폭락” “그만 좀 팔아” 곡소리...“지금이 기회” 무슨...",
-   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/25/20261225500147?wlog_tag3=naver",
-   "source": "seoul.co.kr",
-   "published": "2026-12-25T17:04:00+09:00",
-   "dup_count": 0,
-   "summary": "연말 국내 증시는 일부 업종에만 랠리가 집중되며 외국인·개인 매수와 무관한 하락세를 겪었다."
+   "title": "삼전닉스 주춤하자 현대차 펄펄...자동차 아닌 로봇이 띄운 주가 [주간 ...",
+   "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773",
+   "source": "thescoop.co.kr",
+   "published": "2026-12-26T10:06:00+09:00",
+   "dup_count": 4,
+   "summary": "반도체가 주춤한 사이 현대차는 로봇 기대감 등에 힘입어 주가가 크게 상승했다."
   },
   {
-   "title": "2027년 서울 부동산시장, 숨 고른 뒤 반등할 수도",
-   "url": "https://shindonga.donga.com/3/all/13/6513121/1",
-   "source": "shindonga.donga.com",
-   "published": "2026-12-25T17:01:00+09:00",
+   "title": "포항 아파트값 106주째 하락...전셋값 하락률도 전국 1·2위",
+   "url": "https://www.kbmaeil.com/article/20261226500031",
+   "source": "kbmaeil.com",
+   "published": "2026-12-26T10:06:00+09:00",
    "dup_count": 0,
-   "summary": "기준금리 인상과 주가 폭락 여파로 2027년 서울 부동산시장의 향방에 관심이 쏠린다."
+   "summary": "포항 아파트값과 전셋값이 하락세를 지속하며 미분양 주택 적체와 금리 인상 여파를 겪고 있다."
   },
   {
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 25일)",
-   "url": "https://www.hankyung.com/article/202612252248i",
-   "source": "hankyung.com",
-   "published": "2026-12-25T17:00:00+09:00",
+   "title": "[외환] 성탄절 휴일에 거래 '절벽'...1,340원 턱밑",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451350",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-26T10:02:00+09:00",
    "dup_count": 0,
-   "summary": "미국의 대중국 첨단 반도체 규제 강화 가능성에 중국 정부가 강하게 반발하고 있다."
+   "summary": "성탄절 연휴로 거래가 줄어든 달러-원 환율이 1,340원 턱밑에서 장을 마감했다."
   },
   {
-   "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/25/JUEQDWZJ45CVHAXGHSQB67RKR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "source": "chosun.com",
-   "published": "2026-12-25T17:00:00+09:00",
+   "title": "NDF, 1,333.50/ 1,333.90원...0.90원↑",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451349",
+   "source": "news.einfomax.co.kr",
+   "published": "2026-12-26T10:00:00+09:00",
    "dup_count": 0,
-   "summary": "슈퍼마이크로가 밀수출 통로로 이용되었으며, 이 매출이 실적 목표 달성에 영향을 미쳤다."
+   "summary": "뉴욕 NDF 시장에서 달러-원 1개월물이 소폭 상승하며 1,330원대 후반에서 거래됐다."
   },
   {
-   "title": "도쿄일렉트론, 미국발 반도체 규제에 비상...중국 매출 36.4% 노출",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=855160",
-   "source": "jemin.com",
-   "published": "2026-12-25T16:54:00+09:00",
+   "title": "[금쪽상식] 중앙은행의 독립성, 왜 중요할까",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508579",
+   "source": "enewstoday.co.kr",
+   "published": "2026-12-26T10:00:00+09:00",
    "dup_count": 0,
-   "summary": "미국의 반도체 수출통제 입법으로 중국 매출 비중이 큰 도쿄일렉트론이 타격을 입을 수 있다."
+   "summary": "중앙은행의 독립성이 통화정책 집행과 금융시장 신뢰를 위한 핵심 화두로 떠올랐다."
+  },
+  {
+   "title": "코스피 고점 후 매수 위축된 개인, ETF 시장선 'S&P500' 최다 순매수",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426010",
+   "source": "sisajournal-e.com",
+   "published": "2026-12-26T09:56:00+09:00",
+   "dup_count": 0,
+   "summary": "개인 투자자들이 코스피 고점 이후 S&P500 등 ETF 시장에서 레버리지 상품을 적극 매수했다."
+  },
+  {
+   "title": "[美 의존 보고서4] 반도체가 끌어내린 환율...내년엔 美 금리·해외투자...",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131979",
+   "source": "ntoday.co.kr",
+   "published": "2026-12-26T09:50:00+09:00",
+   "dup_count": 1,
+   "summary": "미국의 경제 정책 변화와 한미 금리차가 내년 한국 경제와 환율의 핵심 변수로 작용한다."
+  },
+  {
+   "title": "美 수출통제 고삐...中 반도체 굴기 가능할까",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124958",
+   "source": "4th.kr",
+   "published": "2026-12-26T09:46:00+09:00",
+   "dup_count": 0,
+   "summary": "미국 의회의 수출통제 강화 법안에도 불구하고 중국의 AI 반도체 굴기 지속 여부가 주목된다."
+  },
+  {
+   "title": "“월급 들어오면 뭐하나, 이자만 67만원인데”...급할 때 요긴하던 ‘마...",
+   "url": "https://www.sedaily.com/article/20131136?ref=naver",
+   "source": "sedaily.com",
+   "published": "2026-12-26T09:45:00+09:00",
+   "dup_count": 0,
+   "summary": "기준금리 인상 여파로 대출금리가 오르면서 마이너스통장 이용자들의 이자 부담이 커지고 있다."
+  },
+  {
+   "title": "“미·중 관계, 그 어느 때보다 강해졌다”[이주의 한마디]",
+   "url": "https://magazine.hankyung.com/business/article/202612240925b",
+   "source": "magazine.hankyung.com",
+   "published": "2026-12-26T09:39:00+09:00",
+   "dup_count": 0,
+   "summary": "12월 초순 반도체 수출이 급증하며 전체 수출 실적을 견인한 것으로 나타났다."
+  },
+  {
+   "title": "\"20% 뛰었다\" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시...",
+   "url": "https://www.mt.co.kr/stock/2026/12/26/2026122416554450661",
+   "source": "mt.co.kr",
+   "published": "2026-12-26T09:30:00+09:00",
+   "dup_count": 0,
+   "summary": "반도체주는 약세를 보였으나 코스피는 주간 기준 상승 마감하며 5200선을 회복했다."
+  },
+  {
+   "title": "최근 5거래일 한컴위드 주가 변동 현황",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573582",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:30:00+09:00",
+   "dup_count": 0,
+   "summary": "한컴위드의 24일 KRX 마감 주가는 직전 거래일 대비 730원 하락한 7,160원을 기록했다."
+  },
+  {
+   "title": "[시세] 비트코인(BTC) ETF에 2억 8,200만 달러 유입...5만 651달러 넘을까",
+   "url": "http://coinreaders.com/281282",
+   "source": "coinreaders.com",
+   "published": "2026-12-26T09:28:00+09:00",
+   "dup_count": 0,
+   "summary": "비트코인 ETF에 대규모 자금이 유입된 가운데 5만 651달러 돌파 여부와 지지선 방어가 주목된다."
+  },
+  {
+   "title": "12월 4주차 에이비엘바이오 주가 하락세 지속 5만원대 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573579",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:26:00+09:00",
+   "dup_count": 0,
+   "summary": "에이비엘바이오 주가가 하락세를 보이며 24일 50,200원으로 거래를 마감했다."
+  },
+  {
+   "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122314481801976",
+   "source": "newsway.co.kr",
+   "published": "2026-12-26T09:24:00+09:00",
+   "dup_count": 0,
+   "summary": "내년 환율 전망을 두고 국내 대형은행들 사이에서 1,280원과 1,460원으로 의견이 엇갈렸다."
+  },
+  {
+   "title": "비트코인 1만 달러 하락 전망 유지...미국 증시도 장기 침체 경고",
+   "url": "https://www.tokenpost.kr/news/cryptocurrency/460516",
+   "source": "tokenpost.kr",
+   "published": "2026-12-26T09:18:00+09:00",
+   "dup_count": 0,
+   "summary": "블룸버그 전략가가 비트코인 1만 달러 하락 및 미국 증시의 20% 조정 전망을 유지했다."
+  },
+  {
+   "title": "비트코인 처분에 연이틀 상한가...DAT 기업의 역설",
+   "url": "https://www.kbmaeil.com/article/20261226500028",
+   "source": "kbmaeil.com",
+   "published": "2026-12-26T09:16:00+09:00",
+   "dup_count": 0,
+   "summary": "비트맥스가 비트코인 전량 처분 계획을 밝힌 후 연이틀 상한가를 기록하는 역설적 흐름을 보였다."
+  },
+  {
+   "title": "12월 4주차 아이씨티케이 주가 3만원대 하락 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573575",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:10:00+09:00",
+   "dup_count": 0,
+   "summary": "아이씨티케이의 24일 주가는 전일 대비 2,800원 하락한 32,100원에 장을 마감했다."
+  },
+  {
+   "title": "12월 4주차 에코프로비엠 주가 9만4300원 하락 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573576",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:10:00+09:00",
+   "dup_count": 0,
+   "summary": "에코프로비엠 주가가 최근 약세 흐름을 보이며 9만4300원으로 장을 마감했다."
+  },
+  {
+   "title": "12월 4주차 엑스게이트 최고가 기록 후 약세 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573574",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:08:00+09:00",
+   "dup_count": 0,
+   "summary": "엑스게이트 주가가 최고가 기록 후 하락세를 보이며 장을 마감했다."
+  },
+  {
+   "title": "12월 4주차 현대바이오 주가 6천원대 등락 마감",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573570",
+   "source": "joongangenews.com",
+   "published": "2026-12-26T09:04:00+09:00",
+   "dup_count": 0,
+   "summary": "현대바이오 주가가 24일 소폭 하락하며 6,740원에 거래를 마쳤다."
+  },
+  {
+   "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심...글로벌 유동성이 관건",
+   "url": "https://dealsite.co.kr/articles/175244",
+   "source": "dealsite.co.kr",
+   "published": "2026-12-26T09:02:00+09:00",
+   "dup_count": 0,
+   "summary": "전문가들은 AI와 반도체가 여전히 증시 핵심이며 글로벌 유동성이 내년 시장의 관건이라고 진단했다."
+  },
+  {
+   "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가...DAT 기업의 딜레마",
+   "url": "https://www.yna.co.kr/view/AKR20261225000500002?input=1195m",
+   "source": "yna.co.kr",
+   "published": "2026-12-26T09:00:00+09:00",
+   "dup_count": 0,
+   "summary": "비트맥스가 비트코인 매각 공시 이후 연이틀 상한가를 기록하는 등 이상 급등 현상을 보였다."
+  },
+  {
+   "title": "[데스크칼럼] 사상 최대의 해, 웃지 못한 사람들",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646609",
+   "source": "seoulfn.com",
+   "published": "2026-12-26T09:00:00+09:00",
+   "dup_count": 0,
+   "summary": "사상 최대 수출 실적에도 불구하고 반도체 편중과 수출 품목 의존도에 대한 우려가 제기됐다."
+  },
+  {
+   "title": "내년 코스피 7000?...\"연초 보릿고개 넘기면 기회\"",
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/23/0028",
+   "source": "news.bizwatch.co.kr",
+   "published": "2026-12-26T09:00:00+09:00",
+   "dup_count": 0,
+   "summary": "전문가들은 연초 보릿고개를 넘기면 2027년 한국 증시에 기회가 올 수 있다고 전망했다."
+  },
+  {
+   "title": "삼성전자 거래대금 1위 탈환...SK하이닉스 49.2%↓",
+   "url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
+   "source": "kjdaily.com",
+   "published": "2026-12-26T08:58:00+09:00",
+   "dup_count": 3,
+   "summary": "삼성전자가 거래대금 1위를 탈환한 가운데 코스피200지수는 상승하고 코스닥은 하락했다."
+  },
+  {
+   "title": "방산 레버리지 22.8% 누적 상승...현대차 ETF 강세",
+   "url": "http://www.kjdaily.com/article.php?aid=1798242971696354276",
+   "source": "kjdaily.com",
+   "published": "2026-12-26T08:58:00+09:00",
+   "dup_count": 1,
+   "summary": "미국의 대중국 반도체 수출통제 여파로 외국인이 대거 순매도한 가운데 방산 및 현대차 관련 ETF는 강세를 보였다."
   }
  ]
 }
