@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-28T11:36:28.558900+09:00",
+ "updated_at": "2026-12-29T05:23:38.124199+09:00",
  "picks": [
+  {
+   "code": "TLS",
+   "name": "TELOS CORPORATION CORP",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.794,
+   "note": "G1",
+   "source": "신고가·물극필반"
+  },
   {
    "code": "CDW",
    "name": "CDW Corporation",
@@ -8,7 +19,18 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.724,
+   "score": 0.744,
+   "note": "G1",
+   "source": "신고가·물극필반"
+  },
+  {
+   "code": "SGHT",
+   "name": "SIGHT SCIENCES",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Healthcare",
+   "score": 0.735,
    "note": "G1",
    "source": "신고가·물극필반"
   },
@@ -19,30 +41,8 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.696,
+   "score": 0.73,
    "note": "G1",
-   "source": "신고가·물극필반"
-  },
-  {
-   "code": "DIS",
-   "name": "Walt Disney Company (The)",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Communication Services",
-   "score": 0.695,
-   "note": "G2",
-   "source": "신고가·물극필반"
-  },
-  {
-   "code": "PUBM",
-   "name": "PUBMATIC INC CLASS A",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.626,
-   "note": "G2",
    "source": "신고가·물극필반"
   },
   {
@@ -63,7 +63,7 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.856,
+   "score": 0.857,
    "note": "F7",
    "source": "딥밸류"
   },
@@ -74,12 +74,23 @@
    "strategy": "딥밸류",
    "universe": "SPX",
    "sector": "Consumer Cyclical",
-   "score": 0.831,
+   "score": 0.821,
    "note": "F8",
    "source": "딥밸류"
   }
  ],
  "table": [
+  {
+   "code": "TLS",
+   "name": "TELOS CORPORATION CORP",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.794,
+   "note": "G1",
+   "rank": 1
+  },
   {
    "code": "CDW",
    "name": "CDW Corporation",
@@ -87,9 +98,20 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.724,
+   "score": 0.744,
    "note": "G1",
-   "rank": 1
+   "rank": 2
+  },
+  {
+   "code": "SGHT",
+   "name": "SIGHT SCIENCES",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Healthcare",
+   "score": 0.735,
+   "note": "G1",
+   "rank": 3
   },
   {
    "code": "RCEL",
@@ -98,108 +120,42 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.696,
+   "score": 0.73,
    "note": "G1",
-   "rank": 2
+   "rank": 4
   },
   {
-   "code": "DIS",
-   "name": "Walt Disney Company (The)",
+   "code": "ANF",
+   "name": "ABERCROMBIE AND FITCH CLASS A",
    "market": "us",
    "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Communication Services",
-   "score": 0.695,
-   "note": "G2",
-   "rank": 3
+   "universe": "R2K",
+   "sector": "Consumer Cyclical",
+   "score": 0.726,
+   "note": "G1",
+   "rank": 5
   },
   {
-   "code": "PUBM",
-   "name": "PUBMATIC INC CLASS A",
+   "code": "TENB",
+   "name": "TENABLE HOLDINGS INC",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.626,
-   "note": "G2",
-   "rank": 4
-  },
-  {
-   "code": "CCI",
-   "name": "Crown Castle",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Real Estate",
-   "score": 0.618,
-   "note": "G2",
-   "rank": 5
-  },
-  {
-   "code": "SHOP",
-   "name": "Shopify Inc. Class A subordinate voting shares",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "NDX",
-   "sector": "Technology",
-   "score": 0.609,
+   "score": 0.659,
    "note": "G1",
    "rank": 6
   },
   {
-   "code": "VCEL",
-   "name": "VERICEL",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.583,
-   "note": "G1",
-   "rank": 7
-  },
-  {
-   "code": "AMC",
-   "name": "AMC ENTERTAINMENT HOLDINGS CLASS A",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.577,
-   "note": "G1",
-   "rank": 8
-  },
-  {
-   "code": "PANW",
-   "name": "Palo Alto Networks, Inc. Common Stock",
+   "code": "CTAS",
+   "name": "Cintas Corp",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "NDX",
-   "sector": "Technology",
-   "score": 0.562,
+   "sector": "Industrials",
+   "score": 0.616,
    "note": "G1",
-   "rank": 9
-  },
-  {
-   "code": "RPD",
-   "name": "RAPID7 INC",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.547,
-   "note": "G1",
-   "rank": 10
-  },
-  {
-   "code": "MSI",
-   "name": "Motorola Solutions",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.544,
-   "note": "G1",
-   "rank": 11
+   "rank": 7
   },
   {
    "code": "CLMB",
@@ -208,20 +164,20 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.534,
+   "score": 0.583,
    "note": "G1",
-   "rank": 12
+   "rank": 8
   },
   {
-   "code": "PANW",
-   "name": "Palo Alto Networks",
+   "code": "MSI",
+   "name": "Motorola Solutions",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.53,
+   "score": 0.562,
    "note": "G1",
-   "rank": 13
+   "rank": 9
   },
   {
    "code": "IDXX",
@@ -230,75 +186,9 @@
    "strategy": "신고가·물극필반",
    "universe": "NDX",
    "sector": "Healthcare",
-   "score": 0.525,
+   "score": 0.542,
    "note": "G1",
-   "rank": 14
-  },
-  {
-   "code": "MA",
-   "name": "Mastercard",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Financial Services",
-   "score": 0.524,
-   "note": "G1",
-   "rank": 15
-  },
-  {
-   "code": "TMO",
-   "name": "Thermo Fisher Scientific",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.503,
-   "note": "G1",
-   "rank": 16
-  },
-  {
-   "code": "DMRA",
-   "name": "DAMORA THERAPEUTICS INC",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Healthcare",
-   "score": 0.489,
-   "note": "G2",
-   "rank": 17
-  },
-  {
-   "code": "CVLT",
-   "name": "COMMVAULT SYSTEMS",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.487,
-   "note": "G2",
-   "rank": 18
-  },
-  {
-   "code": "ANET",
-   "name": "Arista Networks",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.484,
-   "note": "G1",
-   "rank": 19
-  },
-  {
-   "code": "ZIP",
-   "name": "ZIPRECRUITER INC CLASS A",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.479,
-   "note": "G1",
-   "rank": 20
+   "rank": 10
   },
   {
    "code": "HAE",
@@ -307,42 +197,42 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.474,
+   "score": 0.494,
    "note": "G1",
-   "rank": 21
+   "rank": 11
   },
   {
-   "code": "V",
-   "name": "Visa Inc.",
+   "code": "AMT",
+   "name": "American Tower",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "SPX",
-   "sector": "Financial Services",
-   "score": 0.472,
-   "note": "G1",
-   "rank": 22
+   "sector": "Real Estate",
+   "score": 0.482,
+   "note": "G2",
+   "rank": 12
   },
   {
-   "code": "BIP",
-   "name": "BROOKFIELD INFRASTRUCTURE PARTNERS",
+   "code": "CTAS",
+   "name": "Cintas",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Industrials",
+   "score": 0.478,
+   "note": "G1",
+   "rank": 13
+  },
+  {
+   "code": "RXO",
+   "name": "RXO INC",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "R2K",
-   "sector": "Utilities",
-   "score": 0.46,
+   "sector": "Industrials",
+   "score": 0.457,
    "note": "G1",
-   "rank": 23
-  },
-  {
-   "code": "FTNT",
-   "name": "Fortinet",
-   "market": "us",
-   "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.452,
-   "note": "G1",
-   "rank": 24
+   "rank": 14
   },
   {
    "code": "VZ",
@@ -351,20 +241,53 @@
    "strategy": "신고가·물극필반",
    "universe": "SPX",
    "sector": "Communication Services",
-   "score": 0.452,
+   "score": 0.455,
    "note": "G1",
-   "rank": 25
+   "rank": 15
   },
   {
-   "code": "MGNI",
-   "name": "MAGNITE",
+   "code": "ANET",
+   "name": "Arista Networks",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.451,
+   "note": "G1",
+   "rank": 16
+  },
+  {
+   "code": "CVLT",
+   "name": "COMMVAULT SYSTEMS",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.443,
+   "sector": "Technology",
+   "score": 0.45,
+   "note": "G2",
+   "rank": 17
+  },
+  {
+   "code": "BIP",
+   "name": "BROOKFIELD INFRASTRUCTURE PARTNERS",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Utilities",
+   "score": 0.446,
    "note": "G1",
-   "rank": 26
+   "rank": 18
+  },
+  {
+   "code": "DRI",
+   "name": "Darden Restaurants",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Consumer Cyclical",
+   "score": 0.421,
+   "note": "G1",
+   "rank": 19
   },
   {
    "code": "PLMR",
@@ -373,9 +296,9 @@
    "strategy": "신고가·물극필반",
    "universe": "R2K",
    "sector": "Financial Services",
-   "score": 0.431,
+   "score": 0.413,
    "note": "G1",
-   "rank": 27
+   "rank": 20
   },
   {
    "code": "FTNT",
@@ -384,29 +307,106 @@
    "strategy": "신고가·물극필반",
    "universe": "NDX",
    "sector": "Technology",
-   "score": 0.427,
+   "score": 0.399,
    "note": "G1",
-   "rank": 28
+   "rank": 21
   },
   {
-   "code": "AXGN",
-   "name": "AXOGEN",
+   "code": "EE",
+   "name": "EXCELERATE ENERGY CLASS A",
    "market": "us",
    "strategy": "신고가·물극필반",
    "universe": "R2K",
+   "sector": "Energy",
+   "score": 0.383,
+   "note": "G1",
+   "rank": 22
+  },
+  {
+   "code": "PTC",
+   "name": "PTC Inc.",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.38,
+   "note": "G2",
+   "rank": 23
+  },
+  {
+   "code": "TPC",
+   "name": "TUTOR PERINI",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Industrials",
+   "score": 0.367,
+   "note": "G1",
+   "rank": 24
+  },
+  {
+   "code": "FTNT",
+   "name": "Fortinet",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.355,
+   "note": "G1",
+   "rank": 25
+  },
+  {
+   "code": "CARS",
+   "name": "CARS.COM INC",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Communication Services",
+   "score": 0.353,
+   "note": "G1",
+   "rank": 26
+  },
+  {
+   "code": "IDXX",
+   "name": "Idexx Laboratories",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.421,
+   "score": 0.317,
+   "note": "G1",
+   "rank": 27
+  },
+  {
+   "code": "SMC",
+   "name": "SUMMIT MIDSTREAM CORP",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "R2K",
+   "sector": "Energy",
+   "score": 0.29,
+   "note": "G2",
+   "rank": 28
+  },
+  {
+   "code": "V",
+   "name": "Visa Inc.",
+   "market": "us",
+   "strategy": "신고가·물극필반",
+   "universe": "SPX",
+   "sector": "Financial Services",
+   "score": 0.197,
    "note": "G1",
    "rank": 29
   },
   {
-   "code": "TRGP",
-   "name": "Targa Resources",
+   "code": "PRCH",
+   "name": "PORCH GROUP",
    "market": "us",
    "strategy": "신고가·물극필반",
-   "universe": "SPX",
-   "sector": "Energy",
-   "score": 0.404,
+   "universe": "R2K",
+   "sector": "Financial Services",
+   "score": 0.15,
    "note": "G1",
    "rank": 30
   },
@@ -428,7 +428,7 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.856,
+   "score": 0.857,
    "note": "F7",
    "rank": 2
   },
@@ -439,7 +439,7 @@
    "strategy": "딥밸류",
    "universe": "SPX",
    "sector": "Consumer Cyclical",
-   "score": 0.831,
+   "score": 0.821,
    "note": "F8",
    "rank": 3
   },
@@ -450,9 +450,20 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.763,
+   "score": 0.765,
    "note": "F8",
    "rank": 4
+  },
+  {
+   "code": "FSLR",
+   "name": "First Solar, Inc.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.742,
+   "note": "F8",
+   "rank": 5
   },
   {
    "code": "LZB",
@@ -461,9 +472,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.699,
+   "score": 0.701,
    "note": "F7",
-   "rank": 5
+   "rank": 6
   },
   {
    "code": "FISV",
@@ -472,9 +483,9 @@
    "strategy": "딥밸류",
    "universe": "SPX",
    "sector": "Unknown",
-   "score": 0.69,
+   "score": 0.678,
    "note": "F6",
-   "rank": 6
+   "rank": 7
   },
   {
    "code": "COLL",
@@ -483,9 +494,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.676,
+   "score": 0.677,
    "note": "F6",
-   "rank": 7
+   "rank": 8
   },
   {
    "code": "DAKT",
@@ -494,9 +505,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.669,
+   "score": 0.673,
    "note": "F9",
-   "rank": 8
+   "rank": 9
   },
   {
    "code": "WDAY",
@@ -507,7 +518,7 @@
    "sector": "Technology",
    "score": 0.661,
    "note": "F8",
-   "rank": 9
+   "rank": 10
   },
   {
    "code": "TRIP",
@@ -516,9 +527,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.652,
+   "score": 0.655,
    "note": "F7",
-   "rank": 10
+   "rank": 11
   },
   {
    "code": "STRA",
@@ -527,9 +538,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.643,
+   "score": 0.644,
    "note": "F8",
-   "rank": 11
+   "rank": 12
   },
   {
    "code": "ZTS",
@@ -538,9 +549,9 @@
    "strategy": "딥밸류",
    "universe": "SPX",
    "sector": "Healthcare",
-   "score": 0.638,
+   "score": 0.627,
    "note": "F8",
-   "rank": 12
+   "rank": 13
   },
   {
    "code": "INTU",
@@ -551,7 +562,29 @@
    "sector": "Technology",
    "score": 0.624,
    "note": "F7",
-   "rank": 13
+   "rank": 14
+  },
+  {
+   "code": "ODD",
+   "name": "ODDITY Tech Ltd.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "R2K",
+   "sector": "Consumer Defensive",
+   "score": 0.615,
+   "note": "F6",
+   "rank": 15
+  },
+  {
+   "code": "CLB",
+   "name": "Core Laboratories Inc.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "R2K",
+   "sector": "Energy",
+   "score": 0.614,
+   "note": "F7",
+   "rank": 16
   },
   {
    "code": "ROOT",
@@ -562,18 +595,7 @@
    "sector": "Financial Services",
    "score": 0.613,
    "note": "F6",
-   "rank": 14
-  },
-  {
-   "code": "ODD",
-   "name": "ODDITY Tech Ltd.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "R2K",
-   "sector": "Consumer Defensive",
-   "score": 0.611,
-   "note": "F6",
-   "rank": 15
+   "rank": 17
   },
   {
    "code": "HOV",
@@ -582,20 +604,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.61,
+   "score": 0.611,
    "note": "F6",
-   "rank": 16
-  },
-  {
-   "code": "CLB",
-   "name": "Core Laboratories Inc.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "R2K",
-   "sector": "Energy",
-   "score": 0.608,
-   "note": "F7",
-   "rank": 17
+   "rank": 18
   },
   {
    "code": "LRN",
@@ -604,9 +615,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.608,
+   "score": 0.61,
    "note": "F6",
-   "rank": 18
+   "rank": 19
   },
   {
    "code": "ADNT",
@@ -615,31 +626,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.601,
+   "score": 0.603,
    "note": "F6",
-   "rank": 19
-  },
-  {
-   "code": "LVS",
-   "name": "Las Vegas Sands Corp.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "SPX",
-   "sector": "Consumer Cyclical",
-   "score": 0.597,
-   "note": "F8",
    "rank": 20
-  },
-  {
-   "code": "INTU",
-   "name": "Intuit Inc.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.595,
-   "note": "F7",
-   "rank": 21
   },
   {
    "code": "BBW",
@@ -648,20 +637,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.593,
+   "score": 0.596,
    "note": "F6",
-   "rank": 22
-  },
-  {
-   "code": "NKE",
-   "name": "Nike, Inc.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "SPX",
-   "sector": "Consumer Cyclical",
-   "score": 0.588,
-   "note": "F7",
-   "rank": 23
+   "rank": 21
   },
   {
    "code": "ICFI",
@@ -670,9 +648,20 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.58,
+   "score": 0.585,
    "note": "F7",
-   "rank": 24
+   "rank": 22
+  },
+  {
+   "code": "LVS",
+   "name": "Las Vegas Sands Corp.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "SPX",
+   "sector": "Consumer Cyclical",
+   "score": 0.584,
+   "note": "F8",
+   "rank": 23
   },
   {
    "code": "UPWK",
@@ -681,9 +670,31 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.577,
+   "score": 0.581,
    "note": "F6",
+   "rank": 24
+  },
+  {
+   "code": "INTU",
+   "name": "Intuit Inc.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.581,
+   "note": "F7",
    "rank": 25
+  },
+  {
+   "code": "NKE",
+   "name": "Nike, Inc.",
+   "market": "us",
+   "strategy": "딥밸류",
+   "universe": "SPX",
+   "sector": "Consumer Cyclical",
+   "score": 0.574,
+   "note": "F7",
+   "rank": 26
   },
   {
    "code": "ARM",
@@ -694,7 +705,7 @@
    "sector": "Technology",
    "score": 0.572,
    "note": "F8",
-   "rank": 26
+   "rank": 27
   },
   {
    "code": "JBI",
@@ -703,9 +714,9 @@
    "strategy": "딥밸류",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.568,
+   "score": 0.571,
    "note": "F6",
-   "rank": 27
+   "rank": 28
   },
   {
    "code": "FRSH",
@@ -716,7 +727,7 @@
    "sector": "Technology",
    "score": 0.567,
    "note": "F7",
-   "rank": 28
+   "rank": 29
   },
   {
    "code": "WDAY",
@@ -727,31 +738,20 @@
    "sector": "Technology",
    "score": 0.563,
    "note": "F8",
-   "rank": 29
-  },
-  {
-   "code": "APOG",
-   "name": "Apogee Enterprises, Inc.",
-   "market": "us",
-   "strategy": "딥밸류",
-   "universe": "R2K",
-   "sector": "Industrials",
-   "score": 0.549,
-   "note": "F6",
    "rank": 30
   }
  ],
  "sectors": [
   {
    "name": "Technology",
-   "count": 35,
+   "count": 30,
    "tickers": [
+    "TLS",
     "CDW",
-    "PUBM",
-    "SHOP",
-    "PANW",
-    "RPD",
-    "MSI"
+    "TENB",
+    "CLMB",
+    "MSI",
+    "ANET"
    ],
    "strategies": [
     "딥밸류",
@@ -760,30 +760,14 @@
   },
   {
    "name": "Healthcare",
-   "count": 16,
+   "count": 13,
    "tickers": [
+    "SGHT",
     "RCEL",
-    "VCEL",
     "IDXX",
-    "TMO",
-    "DMRA",
-    "HAE"
-   ],
-   "strategies": [
-    "딥밸류",
-    "신고가·물극필반"
-   ]
-  },
-  {
-   "name": "Communication Services",
-   "count": 12,
-   "tickers": [
-    "DIS",
-    "AMC",
-    "ZIP",
-    "VZ",
-    "MGNI",
-    "TKO"
+    "HAE",
+    "IDXX",
+    "DGX"
    ],
    "strategies": [
     "딥밸류",
@@ -792,14 +776,14 @@
   },
   {
    "name": "Consumer Cyclical",
-   "count": 12,
+   "count": 13,
    "tickers": [
-    "WEN",
+    "ANF",
+    "DRI",
     "APTV",
     "LZB",
     "TRIP",
-    "HOV",
-    "ADNT"
+    "HOV"
    ],
    "strategies": [
     "딥밸류",
@@ -808,18 +792,33 @@
   },
   {
    "name": "Industrials",
-   "count": 9,
+   "count": 11,
    "tickers": [
-    "TPC",
+    "CTAS",
+    "CTAS",
     "RXO",
+    "TPC",
     "ICFI",
-    "JBI",
-    "APOG",
-    "PSIX"
+    "JBI"
    ],
    "strategies": [
     "딥밸류",
     "신고가·물극필반"
+   ]
+  },
+  {
+   "name": "Consumer Defensive",
+   "count": 6,
+   "tickers": [
+    "STRA",
+    "ODD",
+    "LRN",
+    "TPB",
+    "STZ",
+    "BF-B"
+   ],
+   "strategies": [
+    "딥밸류"
    ]
   }
  ]
