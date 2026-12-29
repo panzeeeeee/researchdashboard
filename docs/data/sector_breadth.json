@@ -1,558 +1,203 @@
 {
- "updated_at": "2026-12-29T13:33:52.435126+09:00",
+ "updated_at": "2026-12-30T02:34:11.510154+09:00",
  "universe": "S&P500",
  "sectors": [
   {
-   "name": "소재",
-   "count": 23,
-   "up": 16,
-   "down": 7,
-   "vol_mult": 0.53,
-   "top": [
-    {
-     "ticker": "DOW",
-     "chg": 2.23
-    },
-    {
-     "ticker": "IP",
-     "chg": 1.5
-    },
-    {
-     "ticker": "STLD",
-     "chg": 1.15
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "NEM",
-     "chg": -0.65
-    },
-    {
-     "ticker": "SHW",
-     "chg": -0.59
-    },
-    {
-     "ticker": "AMCR",
-     "chg": -0.36
-    }
-   ],
-   "news": [
-    {
-     "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
-     "source": "Yahoo Finance Australia",
-     "published": "2026-12-29T10:57:00+09:00",
-     "dup_count": 0,
-     "summary": "ASX 정오 시장에서 유틸리티 주는 상승한 반면 소재 부문은 부진했다."
-    },
-    {
-     "title": "Materials stocks with the highest relative strength index readings in 2026 (XLB)",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1U5NmJ0Nm5WUndCcnFEQWRLZWx3NVB2UnhsTERseVFaeVVVWU1VS2lVYUc0M0VUN3pibnZFbTRKbWFTUmZ2R1NwRnF2cnFBSmo2d3lmMDVVNHV3SFZOWW5oc0pBYkRGdG52N3kwSVFreHZfYVMxbFlZZnYtQ3VjMngwaWJqNUMwc1h3eDZoWHV2Xy1hbFJXaG5ZTkNjeUY4TnRpU21GRXFiZW1ESDN2dUR3?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T20:51:34+09:00",
-     "dup_count": 1,
-     "summary": "2026년 XLB 중 가장 높은 상대강도지수(RSI)를 기록한 소재 주식들."
-    }
-   ]
-  },
-  {
-   "name": "필수소비재",
-   "count": 33,
-   "up": 19,
-   "down": 14,
-   "vol_mult": 0.63,
-   "top": [
-    {
-     "ticker": "DLTR",
-     "chg": 4.26
-    },
-    {
-     "ticker": "DG",
-     "chg": 3.52
-    },
-    {
-     "ticker": "HSY",
-     "chg": 3.15
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "STZ",
-     "chg": -2.22
-    },
-    {
-     "ticker": "CHD",
-     "chg": -2.09
-    },
-    {
-     "ticker": "CLX",
-     "chg": -1.85
-    }
-   ],
-   "news": [
-    {
-     "title": "What's Going On With Target Stock Monday?",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2owYmFQLVVta19XYmotby1nWDdqUU5ZcF91SnExb0w0andCa2NaMW5JaHBXUWY3YlJYLWhqSmwxQ21DcGUzLXdHQWFXZkZEUng2TFBRODZlelpXdVIwaHI4NXJyclNxbEZKaE1mRk5lQ0lJSjl4SVUtLTBwcUNic2YwdEZoN3VCWjRqcUF1TUw2dlJsYy1xLU55RXR0VkVQbkE?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-29T03:40:13+09:00",
-     "dup_count": 0,
-     "summary": "월요일 장에서 타겟 주가의 변동 원인이 주목받고 있다."
-    },
-    {
-     "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONVV0YWpZYmdfeE1pWGN6OWFUS3NWTDIxZktQWk5zazJXRmhWNEREbDBQYW9OdUc1WHVYS19ENXlfanBIdVBiaV9ZWTMyRElUekFGQ3dCQzkzS1FXNzdLb3NLYXcxM2tKSmVpVFlnMzN3X3dHcDhjWVc0bmZ4bXZORWp3dDFicGdCN3ZhYndreGg2OVFvVmxEWHVkWDluZGhzTTg2RGptclFkS3dkdFRUZWFaeE03eFVQT0dFblpoS3dhc0tWLTdBZ3AtWWhXWkVGZ0h0MmRGU2d0dEFCX3cyRy1WUE1uUG9QT0IxUmM2WQ?oc=5",
-     "source": "The Globe and Mail",
-     "published": "2026-12-29T02:07:31+09:00",
-     "dup_count": 0,
-     "summary": "2027년 미국 경기 침체 대비 최고의 ETF 추천이 제시되었다."
-    },
-    {
-     "title": "Consumer Staples Advances Sectors In Monday Trading As Technology Declines",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMG5RdURBcW04MUNUalAzQ0kxdXpoOWdna1Rockxwc1luODlqSkRwaXVvdHE0OHdIUGl0QUZkbXZJTi1GVWRqdzF0TllqRDBBeV9qQjJIYUZMOG9RekQ5b1dYcS1xZEFvU21NbjJJdnpZY2EwUlNnWHdNTXdleDJWQ2xNQTNQbVMxdmpGRnRENDdaTXpxV3VlVzZUVlo3THBHSHlwZHMtZ2hvT0tBVkZhWV9Odk1jd01KNnF1Tm9obzBKX2Z2MEFRVFBIUQ?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-29T01:00:24+09:00",
-     "dup_count": 0,
-     "summary": "월요일 시장에서 기술주가 하락하고 필수소비재는 상승했다."
-    },
-    {
-     "title": "These five consumer staples stocks have the highest RSI readings at year-end (XLP)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTNHaVVWam9MN1llNzhCdFdPaVpYQlZmTHlEN3laMThfQUJQUkJuV0Nydkl3b0xhSkFPdUVscG5TZ0xsa2stZ1lDWWdXeEtYUG9HNUxnOVhpWlFPVHUza0QtazhFVnNpelBHUzdSMDc0MDZfNmhmZlg1aU01OGNXVVRMRjM4RVd1ZG9KN2RQVGN4M3dkb1phaTRtc2RfQUVSYlpJUUFOX1lPdS05UXNQNUJMQnM?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T23:26:59+09:00",
-     "dup_count": 0,
-     "summary": "연말 기준 XLP 중 5개 필수소비재 주식이 최고 RSI를 기록했다."
-    }
-   ]
-  },
-  {
-   "name": "산업재",
-   "count": 83,
-   "up": 44,
-   "down": 39,
-   "vol_mult": 0.51,
-   "top": [
-    {
-     "ticker": "FDX",
-     "chg": 1.43
-    },
-    {
-     "ticker": "MMM",
-     "chg": 1.25
-    },
-    {
-     "ticker": "GNRC",
-     "chg": 1.11
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "AXON",
-     "chg": -1.94
-    },
-    {
-     "ticker": "UBER",
-     "chg": -1.31
-    },
-    {
-     "ticker": "TT",
-     "chg": -0.89
-    }
-   ],
-   "news": [
-    {
-     "title": "10 most overbought industrials stocks heading into year-end 2026 (XLI)",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0RBMWJRU0VnNTJ5NUJ3cG5qV3dPcTgtdTg4NzNEbXREbXA2RXYyVlBDQ1FaMERKbzdlcVFNOXRjTXl5R1VxNF9PLVZYWXV1dmNmQTlzSnpseTdhSDkxMHVGMUszR19GbTRVUEFfMU93SThBNWxOc3RCc1JpY1FOLVJwMkdTRGhRc1lGUDMyRGZRNGJ5Qkp4NGhMS0dSVl9kNUJVTA?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T21:55:37+09:00",
-     "dup_count": 0,
-     "summary": "2026년 말 기준 과매수 상태인 XLI 산업주 10개 종목이 공개됐다."
-    }
-   ]
-  },
-  {
-   "name": "부동산",
-   "count": 29,
-   "up": 17,
-   "down": 12,
-   "vol_mult": 0.56,
-   "top": [
-    {
-     "ticker": "HST",
-     "chg": 0.92
-    },
-    {
-     "ticker": "BXP",
-     "chg": 0.67
-    },
-    {
-     "ticker": "WY",
-     "chg": 0.67
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "CSGP",
-     "chg": -1.0
-    },
-    {
-     "ticker": "VTR",
-     "chg": -0.77
-    },
-    {
-     "ticker": "INVH",
-     "chg": -0.57
-    }
-   ],
-   "news": [
-    {
-     "title": "Abrdn Global Premier Properties Fund Q3 2026 Commentary (AWP)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVBQOWpSLXFlcDRvSUpjYVY1am1Wak9UZkFlcWNtY1otcmNyOGwydDNfWkg5UkpzMTBUWjdjYllnaTEyODVzbHY2SEpvdmhjUi1vTzU4UmI1WGhPQjJiOXRvZkw2OWdFOWRielJsYks3TzVPLU1SNXNvM2FJUzVmWmJYanNRZ1RBM25FcDQ3UU9lSjJmNjE1WVF4WHZLaG9KcnN6WU5KT29pRThfeHlzRFR5MG9TbXlXdkJYMzhR?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-29T09:15:00+09:00",
-     "dup_count": 0,
-     "summary": "AWP 펀드의 2026년 3분기 실적과 시장 전망이 공개됐다"
-    },
-    {
-     "title": "Vital Infrastructure Property Trust: Underlying Fundamentals Are Still Strong",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1B0eFV3WU9ZN2hoenhFMDEwUmppblcyNm5kZ1pCT2xGeXgza3FHMnRIVnY4Rms0ZmtjZVFfQjZDLVN0ZHJQYU5iaFlLbGhORlhvTDZuSldDTHBHNnI5Rl9YWUY3TjlzQnJscjVkOXZDcDNzcFdqQ244M3lGQlhvTmN1N19YQjNaSWJjRVU2bFpGTmRxOWhINjBrRjl6TXNYNjJ0S3BkZ0lGRmR6anZuRDhQcG54M2po?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-29T03:26:25+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "name": "에너지",
    "count": 22,
-   "up": 12,
-   "down": 10,
-   "vol_mult": 0.58,
+   "up": 20,
+   "down": 2,
+   "vol_mult": 0.2,
    "top": [
     {
-     "ticker": "CVX",
-     "chg": 1.66
+     "ticker": "MPC",
+     "chg": 2.7
     },
     {
-     "ticker": "APA",
-     "chg": 1.17
+     "ticker": "VLO",
+     "chg": 2.65
     },
     {
-     "ticker": "TPL",
-     "chg": 1.06
+     "ticker": "PSX",
+     "chg": 2.62
     }
    ],
    "bottom": [
     {
-     "ticker": "EXE",
-     "chg": -4.39
+     "ticker": "TPL",
+     "chg": -0.98
+    },
+    {
+     "ticker": "WMB",
+     "chg": -0.09
     },
     {
      "ticker": "EQT",
-     "chg": -3.61
-    },
-    {
-     "ticker": "KMI",
-     "chg": -0.88
+     "chg": 0.17
     }
    ],
    "news": [
     {
-     "title": "Sector Update: Energy Stocks Rise Late Afternoon",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGFpdmtsdGszSjByZnZKUWNIWDdXbV9RUFNIb0c1OE1nakdjYkUxc0NBemUtRWhJdl9IVlpobUZtVWhLd3I0eWp4TkZBZXZiUV9oRV9QUnltYnQ2V29sa0I0VlkyaXJVd3ktdndic2ROZW9BUXJ0N3ltRThkUGFIWU5UR1l6d2JlQkJOLV9RWWVWYjRZaHc?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-29T05:59:59+09:00",
-     "dup_count": 0,
-     "summary": "오후장"
-    },
-    {
-     "title": "10 Energy Stocks Reveal a Surprising AI Opportunity",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVJWNW5hYndjYWZ4TF91Z3J6eHB0bjY5MDlnZFZlTko1QlhubFlYREx5RlpMNVVEQjVkNWpCcnZlWGVTUWFzbml0Q1RFWFAtYUlUS1lrYjlFUGJZOGNWOUN5WkNiV3RIQXpuUTdmY2p0VkEwWFZwdkU4RTBSN1c1RDBEZGYwcEgzVWQ4WXFkbkdHNHhh?oc=5",
-     "source": "GuruFocus",
-     "published": "2026-12-29T02:11:48+09:00",
-     "dup_count": 1,
-     "summary": ""
-    },
-    {
-     "title": "Mon: Steep falls in energy stocks",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHZVMko3R0wzaUVTTTcxaFNITVZkR0dmeTNMWnF4TGpQNlkzWkVTUkhWOUVNdVRXZnh2OWQxQnF6VGRfdl91S3BPQkVZVW1OM05BM2tiME1ZbHQ5dkxWMXBiSURvUkxsSjNXazhrN3plQkd4enVtN3JXVHdfcEN1U0lRazU?oc=5",
-     "source": "Globes - Israel Business News",
-     "published": "2026-12-29T01:55:44+09:00",
-     "dup_count": 0,
-     "summary": ""
-    },
-    {
-     "title": "Energy Stocks Rise As Natural Gas Futures Fall",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcUJEQ2pQQ1hHY0ZrdFNIa0pDQ3EzZ1V0czNlWUpVQWRqcE5TcHhLT2txcjJjT0tQU0g0YkloQjJmSVZ2WEZqbkRWN1hJNFZaY1F2RWlzLXUxaFp1Zlg5NzdVTmVwR0F1RXZqaHpLRy1haFQ3cmdydUtCanpSLWgyOA?oc=5",
-     "source": "Finimize",
-     "published": "2026-12-28T23:22:11+09:00",
-     "dup_count": 0,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "name": "경기소비재",
-   "count": 48,
-   "up": 24,
-   "down": 23,
-   "vol_mult": 0.62,
-   "top": [
-    {
-     "ticker": "LULU",
-     "chg": 3.02
-    },
-    {
-     "ticker": "BBY",
-     "chg": 2.51
-    },
-    {
-     "ticker": "ROST",
-     "chg": 1.56
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "NCLH",
-     "chg": -2.98
-    },
-    {
-     "ticker": "RCL",
-     "chg": -2.3
-    },
-    {
-     "ticker": "TSLA",
-     "chg": -1.95
-    }
-   ],
-   "news": [
-    {
-     "title": "Retail Outlook 2027: Robust Consumer Economy And Sector Rotation Offer Support",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXhwZ0lWUzVsRnROWThFVTBfYWZiLVRLYlR6bE5rUnNmMHoxNWliT1hfR2ZreV8tRnpsUExsQjZ2RmtadnFQSE81RWw5WFZ5NkFOVGhCTk1LXzNjQW1rU0lpa0xlaTVXQ0x3NXcxMFY2Tm5HcWRKUUo4MWp2TlZtSVVvRmg0UmpHY1JKeWdNaVFGdGFBUjZTNkZxV2dGVGJGYW01cWZ1NHhpNjg4bld0RnEweUpxM0JvRXc?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-29T05:48:27+09:00",
-     "dup_count": 0,
-     "summary": "2027년 소매 전망은 견고한 소비 경제와 섹터 순환을 지지한다."
-    },
-    {
-     "title": "These five consumer staples stocks have the highest RSI readings at year-end (XLP)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTNHaVVWam9MN1llNzhCdFdPaVpYQlZmTHlEN3laMThfQUJQUkJuV0Nydkl3b0xhSkFPdUVscG5TZ0xsa2stZ1lDWWdXeEtYUG9HNUxnOVhpWlFPVHUza0QtazhFVnNpelBHUzdSMDc0MDZfNmhmZlg1aU01OGNXVVRMRjM4RVd1ZG9KN2RQVGN4M3dkb1phaTRtc2RfQUVSYlpJUUFOX1lPdS05UXNQNUJMQnM?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T23:26:59+09:00",
-     "dup_count": 0,
-     "summary": "연말 기준 5개의 필수소비재 주식이 가장 높은 RSI를 기록했다."
-    },
-    {
-     "title": "These consumer discretionary stocks are approaching overbought territory at year-end (XLY)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2JTeUFjaXJ1SHRiZEd5ZXFYaklXQ3diWjQ3NU5NXzNhS1I5djFOYkVjUE1LOWFHUC1uWU5uV1h3V18yeUlIT1NsT3U3d1RXSHNqTUVjY3B2RUVuakZVSmxNYnRsdnE0ODI5YUV1VmkxU1RLOUxtYmYtN3NlQml4TldvZy1GcnpVTlg3NW9pUVJTVFBhdjNjbnpVOU9sYUpYeERLMUhINjQzOW50dzk5M3UtMzZGY3hTS0pUcU1UQQ?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T23:13:54+09:00",
-     "dup_count": 0,
-     "summary": "일부 임의소비재 주식들이 연말에 과매수 구간에 접근하고 있다."
-    },
-    {
-     "title": "How Is Casey’s Stock Performance Compared to Other Consumer Discretionary Stocks",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUZOZzlwWF9ONVdfb0hKd0dqMFNDRmVybkFTNERzdFJ3aXR2TkdkbWJNaWVybDhQczU1aGVMZS1NWVNNdF9MMzF5NmZsQzR1QkRyeHBaZXFHRElFejJkLTM1UVpqM0dHb0JiRXNLOTNtamt2SXJrakZYaDc4M0tXSHpFV2xJOGFQUWlzYm42VDJFMXhPZFpLRnJwUkFVclh6MVcxUmN3?oc=5",
+     "title": "Is Vaalco Energy (EGY) Stock Outpacing Its Oils-Energy Peers This Year?",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFBtNFplNnpSemh5NENXeXFKTDU3cnBtbjVhZk5HZVBKMHcwRVZra3FFUkprWEZ4b3JCMHdjOGkxQjFBcnhSa2xsNHZVTXQyWWVPR0twRUVpX25aREwxbzhaLWh1RUVSVmI4N2c4VmEzdUdOdThWdlpoeGNRVFJVclRoNEJpQVRtM0pHMkM2YjNoX2xVYXhVNkdZWm01Z0E?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-28T20:09:28+09:00",
+     "published": "2026-12-29T22:40:04+09:00",
      "dup_count": 0,
-     "summary": "Casey’s의 주가 성과를 다른 임의소비재 주식들과 비교했다."
+     "summary": "Vaalco Energy 주식이 올해 에너지 동종업계 대비 성과를 내는지 주목된다."
+    },
+    {
+     "title": "Add to Cart | Amazon Stocks Up on Vistra Nuclear",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWNHSXVncnNCS1drVUlBUnlvNHo3a3ZVSWcyQi1WYjFsRFpsSHdZeEx6RXZwSVB3WnZEZXhXU2d5MHN5aktGdDRRVVpRZVVNdG9NMVhzNFhaSnRBWUpBNWdaZEpZWGZwSmRHSkJybEQ0OFpJZTFRWXY3bGRRZHhRWTNn?oc=5",
+     "source": "Enverus",
+     "published": "2026-12-29T22:01:33+09:00",
+     "dup_count": 0,
+     "summary": "아마존은 비스트라 원자력 에너지를 확보하며 관련 주식을 늘렸다."
+    },
+    {
+     "title": "FTSE 100 Rises as Energy Stocks Gain Amid Gulf Tensions",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWVHMjdiRmdUQ3dacUVySzA5dEdOQW4wUVFNeWYwSTlpbk0zdi1PbGFySWtvajlaeXZMbWVnQnRnY3E1bVRMTkg1eE95U29wM3hoYjNxSTZuc3pHUHZ0OHVFNGU1S2d4TFJaRXhFbnNNdGJKSVN2dThuaXdMU3cyQUdvcjdOZHJrYW9SR1BXc2J4WDRjOWVaaQ?oc=5",
+     "source": "Global Banking & Finance Review",
+     "published": "2026-12-29T19:56:43+09:00",
+     "dup_count": 0,
+     "summary": "FTSE 100 지수는 페르시아만 긴장 속 에너지주 상승으로 올랐다."
+    },
+    {
+     "title": "Stock Markets, Week 52/26: RENIXX Posts Slight Gain Before Christmas – Xinyi Solar, Nordex and Daqo Top Gainers",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNLXoxTXBMclEzMk8tOTZ2MEE3bXBVbllzVklmVUdIOTBPU3ZnYVMwZ0NqSmZvakdSTVFXRVlpN3c3TnI4S2Q2ODRvYXc0ck5jNzdVbUx5dmlYSHp6UnJvdWRLN05mZTdaYXNKZ2ljNV94SDgwb2FyZXFGYmlubDhrVVlxcDRMRGFpU3FwMTBER2U5QzAxa3hVQU5ieWhvQmF1MWxGa2VEVW9NOVFfZk9FM2huTG9VZFhKanFNVnJjallDMEhlWkhrbTloMFdYWHkyZkpOQjh1Vkc4TE0xdEVmVU93RGhTb1laVW5fS2xjRWxkc1hfTUJ5NVE0Y2lBY1ZPUWNGUTgxMzlvdE1ZWTAxdS1nMmd2MXFQRkRRRkM3c0hlQ0NMU3NlUGNRYw?oc=5",
+     "source": "Renewable Energy Industry",
+     "published": "2026-12-29T19:35:13+09:00",
+     "dup_count": 0,
+     "summary": "크리스마스 전 RENIXX는 소폭 상승했으며 신의솔라 등이 상승세를 이끌었다."
     }
    ]
   },
   {
-   "name": "기술",
-   "count": 76,
-   "up": 37,
-   "down": 39,
-   "vol_mult": 0.53,
+   "name": "소재",
+   "count": 23,
+   "up": 11,
+   "down": 12,
+   "vol_mult": 0.17,
    "top": [
     {
-     "ticker": "LRCX",
-     "chg": 3.84
+     "ticker": "LYB",
+     "chg": 1.76
     },
     {
-     "ticker": "TER",
-     "chg": 3.5
+     "ticker": "STLD",
+     "chg": 1.18
     },
     {
-     "ticker": "ZBRA",
-     "chg": 2.64
+     "ticker": "NUE",
+     "chg": 1.08
     }
    ],
    "bottom": [
     {
-     "ticker": "SMCI",
-     "chg": -3.43
+     "ticker": "ALB",
+     "chg": -1.25
     },
     {
-     "ticker": "DELL",
-     "chg": -3.27
+     "ticker": "NEM",
+     "chg": -1.11
     },
     {
-     "ticker": "NTAP",
-     "chg": -2.64
+     "ticker": "FCX",
+     "chg": -0.84
     }
    ],
    "news": [
     {
-     "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
+     "title": "Is Carpenter Technology (CRS) Stock Outpacing Its Basic Materials Peers This Year?",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXY2QmNnaWJWWGx5dGNabjl0VnJ4bWNqcVZ5SV9VWEtYRmpYaTlHNkI0YkF6ektkcUsyaHloNlV1MzV3OFR1RnJMeDhELXNvQUFfMDRka0VMOEZOeld4WTBPcGVCY3ZEZ2pGMURmcDNFTVl2WGtQVldTaG9lN0RQbGdjeHVPeXppckNiRGlrQUdZcFE?oc=5",
      "source": "Yahoo Finance Australia",
-     "published": "2026-12-29T10:57:00+09:00",
+     "published": "2026-12-29T22:40:03+09:00",
      "dup_count": 0,
-     "summary": "ASX에서 유틸리티 주는 상승한 반면 소재 부문은 부진하다."
+     "summary": "CRS 주"
     },
     {
-     "title": "Top 3 Tech Stocks Which Could Blast Off This month",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHdQNkwzWlpVQ1hpVHp0M1F3d2k0R09XNkNVaFRjU251RFBWeU9KTUxLby10WDRJTWNYMXk0RlhUeFEzZ1JQU0JULU1xWFpoX0xVUk5zTmU1YlNsZVhrYXZ3NVRJNXI1OFZFb1NzWDhCMFJ0UmdpUUxsUFcxV3lOMXYzU296WDFpTmpHSGF0Q3pEM2RHaXk5emM5Wm1pMWx4NVVWN0UtZXZHWmZQSkRXUkpyek91dw?oc=5",
+     "title": "Top 3 Materials Stocks You'll Regret Missing This Quarter - Corteva (NYSE:CTVA)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd2dfMmZqSHRFMElFcHgtNlh2cUxrTThGY3U1MjhLazVHZWtkRThsMS1EWVAxM01EUktrejlHeWNtRU9tLVE5cERjdWtJX1lFZWRVVnZCbEFmN3Uzb3ZtSjJTcm1ZYmRzb09iUFAzc2JTMlg0OHpvLWJvakZER3F0Wk80cGl4bnB2cEpjbzRHMVFwMTI2UXZXZ0JrRW9RdnU2c2sxY2JlLU9KWVRwX0Z5WlNYaHZXSXdLa2x2NUp6emY?oc=5",
      "source": "Benzinga",
-     "published": "2026-12-28T20:10:04+09:00",
+     "published": "2026-12-29T20:09:04+09:00",
      "dup_count": 0,
-     "summary": "이번 달에 급등할 가능성이 있는 주목할 기술주 3개를 소개한다."
-    }
-   ]
-  },
-  {
-   "name": "유틸리티",
-   "count": 30,
-   "up": 14,
-   "down": 16,
-   "vol_mult": 0.49,
-   "top": [
-    {
-     "ticker": "FE",
-     "chg": 0.31
+     "summary": ""
     },
     {
-     "ticker": "D",
-     "chg": 0.3
+     "title": "Capricorn Metals shares slip as materials sector stock diverges from broader market",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SNVdSeDNRMUNRZl9Oa1pPRFBmb0xhNFU3ZFFET3pka1VXSVNEejJWUjJpYmR6cFptajhsaXlWNnRuelh2cGxvQ3RWMjVyWjhGUzlwSlJTbkk4VFJjal9kWmtn?oc=5",
+     "source": "재경일보",
+     "published": "2026-12-29T18:45:07+09:00",
+     "dup_count": 0,
+     "summary": ""
     },
-    {
-     "ticker": "EXC",
-     "chg": 0.25
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "CEG",
-     "chg": -1.99
-    },
-    {
-     "ticker": "NRG",
-     "chg": -1.58
-    },
-    {
-     "ticker": "VST",
-     "chg": -0.5
-    }
-   ],
-   "news": [
     {
      "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
      "source": "Yahoo Finance Australia",
      "published": "2026-12-29T10:57:00+09:00",
      "dup_count": 0,
-     "summary": "ASX에서 유틸리티 주는 상승하고 소재 부문은 부진하다."
-    }
-   ]
-  },
-  {
-   "name": "금융",
-   "count": 77,
-   "up": 36,
-   "down": 41,
-   "vol_mult": 0.54,
-   "top": [
-    {
-     "ticker": "APO",
-     "chg": 1.11
-    },
-    {
-     "ticker": "FDS",
-     "chg": 0.75
-    },
-    {
-     "ticker": "FISV",
-     "chg": 0.75
-    }
-   ],
-   "bottom": [
-    {
-     "ticker": "HOOD",
-     "chg": -3.67
-    },
-    {
-     "ticker": "COIN",
-     "chg": -3.58
-    },
-    {
-     "ticker": "IBKR",
-     "chg": -1.27
-    }
-   ],
-   "news": [
-    {
-     "title": "META_TITLE_SECTORS",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-29T01:52:54+09:00",
-     "dup_count": 0,
-     "summary": "야후 파이낸스에서 META_TITLE_SECTORS 관련 정보를 제공한다."
-    },
-    {
-     "title": "Invesco Stock: Is IVZ Outperforming the Financial Sector?",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE5fMFNfb0luY2o5S0JscTVLTlhySE9mSzItend3MXZpeXJhMUZ6WUtlSFlNM29IVVBXZEhZX3RqbWI1eTRTOGlmazVjaWxBQmxWYy12elFseGRPQi1iZEtXcURacDM1MWpSVVl1ZjBpbnN0ZVBQTU1OUWsteGZIYkR0Yk9GakpmN3laVG1pMjhaNDE2S204NW9rSFNOZXJaYmVrQVZ1M3NnUQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-28T23:02:04+09:00",
-     "dup_count": 0,
-     "summary": "Invesco(IVZ) 주식이 금융 섹터 성과를 상회하는지 분석한다."
+     "summary": ""
     }
    ]
   },
   {
    "name": "헬스케어",
    "count": 60,
-   "up": 24,
-   "down": 35,
-   "vol_mult": 0.5,
+   "up": 22,
+   "down": 37,
+   "vol_mult": 0.12,
    "top": [
     {
-     "ticker": "GILD",
-     "chg": 1.39
+     "ticker": "MRNA",
+     "chg": 6.83
     },
     {
-     "ticker": "UNH",
-     "chg": 1.39
+     "ticker": "CNC",
+     "chg": 1.05
     },
     {
-     "ticker": "VEEV",
-     "chg": 1.2
+     "ticker": "ELV",
+     "chg": 0.83
     }
    ],
    "bottom": [
     {
-     "ticker": "MRNA",
-     "chg": -6.39
+     "ticker": "ROIV",
+     "chg": -2.32
     },
     {
-     "ticker": "SOLV",
-     "chg": -1.11
+     "ticker": "PODD",
+     "chg": -2.13
     },
     {
-     "ticker": "VTRS",
-     "chg": -1.02
+     "ticker": "ZTS",
+     "chg": -1.9
     }
    ],
    "news": [
     {
-     "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
-     "source": "Yahoo Finance Australia",
-     "published": "2026-12-29T10:57:00+09:00",
+     "title": "Zacks Industry Outlook Highlights McKesson, Cardinal Health and West Pharmaceutical Services",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSVZTSXB6VHV5WW9hVEFoN1NRMFVJVTFjY1Z4Vms0WDJlMDlVdDhoZ21hY095UW15aGRPckVUNTNRckFhMVlWdnY4ek5iSk1Lajk2WG9HNDlSM2tpaFloNXpjX1cyNUZOa3ZWTml3U2NMakZCNkppQXBERl8zZFVyRGUwZTBFY2NTQUFJZ0VOLWNEVnZYWFJRSHpyZjZORHRmR1dEY29aNzVVdXFxdzczY2J3cHJ2NlF4TXRYVDU3c2JSMUVyQU1IU3FndF90ZG5QeVR5Nmw2ODh0dEk2M1RMTGtDMmVNWGtNdDNtY3pLeFlkQnlRU3VMaGxtOGFRaVg5MlBZMHF3?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-30T01:14:14+09:00",
      "dup_count": 0,
-     "summary": "ASX에서 유틸리티 주는 상승하고 소재 섹터는 부진했다."
+     "summary": "잭스, 멕케슨·카디널헬스 등 유망 헬스케어주 조명"
+    },
+    {
+     "title": "Biggest stock movers Tuesday: AVAH, LZM, IONQ",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3Y4X3pUdURDZkxsNXlFQ2xlOVU5UGYtbjdPODhCUGdPbkxRa3FuZ2hjOUUwYkZWck5UbkpGOXk5VHNYVUxfX2hmT3BmSUV4SFNhWjNhUmk1bVJXUElfeDdBV21QYm1CTy15QlN5VGJSUjBjTmpTblE0QWNaTjZ4N0V5QWZLZ3FhclJla29BUXByWnhiMW1mYXZkTTVDWnp4a2tWMFI1eDJEODZSSHhxQklkYmR2MHNXOHRoSXplMWczN2s?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T22:24:30+09:00",
+     "dup_count": 0,
+     "summary": "화요일 장에서 AVAH, LZM, IONQ 주가가 크게 변동함"
+    },
+    {
+     "title": "Moat Index Adds Chip Stocks After Sell-Off",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczVrb1IzUWJ5RnIza2VCQ2x2UTg1cjJYZmhrN2NiOThreDRUZ3JPMGhPX0t0SHl0Y0tVZVc2OHBtUFkxcjBLdDR2N0JFRDl4a3VFYUo1ZlFyZ19HY0lNU1RUR3Y0OHpaX3ZLVmNyRzRiX05EVUxSSmk5SkpINlQzcDQ1SU5qWHVSRXNN?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T21:03:00+09:00",
+     "dup_count": 0,
+     "summary": "모트 지수, 최근 매도세 이후 반도체 주식들을 편입함"
     },
     {
      "title": "10 most overbought healthcare stocks heading into year-end 2026 (XLV)",
@@ -560,68 +205,137 @@
      "source": "Seeking Alpha",
      "published": "2026-12-29T02:20:42+09:00",
      "dup_count": 0,
-     "summary": "2026년말 기준 과매수된 상위 10개 헬스케어 주식이 공개됐다."
+     "summary": "2026년 말 앞두고 XLV 내 과매수 헬스케어주 10선 선정"
+    }
+   ]
+  },
+  {
+   "name": "필수소비재",
+   "count": 33,
+   "up": 9,
+   "down": 24,
+   "vol_mult": 0.15,
+   "top": [
+    {
+     "ticker": "TSN",
+     "chg": 0.48
     },
     {
-     "title": "Veeva Systems Stock: Is VEEV Outperforming the Health Care Sector?",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXM3Nnc4QlJvbzRLWHdsbGVCQWROZ0NNalFSeGtsRTZBS1RaaG4tTUpfOWo5aFQ1ZlBpSVBNT29pM2xRRUVZV003bWVZUXctUHdwb2wtMWZ6QWFVSFYzS3FyQkVHN1FjZktoSW82cFg4UDI5dWlBMTJhRVgwdktVMTV1UkY5MkVzZU1CakpmR28xY1N6bzJOVUhvdVJlOENyOEcyRmVn?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-28T21:51:06+09:00",
-     "dup_count": 0,
-     "summary": "Veeva Systems 주식이 헬스케어 섹터를 아웃퍼폼하는지 분석됐다."
+     "ticker": "CHD",
+     "chg": 0.43
     },
     {
-     "title": "Wall Street's Most Accurate Analysts Weigh In On 3 Health Care Stocks With Over 3% Dividend Yields",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYTl1R3diVXBocl9SeXVJZUxuN0FaZ2RsVXdYOE51V3ZQa0k0R0h0N19yTlA1cFF1bnhyTkMtQ0FLSDlKMmJNYm16dG1YbVJFWEVMcFlmZExwODVYbVJQMDhHVk9TblVfN3l3MllHaVk3U2lid2JKY19FZGV6UEJVYXNxR21zWi15UW5yWUFNbzdubnpmMUhnNWhPQjg0RjBjWTlfRnVoOWlPUzFjN21mMG9LWTNYR2FIWU1zTHgteGZwZnZmczMzWjF3UUZjaTA3d1ZEV210cTBPd2hDYTVDUXdDMW9mSm1QaVZDSV9NeFRJMFBZ?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-28T21:28:06+09:00",
+     "ticker": "PEP",
+     "chg": 0.28
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "KMB",
+     "chg": -1.63
+    },
+    {
+     "ticker": "KR",
+     "chg": -1.59
+    },
+    {
+     "ticker": "DLTR",
+     "chg": -1.35
+    }
+   ],
+   "news": [
+    {
+     "title": "4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWVFVLVNDX0NjZTc2Wl9WWkxHUHBCN05tNVpkcWlJMTZkbzRZYTJFNU9TekptUkd2eE1vdG5IU1VFVnVfN0xlNXRBQXhNNDVmM3FoN0xzYzNXWTA3Nmhpb0dMbDAxTDBNMXdoVDEzTkc5Y3JEa2FUZmc0UjVXXy1xUE1aNUhUSm4zX1hGV19qVS1mUUt3U1B6VThvRkV3Qm5wV2xlMW9lczJBTmI2OWYxcWZWMUR2Q1FDUlhlTnMwTVBYV01fb0FXa3hsWHZBeTEzNVRwYXlyVkswcUpzbDBjMlM2TQ?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-29T23:53:42+09:00",
      "dup_count": 0,
-     "summary": "월스트리트 분석가들이 3% 이상 배당수익률의 헬스케어 주식을 평가했다."
+     "summary": "소비 심리 위축에 대비해 4개의 로우베타 방어주 매수가 추천된다."
+    },
+    {
+     "title": "Where Will VDC Be in 20 Years? Here's What History Suggests.",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZU3ltUXJCU0hWelQ2TjAtZlBtMVZLUFBIMnkyendnNWZwb2pxNlRpX0daN0NhRWFLQjRjWC03TUNiSlBJcDhwYWxvV3lYZG5zdXBic1I3a1B0d1hLUkRDN2R2Rlh2LTR3dEwxelFEbENrQ0FEZVdr?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-29T21:20:02+09:00",
+     "dup_count": 0,
+     "summary": "역사적 데이터를 통해 향후 20년 동안의 VDC 전망을 유추해 본다."
+    },
+    {
+     "title": "Moat Index Adds Chip Stocks After Sell-Off",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczVrb1IzUWJ5RnIza2VCQ2x2UTg1cjJYZmhrN2NiOThreDRUZ3JPMGhPX0t0SHl0Y0tVZVc2OHBtUFkxcjBLdDR2N0JFRDl4a3VFYUo1ZlFyZ19HY0lNU1RUR3Y0OHpaX3ZLVmNyRzRiX05EVUxSSmk5SkpINlQzcDQ1SU5qWHVSRXNN?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T21:03:00+09:00",
+     "dup_count": 0,
+     "summary": "Moat Index가 최근 매도세 이후 반도체 주식들을 새롭게 편입했다."
+    },
+    {
+     "title": "This Dividend King Just Offered a Superb Buy-the-Dip Opportunity",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmtNUFc0RjJRUHdhT2MyTlBKSDFmNFp6aVhUZmhEVDJJdVJJS0hicndBRUVQSG4yQzNtREV1bklHM0p0elJjeDZ1WlV2N3hOOTN6Rl96WEtPSnVvV1Ixb2pISFZ1ZXRGOGR2Mlc5VUFCcHZnLU9KX2dwSnJxbHh5VTJWNWJTbFZQR2JzQTdR?oc=5",
+     "source": "Nasdaq",
+     "published": "2026-12-29T19:26:00+09:00",
+     "dup_count": 0,
+     "summary": "한 디비던드 킹 종목이 매수 타이밍을 잡을 수 있는 기회를 제공했다."
     }
    ]
   },
   {
    "name": "통신서비스",
    "count": 22,
-   "up": 5,
-   "down": 17,
-   "vol_mult": 0.6,
+   "up": 2,
+   "down": 20,
+   "vol_mult": 0.16,
    "top": [
     {
-     "ticker": "SKYD",
-     "chg": 2.29
+     "ticker": "ECHO",
+     "chg": 1.87
     },
     {
-     "ticker": "CMCSA",
-     "chg": 0.62
+     "ticker": "VZ",
+     "chg": 0.11
     },
     {
-     "ticker": "CHTR",
-     "chg": 0.56
+     "ticker": "TMUS",
+     "chg": -0.04
     }
    ],
    "bottom": [
     {
-     "ticker": "ECHO",
-     "chg": -2.89
-    },
-    {
      "ticker": "RDDT",
-     "chg": -2.77
+     "chg": -3.31
     },
     {
-     "ticker": "NFLX",
-     "chg": -1.51
+     "ticker": "SKYD",
+     "chg": -2.91
+    },
+    {
+     "ticker": "TKO",
+     "chg": -1.73
     }
    ],
    "news": [
+    {
+     "title": "Why Communication Services Is on Track to Be 2026's Only Losing Sector",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcloxU1Zrem5lY3FDa0pMdnhpODNMSVUzUlFkTF9oZzdaNHJWWFRCQkllYlBFbXcyWGsteDJMUnc4RlRoakQ3VlRMUjUxbnZGTHJLQXh1NC1ZaEdZUWpnaWxqRGtUZndMeHliUlJFMkhQOXN6QmZVXzNMZHg3RjNhY1dEVmVoQTcxRzVzUVdOSzlZMWtSNFdUTWRQaFZTRGpRVDdBR0QzaG4?oc=5",
+     "source": "kalkine.com",
+     "published": "2026-12-29T20:00:00+09:00",
+     "dup_count": 0,
+     "summary": "Communication Services는 2026년 유일한 하락 섹터로 전망된다."
+    },
+    {
+     "title": "Invesco Global Focus Fund Q3 2026 Commentary (GLVAX)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUNNVnZBOXQwaGhoZGROdzJPcXhfb2lseXlKWlpIRkUtOFJmQUxUS3NyVFFqWnF0TmxSYzdvMXhhOW8wbklzN2RBVXMtcHRlVXF5ZWhnWGJWMC1jRV9XQ2U4b3Q4VExWeHZ5Q2diRzhZY01IZnE1X2lPVHM5bXNlSllkTmxMaDFleGZ3aldR?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T14:00:00+09:00",
+     "dup_count": 0,
+     "summary": "Invesco Global Focus Fund의 2026년 3분기 운용 논평이다."
+    },
     {
      "title": "Top 3 Tech And Telecom Stocks That May Fall Off A Cliff In Q4",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG4tTzB2cXVUSXhOT2wyQ0RJM2EzejBTUHp0ZmZmQWVsOWxVbmlmZmtMbUk4WE5tVFdFRGhBay1qSFo4Ym5rbHpPUmlwQkM3UXJjazVMTXVkZTJWVkRPbzVSZV9DbkhqZWRHRnlBNkdiNm1oVjNzQnp6Ty1xcVZQZFNiRHlDNFNyTElwRVd0ZGNiSkMwQTlyNWQ1Z3FuNzBsd0h6Q1YxeFpaTkN0UElxMFg5UGdpZkxvTHFEb1BhWUI4MkhS?oc=5",
      "source": "Benzinga",
      "published": "2026-12-28T22:39:06+09:00",
      "dup_count": 0,
-     "summary": "벤징가는 4분기에 급락할 위험이 있는 상위 3개 기술 및 통신 주식을 분석했다."
+     "summary": "4분기에 급락할 위험이 있는 주요 테크·텔레콤 주식 3선이다."
     },
     {
      "title": "How Is TKO Group's Stock Performance Compared to Other Communication Services Stocks?",
@@ -629,7 +343,333 @@
      "source": "Barchart.com",
      "published": "2026-12-28T17:21:47+09:00",
      "dup_count": 0,
-     "summary": "바차트는 TKO 그룹의 주가 성과를 다른 통신 서비스 주식들과 비교해 분석했다."
+     "summary": "TKO Group의 주가 성과를 동종 커뮤니케이션 주식과 비교했다."
+    }
+   ]
+  },
+  {
+   "name": "경기소비재",
+   "count": 48,
+   "up": 14,
+   "down": 33,
+   "vol_mult": 0.16,
+   "top": [
+    {
+     "ticker": "TPR",
+     "chg": 1.72
+    },
+    {
+     "ticker": "DPZ",
+     "chg": 0.6
+    },
+    {
+     "ticker": "ROST",
+     "chg": 0.57
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "NCLH",
+     "chg": -2.46
+    },
+    {
+     "ticker": "RL",
+     "chg": -2.01
+    },
+    {
+     "ticker": "BKNG",
+     "chg": -1.91
+    }
+   ],
+   "news": [
+    {
+     "title": "Are Consumer Discretionary Stocks Lagging Ralph Lauren (RL) This Year?",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdm1hM3BWQ0pQSThlVXlIRUxPZHpJcl82NW1sNlpBcW52bkE3LVpoUDU1cHhDUUk2aDNEaGdSRHJBNkY3eDFldElleEhoTGlITzdxbWtKSkZpUmhKNnZZWjlGLXFid2R3VjVRcUd2Z04zM3c5eUhQZ29zZUNOOWNOZDZRRHhXb25HSDUzWFNqdFdXamZTSTdJ?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "published": "2026-12-29T22:40:02+09:00",
+     "dup_count": 0,
+     "summary": "랄프로렌은 올해 소비재 주식들을 앞서는 성과를 보였다."
+    },
+    {
+     "title": "Top 3 Consumer Stocks That May Keep You Up At Night In December",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON2pWdDBsaW5pVWU1SGE1Y1d1N0pKTDNNTzFYbktXYTJQV1J3LTlhSm8wSjV6dUJKOGEtVWRJTk9QdGdmUUY3YmxTeGk2V0I4ZWgyWEpHRVRQNE9BSnVvb3pESEJKaWREbktMTDRnYzZyMnp4Q0d0S1N5Qkk1dG9yX1dMZTlDcnMzSW50Y055V2JGZTFaNUIweEIwMVFsVjJ5dXFrZFloR1dTZy1pblBVTE40dzhkQWpxblctOTZUS0U5WVBtbmkwTUVUOA?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-29T22:37:05+09:00",
+     "dup_count": 0,
+     "summary": "12월에 투자자가 주의해야 할 상위 3개 소비재 주식이 공개됐다."
+    },
+    {
+     "title": "Retail Outlook 2027: Robust Consumer Economy And Sector Rotation Offer Support",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXhwZ0lWUzVsRnROWThFVTBfYWZiLVRLYlR6bE5rUnNmMHoxNWliT1hfR2ZreV8tRnpsUExsQjZ2RmtadnFQSE81RWw5WFZ5NkFOVGhCTk1LXzNjQW1rU0lpa0xlaTVXQ0x3NXcxMFY2Tm5HcWRKUUo4MWp2TlZtSVVvRmg0UmpHY1JKeWdNaVFGdGFBUjZTNkZxV2dGVGJGYW01cWZ1NHhpNjg4bld0RnEweUpxM0JvRXc?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T05:48:27+09:00",
+     "dup_count": 0,
+     "summary": "2027년 소매 전망은 탄탄한 소비 경제가 섹터 순환을 지지한다고 밝혔다."
+    },
+    {
+     "title": "These five consumer staples stocks have the highest RSI readings at year-end (XLP)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZTNHaVVWam9MN1llNzhCdFdPaVpYQlZmTHlEN3laMThfQUJQUkJuV0Nydkl3b0xhSkFPdUVscG5TZ0xsa2stZ1lDWWdXeEtYUG9HNUxnOVhpWlFPVHUza0QtazhFVnNpelBHUzdSMDc0MDZfNmhmZlg1aU01OGNXVVRMRjM4RVd1ZG9KN2RQVGN4M3dkb1phaTRtc2RfQUVSYlpJUUFOX1lPdS05UXNQNUJMQnM?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-28T23:26:59+09:00",
+     "dup_count": 0,
+     "summary": "연말 기준 XLP 내 5개 필수소비재 주식이 가장 높은 RSI를 기록했다."
+    }
+   ]
+  },
+  {
+   "name": "부동산",
+   "count": 29,
+   "up": 1,
+   "down": 28,
+   "vol_mult": 0.13,
+   "top": [
+    {
+     "ticker": "HST",
+     "chg": 0.1
+    },
+    {
+     "ticker": "SPG",
+     "chg": -0.05
+    },
+    {
+     "ticker": "VTR",
+     "chg": -0.24
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "INVH",
+     "chg": -2.01
+    },
+    {
+     "ticker": "DLR",
+     "chg": -1.76
+    },
+    {
+     "ticker": "AMT",
+     "chg": -1.39
+    }
+   ],
+   "news": [
+    {
+     "title": "PGIM Global Real Estate Fund Q3 2026 Commentary (PURZX)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTRRUnBvWV82Njc5Smw4NUtHYXFtOHktOFZxejNhblloOUU0dGZtbmRSMWMxUl8yTEt5RGZvWWVYZTlwV2x5UzA0UHUzVUdWbnVSMTZGaTlHQkdEcmdOemRnMkFmQVZOSXdSSldtNU11OVU2Qm9Sc3NtaGJJdE1tUndMYzdhd0VHTlZxYnV4N1FfQQ?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T23:15:00+09:00",
+     "dup_count": 0,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "name": "유틸리티",
+   "count": 30,
+   "up": 1,
+   "down": 29,
+   "vol_mult": 0.14,
+   "top": [
+    {
+     "ticker": "CEG",
+     "chg": 1.51
+    },
+    {
+     "ticker": "VST",
+     "chg": -0.09
+    },
+    {
+     "ticker": "NRG",
+     "chg": -0.15
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "CNP",
+     "chg": -0.94
+    },
+    {
+     "ticker": "LNT",
+     "chg": -0.94
+    },
+    {
+     "ticker": "WEC",
+     "chg": -0.92
+    }
+   ],
+   "news": [
+    {
+     "title": "Is American Water Works (AWK) Outperforming Other Utilities Stocks This Year?",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZvbW94Z0lPYTBwa1hDMEdsRjhUQ2VKYU5PQ0Y1b3VSaUVBREhWMlNjRzhjRjJkYVBvTGotQ1FVdGotbDBIMnlSb2FkajBnTThJUlNPcE1HYmZOcS1zdDJSZk9JcmRCWjVlMlc1UV9VS2lrT1FIMzUzeEhheWdpeDMyN2V6alVsRmNfSzZxYUhjUHB6b2hjMW1STTgtakZFOGtfa3hn?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-29T22:40:04+09:00",
+     "dup_count": 0,
+     "summary": "AWK의 올해 유틸리티주 대비 성과가 주목받고 있다."
+    },
+    {
+     "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-29T10:57:00+09:00",
+     "dup_count": 0,
+     "summary": "호주 증시에서 유틸리티주는 상승하고 소재주는 부진하다."
+    }
+   ]
+  },
+  {
+   "name": "기술",
+   "count": 76,
+   "up": 23,
+   "down": 53,
+   "vol_mult": 0.17,
+   "top": [
+    {
+     "ticker": "OKTA",
+     "chg": 4.17
+    },
+    {
+     "ticker": "AKAM",
+     "chg": 2.81
+    },
+    {
+     "ticker": "FTNT",
+     "chg": 2.78
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "MU",
+     "chg": -3.77
+    },
+    {
+     "ticker": "TER",
+     "chg": -3.17
+    },
+    {
+     "ticker": "LRCX",
+     "chg": -2.44
+    }
+   ],
+   "news": [
+    {
+     "title": "Beyond Wall Street: 6 Global ETFs That You Can Consider in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlQ4X2xPVWpvRVcxRklRU0dPXzhLZF9rRTFkQVZrRkdPT0VaMjlIblNaR0xqNnNobUJJWU9QVDhLci1SYWQ4NWkzUk1UR3RyY0FNNjlxbnF2T2ZEVk14SjBCemRDMEFheGdfNDNNaFBiYUFIODJ1cGpJNHB3b2ppZG1IanV6NHhOYUlPdmRGbnFHZHQ0bUxmUy0wbjMzVmxlX0hINUdfU0NJaFJBSVhMaHJkUkdiNDRwRlE?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-29T22:56:00+09:00",
+     "dup_count": 0,
+     "summary": "2027년에 주목해야 할 6개의 글로벌 ETF 소개."
+    },
+    {
+     "title": "ASX Midday Sector Update: Utilities Stocks Rise, Materials Sector Struggles",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1pieDd1ZnRHYktMdmp5SkttNVgwbGVtUi1LWDM0UTdIRXEyNURwd0xrU0t1N1NtczJ0enpEZS1oeWpiaW56LVUxalBoMXVOR0VrVnlncndmVExLMFlNbWhNeHh2WW0zOWJkc1ZKa3B2d0VDLTh1RkU1OXRzY2Y5Qk9oOFFfU21wd0RF?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-29T10:57:00+09:00",
+     "dup_count": 0,
+     "summary": "ASX 오전 장에서 유틸리티주는 오르고 소재주는 부진함."
+    },
+    {
+     "title": "Top 3 Tech Stocks Which Could Blast Off This month",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHdQNkwzWlpVQ1hpVHp0M1F3d2k0R09XNkNVaFRjU251RFBWeU9KTUxLby10WDRJTWNYMXk0RlhUeFEzZ1JQU0JULU1xWFpoX0xVUk5zTmU1YlNsZVhrYXZ3NVRJNXI1OFZFb1NzWDhCMFJ0UmdpUUxsUFcxV3lOMXYzU296WDFpTmpHSGF0Q3pEM2RHaXk5emM5Wm1pMWx4NVVWN0UtZXZHWmZQSkRXUkpyek91dw?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-28T20:10:04+09:00",
+     "dup_count": 0,
+     "summary": "이번 달에 급등할 가능성이 있는 3개의 기술주 추천."
+    }
+   ]
+  },
+  {
+   "name": "산업재",
+   "count": 83,
+   "up": 22,
+   "down": 59,
+   "vol_mult": 0.14,
+   "top": [
+    {
+     "ticker": "HII",
+     "chg": 0.83
+    },
+    {
+     "ticker": "LDOS",
+     "chg": 0.79
+    },
+    {
+     "ticker": "MMM",
+     "chg": 0.55
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "UBER",
+     "chg": -2.36
+    },
+    {
+     "ticker": "FDXF",
+     "chg": -1.85
+    },
+    {
+     "ticker": "VRT",
+     "chg": -1.63
+    }
+   ],
+   "news": [
+    {
+     "title": "Wall Street's Most Accurate Analysts Give Their Take On 3 Industrials Stocks Delivering High-Dividend Yields",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQno3b3VhVVZ3cHBLNHBUR2RGOW9lVlJIejlfYVlLNTBnUWNXZEp4S0dTS2dLWjY4SW5uUm5BQV9SeDhSa1RyVXRIdHo2OGZBc3VhTVAzU3JxcnF5NzBQNEhaMmJsNk9ncUFlRXZiT1FETlpFTkRYUWZsclJCV3doMkJlSWF3RmRZSnRRUnpBS281dmVRVTRKX3p3WU5xWjdLZ21Sa1BlVEhxUXVCLTkzQjdrOVR3aW0ycmpVaUtRYUhPXzBFaU02UzFWenF0M3prb0p1QUpxODZma28xc2xnVzRUT01MWThWQXZEemRfMzhHdHBoLWtZZ0VaU184NWxYTFdOMw?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-29T21:19:05+09:00",
+     "dup_count": 0,
+     "summary": "월스트리트 전문가들이 고배당을 제공하는 3개 산업재 주식에 대한 의견을 제시했다."
+    },
+    {
+     "title": "10 most overbought industrials stocks heading into year-end 2026 (XLI)",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0RBMWJRU0VnNTJ5NUJ3cG5qV3dPcTgtdTg4NzNEbXREbXA2RXYyVlBDQ1FaMERKbzdlcVFNOXRjTXl5R1VxNF9PLVZYWXV1dmNmQTlzSnpseTdhSDkxMHVGMUszR19GbTRVUEFfMU93SThBNWxOc3RCc1JpY1FOLVJwMkdTRGhRc1lGUDMyRGZRNGJ5Qkp4NGhMS0dSVl9kNUJVTA?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-28T21:55:37+09:00",
+     "dup_count": 0,
+     "summary": "2026년 연말을 앞두고 가장 과매수된 10개의 산업재 주식이 공개되었다."
+    }
+   ]
+  },
+  {
+   "name": "금융",
+   "count": 77,
+   "up": 18,
+   "down": 58,
+   "vol_mult": 0.13,
+   "top": [
+    {
+     "ticker": "CBOE",
+     "chg": 0.51
+    },
+    {
+     "ticker": "TRV",
+     "chg": 0.33
+    },
+    {
+     "ticker": "CME",
+     "chg": 0.3
+    }
+   ],
+   "bottom": [
+    {
+     "ticker": "FDS",
+     "chg": -2.25
+    },
+    {
+     "ticker": "FISV",
+     "chg": -2.23
+    },
+    {
+     "ticker": "XYZ",
+     "chg": -2.05
+    }
+   ],
+   "news": [
+    {
+     "title": "Invesco Stock: Is IVZ Outperforming the Financial Sector?",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE5fMFNfb0luY2o5S0JscTVLTlhySE9mSzItend3MXZpeXJhMUZ6WUtlSFlNM29IVVBXZEhZX3RqbWI1eTRTOGlmazVjaWxBQmxWYy12elFseGRPQi1iZEtXcURacDM1MWpSVVl1ZjBpbnN0ZVBQTU1OUWsteGZIYkR0Yk9GakpmN3laVG1pMjhaNDE2S204NW9rSFNOZXJaYmVrQVZ1M3NnUQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T23:02:04+09:00",
+     "dup_count": 0,
+     "summary": "인베스코(IVZ) 주식이 금융 섹터의 성과를 웃돌고 있는지 분석한다."
     }
    ]
   }
