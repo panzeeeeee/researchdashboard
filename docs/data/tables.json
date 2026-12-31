@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-31T02:29:44.548600+09:00",
+ "updated_at": "2026-12-31T12:28:22.392113+09:00",
  "breakout": [
   {
    "code": "TLS",
    "name": "TELOS CORPORATION CORP",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.785,
+   "score": 0.76,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량",
    "missing_n": 3,
@@ -19,7 +19,7 @@
    "name": "APPIAN CORP CLASS A",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.741,
+   "score": 0.718,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량",
    "missing_n": 3,
@@ -28,41 +28,41 @@
    "final": false
   },
   {
-   "code": "AVPT",
-   "name": "AVEPOINT CLASS A",
+   "code": "TENB",
+   "name": "TENABLE HOLDINGS INC",
    "universe": "R2K",
    "sector": "Technology",
    "score": 0.704,
    "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
+   "missing": "G1신고가나이, G3바닥횡보, T거래량, TRS",
    "missing_n": 4,
+   "drawdown": 74.4,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "AVPT",
+   "name": "AVEPOINT CLASS A",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.702,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, TRS",
+   "missing_n": 3,
    "drawdown": 0.0,
    "buyable": false,
    "final": false
   },
   {
-   "code": "ZIP",
-   "name": "ZIPRECRUITER INC CLASS A",
+   "code": "RCEL",
+   "name": "AVITA MEDICAL INC",
    "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.688,
+   "sector": "Healthcare",
+   "score": 0.69,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량",
    "missing_n": 3,
-   "drawdown": 93.3,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "OSPN",
-   "name": "ONESPAN INC",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.624,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
-   "drawdown": 0.0,
+   "drawdown": 84.3,
    "buyable": false,
    "final": false
   },
@@ -71,10 +71,23 @@
    "name": "Gen Digital",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.615,
+   "score": 0.648,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
+   "drawdown": 0.0,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "OSPN",
+   "name": "ONESPAN INC",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.636,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력",
+   "missing_n": 2,
    "drawdown": 0.0,
    "buyable": false,
    "final": false
@@ -84,20 +97,7 @@
    "name": "CRA INTERNATIONAL INC",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.606,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "TENB",
-   "name": "TENABLE HOLDINGS INC",
-   "universe": "R2K",
-   "sector": "Technology",
-   "score": 0.579,
+   "score": 0.618,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -110,7 +110,7 @@
    "name": "CDW Corporation",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.565,
+   "score": 0.608,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량, TRS",
    "missing_n": 4,
@@ -119,15 +119,15 @@
    "final": false
   },
   {
-   "code": "RPD",
-   "name": "RAPID7 INC",
+   "code": "CLMB",
+   "name": "CLIMB GLOBAL SOLUTIONS",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.538,
+   "score": 0.556,
    "gates": 1,
-   "missing": "G1신고가나이, G3바닥횡보, T거래량, T신선도",
-   "missing_n": 4,
-   "drawdown": 95.7,
+   "missing": "G1신고가나이, G2하락이력, T거래량",
+   "missing_n": 3,
+   "drawdown": 0.0,
    "buyable": false,
    "final": false
   },
@@ -136,7 +136,7 @@
    "name": "COMMVAULT SYSTEMS",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.537,
+   "score": 0.551,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
    "missing_n": 4,
@@ -145,14 +145,14 @@
    "final": false
   },
   {
-   "code": "CLMB",
-   "name": "CLIMB GLOBAL SOLUTIONS",
-   "universe": "R2K",
+   "code": "PLTR",
+   "name": "Palantir Technologies Inc. Class A Common Stock",
+   "universe": "NDX",
    "sector": "Technology",
-   "score": 0.53,
+   "score": 0.547,
    "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량",
-   "missing_n": 3,
+   "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
+   "missing_n": 4,
    "drawdown": 0.0,
    "buyable": false,
    "final": false
@@ -162,7 +162,7 @@
    "name": "Palantir Technologies",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.522,
+   "score": 0.512,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
    "missing_n": 4,
@@ -172,10 +172,10 @@
   },
   {
    "code": "PANW",
-   "name": "Palo Alto Networks",
-   "universe": "SPX",
+   "name": "Palo Alto Networks, Inc. Common Stock",
+   "universe": "NDX",
    "sector": "Technology",
-   "score": 0.506,
+   "score": 0.504,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
    "missing_n": 4,
@@ -188,7 +188,33 @@
    "name": "Okta, Inc.",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.487,
+   "score": 0.498,
+   "gates": 1,
+   "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
+   "missing_n": 4,
+   "drawdown": 0.0,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "RPD",
+   "name": "RAPID7 INC",
+   "universe": "R2K",
+   "sector": "Technology",
+   "score": 0.492,
+   "gates": 1,
+   "missing": "G1신고가나이, G3바닥횡보, T거래량, T신선도",
+   "missing_n": 4,
+   "drawdown": 95.7,
+   "buyable": false,
+   "final": false
+  },
+  {
+   "code": "PANW",
+   "name": "Palo Alto Networks",
+   "universe": "SPX",
+   "sector": "Technology",
+   "score": 0.489,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, T신선도",
    "missing_n": 4,
@@ -201,10 +227,10 @@
    "name": "QUALYS",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.479,
+   "score": 0.468,
    "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
+   "missing": "G1신고가나이, G2하락이력, T거래량, TRS, T신선도",
+   "missing_n": 5,
    "drawdown": 0.0,
    "buyable": false,
    "final": false
@@ -214,7 +240,7 @@
    "name": "SIGHT SCIENCES",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.473,
+   "score": 0.433,
    "gates": 1,
    "missing": "G1신고가나이, G3바닥횡보, T거래량, T신선도",
    "missing_n": 4,
@@ -223,37 +249,11 @@
    "final": false
   },
   {
-   "code": "ADP",
-   "name": "Automatic Data Processing",
-   "universe": "SPX",
-   "sector": "Technology",
-   "score": 0.46,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS",
-   "missing_n": 4,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
    "code": "FTNT",
-   "name": "Fortinet",
-   "universe": "SPX",
+   "name": "Fortinet, Inc.",
+   "universe": "NDX",
    "sector": "Technology",
-   "score": 0.454,
-   "gates": 1,
-   "missing": "G1신고가나이, G2하락이력, T거래량, TRS, T신선도",
-   "missing_n": 5,
-   "drawdown": 0.0,
-   "buyable": false,
-   "final": false
-  },
-  {
-   "code": "DHT",
-   "name": "DHT HOLDINGS",
-   "universe": "R2K",
-   "sector": "Energy",
-   "score": 0.416,
+   "score": 0.428,
    "gates": 1,
    "missing": "G1신고가나이, G2하락이력, T거래량, TRS, T신선도",
    "missing_n": 5,
@@ -268,135 +268,150 @@
    "name": "Keros Therapeutics, Inc.",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.881,
+   "score": 0.878,
    "value": 0.977,
-   "turn": 0.765,
+   "turn": 0.758,
    "fscore": 6,
-   "drawdown": 85.1,
+   "drawdown": 85.0,
    "below200": 193,
    "earn_yld": 28290.0,
    "triggered": true,
-   "why": "임상 결과 불확실성 및 바이오 섹터 침체 영향"
+   "why": "임상 결과 발표 지연 및 바이오 섹터 투자 심리 위축"
   },
   {
    "code": "APTV",
    "name": "Aptiv PLC",
    "universe": "SPX",
    "sector": "Consumer Cyclical",
-   "score": 0.826,
-   "value": 0.945,
-   "turn": 0.68,
+   "score": 0.818,
+   "value": 0.95,
+   "turn": 0.656,
    "fscore": 8,
    "drawdown": 59.5,
    "below200": 212,
    "earn_yld": 11.1,
    "triggered": true,
-   "why": "전기차 전환 속도 조절과 전방 수요 둔화 우려"
+   "why": "전방 완성차 수요 둔화와 전장 부품 마진 압박 요인"
   },
   {
    "code": "NRDS",
    "name": "NerdWallet, Inc.",
    "universe": "R2K",
    "sector": "Communication Services",
-   "score": 0.784,
-   "value": 0.653,
-   "turn": 0.943,
+   "score": 0.781,
+   "value": 0.646,
+   "turn": 0.946,
    "fscore": 8,
-   "drawdown": 54.3,
+   "drawdown": 54.2,
    "below200": 213,
    "earn_yld": 2.1,
    "triggered": true,
-   "why": "고금리에 따른 대출 및 금융 플랫폼 트래픽 감소"
+   "why": "고금리에 따른 모기지 및 대출 중개 플랫폼 업황 부진"
   },
   {
    "code": "FSLR",
    "name": "First Solar, Inc.",
    "universe": "SPX",
    "sector": "Technology",
-   "score": 0.756,
-   "value": 0.662,
-   "turn": 0.872,
+   "score": 0.745,
+   "value": 0.668,
+   "turn": 0.839,
    "fscore": 8,
-   "drawdown": 54.0,
+   "drawdown": 53.9,
    "below200": 175,
    "earn_yld": 11.0,
    "triggered": true,
-   "why": "정책 불확실성과 중국산 저가 공세에 따른 우려"
+   "why": "태양광 모듈 가격 하락과 정책 불확실성에 따른 조정"
   },
   {
    "code": "LZB",
    "name": "La-Z-Boy Incorporated",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.708,
+   "score": 0.706,
    "value": 0.797,
-   "turn": 0.6,
+   "turn": 0.595,
    "fscore": 7,
-   "drawdown": 52.3,
+   "drawdown": 52.5,
    "below200": 145,
    "earn_yld": 14.3,
    "triggered": true,
-   "why": "주택경기 부진에 따른 가구 수요 둔화 영향"
-  },
-  {
-   "code": "FISV",
-   "name": "Fiserv, Inc.",
-   "universe": "SPX",
-   "sector": "Unknown",
-   "score": 0.696,
-   "value": 0.832,
-   "turn": 0.529,
-   "fscore": 6,
-   "drawdown": 79.4,
-   "below200": 229,
-   "earn_yld": 10.2,
-   "triggered": true,
-   "why": "확인 필요"
+   "why": "주택경기 둔화로 인한 가구 및 홈퍼니싱 수요 감소"
   },
   {
    "code": "COLL",
    "name": "Collegium Pharmaceutical, Inc.",
    "universe": "R2K",
    "sector": "Healthcare",
-   "score": 0.692,
-   "value": 0.79,
-   "turn": 0.573,
+   "score": 0.687,
+   "value": 0.786,
+   "turn": 0.567,
    "fscore": 6,
-   "drawdown": 48.0,
+   "drawdown": 48.3,
    "below200": 208,
    "earn_yld": 15.7,
    "triggered": true,
-   "why": "특허 만료 및 제약·바이오 전반의 투자심리 약화"
+   "why": "주력 의약품 특허 만료 우려 및 제약 업종 침체"
+  },
+  {
+   "code": "FISV",
+   "name": "Fiserv, Inc.",
+   "universe": "SPX",
+   "sector": "Unknown",
+   "score": 0.687,
+   "value": 0.843,
+   "turn": 0.496,
+   "fscore": 6,
+   "drawdown": 79.7,
+   "below200": 229,
+   "earn_yld": 10.2,
+   "triggered": true,
+   "why": "핀테크 경쟁 심화 및 가맹점 수수료율 인하 압박"
   },
   {
    "code": "DAKT",
    "name": "Daktronics, Inc.",
    "universe": "R2K",
    "sector": "Technology",
-   "score": 0.674,
-   "value": 0.567,
-   "turn": 0.805,
+   "score": 0.667,
+   "value": 0.56,
+   "turn": 0.798,
    "fscore": 9,
-   "drawdown": 49.6,
+   "drawdown": 49.5,
    "below200": 165,
    "earn_yld": 6.6,
    "triggered": true,
-   "why": "전방 산업의 설비 투자 지연 및 비용 증가"
+   "why": "디스플레이 및 대형 전광판 프로젝트 수주 둔화"
+  },
+  {
+   "code": "WDAY",
+   "name": "Workday, Inc.",
+   "universe": "NDX",
+   "sector": "Technology",
+   "score": 0.665,
+   "value": 0.55,
+   "turn": 0.807,
+   "fscore": 8,
+   "drawdown": 45.1,
+   "below200": 147,
+   "earn_yld": 1.9,
+   "triggered": true,
+   "why": "기업용 소프트웨어 지출 둔화 및 성장 둔화 우려"
   },
   {
    "code": "TRIP",
    "name": "TripAdvisor, Inc.",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.665,
+   "score": 0.662,
    "value": 0.779,
-   "turn": 0.526,
+   "turn": 0.519,
    "fscore": 7,
    "drawdown": 75.0,
    "below200": 224,
    "earn_yld": 13.2,
    "triggered": true,
-   "why": "여행 수요 회복 지"
+   "why": "온라인 여행 플랫폼 간 경쟁 심화 및 트래픽 정체"
   },
   {
    "code": "STRA",
@@ -405,163 +420,148 @@
    "sector": "Consumer Defensive",
    "score": 0.659,
    "value": 0.662,
-   "turn": 0.656,
+   "turn": 0.655,
    "fscore": 8,
-   "drawdown": 55.7,
+   "drawdown": 56.1,
    "below200": 123,
    "earn_yld": 13.6,
    "triggered": true,
-   "why": ""
-  },
-  {
-   "code": "ZTS",
-   "name": "Zoetis Inc.",
-   "universe": "SPX",
-   "sector": "Healthcare",
-   "score": 0.646,
-   "value": 0.534,
-   "turn": 0.783,
-   "fscore": 8,
-   "drawdown": 56.6,
-   "below200": 251,
-   "earn_yld": 8.4,
-   "triggered": true,
-   "why": ""
-  },
-  {
-   "code": "INTU",
-   "name": "Intuit Inc.",
-   "universe": "NDX",
-   "sector": "Technology",
-   "score": 0.642,
-   "value": 0.7,
-   "turn": 0.571,
-   "fscore": 7,
-   "drawdown": 65.2,
-   "below200": 250,
-   "earn_yld": 7.1,
-   "triggered": true,
-   "why": ""
+   "why": "고등교육 등록률 감소 및 규제 강화 우려"
   },
   {
    "code": "HUBG",
    "name": "Hub Group, Inc.",
    "universe": "R2K",
    "sector": "Industrials",
-   "score": 0.642,
+   "score": 0.639,
    "value": 0.809,
-   "turn": 0.438,
+   "turn": 0.431,
    "fscore": 6,
-   "drawdown": 65.1,
+   "drawdown": 65.4,
    "below200": 124,
    "earn_yld": 14.2,
    "triggered": true,
-   "why": ""
+   "why": "화물 운송 수요 감소와 물류 마진 하락 영향"
+  },
+  {
+   "code": "ZTS",
+   "name": "Zoetis Inc.",
+   "universe": "SPX",
+   "sector": "Healthcare",
+   "score": 0.636,
+   "value": 0.533,
+   "turn": 0.761,
+   "fscore": 8,
+   "drawdown": 56.7,
+   "below200": 251,
+   "earn_yld": 8.4,
+   "triggered": true,
+   "why": "동물용 의약품 성장 둔화 및 경쟁 심화 우려"
   },
   {
    "code": "ODD",
    "name": "ODDITY Tech Ltd.",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.632,
+   "score": 0.63,
    "value": 0.767,
-   "turn": 0.466,
+   "turn": 0.463,
    "fscore": 6,
-   "drawdown": 85.2,
+   "drawdown": 85.4,
    "below200": 223,
    "earn_yld": 16.3,
    "triggered": true,
-   "why": ""
+   "why": "신생 뷰티 브랜드 경쟁 심화 및 마케팅 비용 증가"
+  },
+  {
+   "code": "INTU",
+   "name": "Intuit Inc.",
+   "universe": "NDX",
+   "sector": "Technology",
+   "score": 0.624,
+   "value": 0.738,
+   "turn": 0.485,
+   "fscore": 7,
+   "drawdown": 65.3,
+   "below200": 250,
+   "earn_yld": 7.1,
+   "triggered": true,
+   "why": "기업용 소프트웨어 지출 둔화 및 밸류에이션 부담"
   },
   {
    "code": "LRN",
    "name": "Stride, Inc.",
    "universe": "R2K",
    "sector": "Consumer Defensive",
-   "score": 0.622,
+   "score": 0.621,
    "value": 0.621,
-   "turn": 0.624,
+   "turn": 0.621,
    "fscore": 6,
-   "drawdown": 53.2,
+   "drawdown": 53.9,
    "below200": 219,
    "earn_yld": 12.7,
    "triggered": true,
-   "why": ""
+   "why": "온라인 교육 시장 경쟁 심화 및 비용 증가 요인"
   },
   {
    "code": "CLB",
    "name": "Core Laboratories Inc.",
    "universe": "R2K",
    "sector": "Energy",
-   "score": 0.62,
-   "value": 0.518,
-   "turn": 0.746,
+   "score": 0.616,
+   "value": 0.514,
+   "turn": 0.741,
    "fscore": 7,
-   "drawdown": 66.1,
+   "drawdown": 65.3,
    "below200": 169,
    "earn_yld": 10.6,
    "triggered": true,
-   "why": ""
-  },
-  {
-   "code": "ADNT",
-   "name": "Adient plc",
-   "universe": "R2K",
-   "sector": "Consumer Cyclical",
-   "score": 0.608,
-   "value": 0.782,
-   "turn": 0.397,
-   "fscore": 6,
-   "drawdown": 61.5,
-   "below200": 190,
-   "earn_yld": 14.1,
-   "triggered": true,
-   "why": ""
-  },
-  {
-   "code": "UPWK",
-   "name": "Upwork Inc.",
-   "universe": "R2K",
-   "sector": "Communication Services",
-   "score": 0.607,
-   "value": 0.697,
-   "turn": 0.497,
-   "fscore": 6,
-   "drawdown": 69.2,
-   "below200": 224,
-   "earn_yld": 4.8,
-   "triggered": true,
-   "why": ""
+   "why": "전통 에너지 시추 활동 감소와 실적 부진"
   },
   {
    "code": "ROOT",
    "name": "Root, Inc.",
    "universe": "R2K",
    "sector": "Financial Services",
-   "score": 0.606,
+   "score": 0.603,
    "value": 0.62,
-   "turn": 0.588,
+   "turn": 0.583,
    "fscore": 6,
    "drawdown": 79.5,
    "below200": 250,
    "earn_yld": 46.2,
    "triggered": true,
-   "why": ""
+   "why": "자동차 보험 손해율 악화 및 규제 비용 증가"
   },
   {
-   "code": "BBW",
-   "name": "Build-A-Bear Workshop, Inc.",
+   "code": "ADNT",
+   "name": "Adient plc",
    "universe": "R2K",
    "sector": "Consumer Cyclical",
-   "score": 0.598,
-   "value": 0.828,
-   "turn": 0.318,
+   "score": 0.602,
+   "value": 0.782,
+   "turn": 0.383,
    "fscore": 6,
-   "drawdown": 74.1,
-   "below200": 225,
-   "earn_yld": 20.8,
+   "drawdown": 61.6,
+   "below200": 190,
+   "earn_yld": 14.1,
    "triggered": true,
-   "why": ""
+   "why": "글로벌 자동차 생산량 감소와 원가 상승 부담"
+  },
+  {
+   "code": "UPWK",
+   "name": "Upwork Inc.",
+   "universe": "R2K",
+   "sector": "Communication Services",
+   "score": 0.598,
+   "value": 0.683,
+   "turn": 0.493,
+   "fscore": 6,
+   "drawdown": 69.6,
+   "below200": 224,
+   "earn_yld": 4.8,
+   "triggered": true,
+   "why": "프리랜서 플랫폼 경쟁 심화 및 기업 수요 둔화"
   }
  ],
  "funnel": {
@@ -589,19 +589,19 @@
    "Russell2000 전체": 1967,
    "가격 데이터 확보": 1957,
    "히스토리 900일 이상": 1731,
-   "오늘 52주 신고가": 27,
-   "거래정지/저유동성 제외": -4,
-   "유효 신고가": 23,
-   "시총 $300M/거래대금 $5M 통과": 23,
+   "오늘 52주 신고가": 24,
+   "거래정지/저유동성 제외": -2,
+   "유효 신고가": 22,
+   "시총 $300M/거래대금 $5M 통과": 22,
    "G1 신고가나이 단독 통과": 0,
-   "G2 하락이력 단독 통과": 8,
-   "G3 바닥횡보 단독 통과": 16,
-   "T 거래량 단독 통과": 0,
-   "T 정배열 단독 통과": 23,
+   "G2 하락이력 단독 통과": 9,
+   "G3 바닥횡보 단독 통과": 15,
+   "T 거래량 단독 통과": 3,
+   "T 정배열 단독 통과": 22,
    "T 상대강도 단독 통과": 7,
-   "T 돌파신선도 단독 통과": 16,
+   "T 돌파신선도 단독 통과": 15,
    "게이트 3개 이상": 0,
-   "트리거 전부 통과": 0,
+   "트리거 전부 통과": 1,
    "최종후보 (가격+트리거만)": 0,
    "어닝임박 배제 후 매수가능": 0
   },
@@ -609,17 +609,17 @@
    "S&P500 전체": 503,
    "가격 데이터 확보": 503,
    "히스토리 900일 이상": 493,
-   "오늘 52주 신고가": 13,
+   "오늘 52주 신고가": 14,
    "거래정지/저유동성 제외": 0,
-   "유효 신고가": 13,
-   "시총 $300M/거래대금 $5M 통과": 13,
+   "유효 신고가": 14,
+   "시총 $300M/거래대금 $5M 통과": 14,
    "G1 신고가나이 단독 통과": 0,
    "G2 하락이력 단독 통과": 2,
-   "G3 바닥횡보 단독 통과": 12,
+   "G3 바닥횡보 단독 통과": 13,
    "T 거래량 단독 통과": 0,
-   "T 정배열 단독 통과": 13,
-   "T 상대강도 단독 통과": 4,
-   "T 돌파신선도 단독 통과": 4,
+   "T 정배열 단독 통과": 14,
+   "T 상대강도 단독 통과": 5,
+   "T 돌파신선도 단독 통과": 6,
    "게이트 3개 이상": 0,
    "트리거 전부 통과": 0,
    "최종후보 (가격+트리거만)": 0,
@@ -629,19 +629,19 @@
  "rejects": [
   [
    "not_drawn_down_enough",
-   1495
+   1497
   ],
   [
    "illiquid",
-   195
+   182
   ],
   [
    "price_too_low",
-   178
+   181
   ],
   [
    "not_neglected_long_enough",
-   164
+   167
   ],
   [
    "no_price_history",
@@ -653,15 +653,15 @@
   ],
   [
    "structural_decline",
-   26
+   27
   ],
   [
    "already_recovered",
-   23
+   21
   ],
   [
    "mcap_too_small",
-   16
+   18
   ],
   [
    "leverage",
@@ -692,6 +692,10 @@
    9
   ],
   [
+   "dilution|structural_decline",
+   7
+  ],
+  [
    "leverage|liquidity",
    7
   ],
@@ -700,8 +704,8 @@
    7
   ],
   [
-   "dilution|structural_decline",
-   6
+   "interest_coverage|leverage|liquidity",
+   5
   ],
   [
    "interest_coverage|structural_decline",
@@ -716,10 +720,6 @@
    4
   ],
   [
-   "interest_coverage|leverage|liquidity",
-   4
-  ],
-  [
    "interest_coverage|negative_equity|dilution",
    4
   ],
@@ -728,11 +728,15 @@
    3
   ],
   [
-   "leverage|dilution",
+   "interest_coverage|negative_equity|structural_decline",
    3
   ],
   [
    "negative_equity",
+   3
+  ],
+  [
+   "leverage|dilution",
    3
   ],
   [
@@ -744,15 +748,7 @@
    2
   ],
   [
-   "interest_coverage|negative_equity",
-   2
-  ],
-  [
    "interest_coverage|leverage|liquidity|dilution",
-   2
-  ],
-  [
-   "interest_coverage|negative_equity|structural_decline",
    2
   ],
   [
@@ -776,6 +772,10 @@
    1
   ],
   [
+   "interest_coverage|negative_equity",
+   1
+  ],
+  [
    "interest_coverage|leverage|liquidity|structural_decline",
    1
   ],
@@ -796,15 +796,15 @@
    1
   ],
   [
+   "interest_coverage|leverage|liquidity|negative_equity",
+   1
+  ],
+  [
    "interest_coverage|liquidity|negative_equity|dilution",
    1
   ],
   [
    "interest_coverage|leverage|negative_equity|structural_decline",
-   1
-  ],
-  [
-   "interest_coverage|leverage|liquidity|negative_equity",
    1
   ],
   [
